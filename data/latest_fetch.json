@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T17:47:46Z",
+  "fetched_at": "2026-11-29T10:08:25Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,18 +12,12 @@
         "technology",
         "software"
       ],
-      "items": [
-        {
-          "title": "What makes a productive engineer now",
-          "url": "https://www.youtube.com/watch?v=Hyko7HFOTt8",
-          "published": "2026-11-28T16:00:11+00:00",
-          "content_snippet": "with Uday Kiran Medisetty, Distinguished Engineer at Uber See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        }
-      ],
+      "items": [],
       "errors": [
+        {
+          "source_name": "The Pragmatic Engineer",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "Netflix Tech Blog",
           "error": "No items returned (feed empty or all outside time window)"
@@ -65,30 +59,22 @@
         "digest",
         "personal-development"
       ],
-      "items": [
+      "items": [],
+      "errors": [
         {
-          "title": "Successful Companies Get Choked by What Jeff Bezos Called the Institutional No",
-          "url": "https://www.youtube.com/watch?v=ZdRP1CFapZw",
-          "published": "2026-11-28T13:53:47+00:00",
-          "content_snippet": "Former Amazon board member Bing Gordon explains, \"When a company gets successful, there’s layers and layers of people who can say no, and there’s only one person who can say yes.” Bezos’s fix? Push the ability to say yes as far down the organization as possible. *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.",
           "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
+          "error": "No items returned (feed empty or all outside time window)"
         },
         {
-          "title": "You Are Clay, Not Concrete",
-          "url": "https://www.youtube.com/watch?v=5_d07qbxTSI",
-          "published": "2026-11-27T19:20:51+00:00",
-          "content_snippet": "The coach was an app called PEACH, built at the University of Zurich by Mirjam Stieger and Mathias Allemand with Brent Roberts at Illinois. Roughly a quarter of participants apiece wanted to be less anxious, more conscientious or more outgoing. Only 7 percent wanted to be more open to new things. Friends and partners noticed when someone became more outgoing or more organized. They mostly didn't notice when someone became less anxious. Stieger, M., Flückiger, C., Rüegger, D., Kowatsch, T., Rober",
           "source_name": "Daniel Pink",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Big Think",
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "errors": [],
-      "deduped_sources": {
-        "Big Think": 3
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Data Platform",
@@ -143,36 +129,12 @@
         "anthropic",
         "databricks"
       ],
-      "items": [
-        {
-          "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
-          "published": "2026-11-27T22:30:00+00:00",
-          "content_snippet": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you create a cluster or add nodes to an existing cluster, using the Amazon Timestream console, the AWS Command Line Interface (CLI), or the AWS SDKs. Time series workloads rarely load every part of a database the same way. Q",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
-          "published": "2026-11-27T21:03:00+00:00",
-          "content_snippet": "Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming the ",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
-          "published": "2026-11-27T19:00:00+00:00",
-          "content_snippet": "Amazon Neptune now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give each agent, user or task its own graph without paying for the 16 m-NCU minimum of a provisioned graph. You choose a starting size of 4 s-NCU (sessions Neptune capacity units) or 8 s-NCU of working memory when you create a graph. Applications such as GraphRAG assistants, AI agents and per-user analytics improve accuracy when usi",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        }
-      ],
+      "items": [],
       "errors": [
+        {
+          "source_name": "AWS What's New",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "AWS Blog",
           "error": "No items returned (feed empty or all outside time window)"
@@ -186,13 +148,15 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "OpenAI",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "Devin AI (Cognition)",
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "OpenAI": 4
-      }
+      "deduped_sources": {}
     },
     {
       "name": "AI & Machine Learning",
@@ -205,29 +169,15 @@
         "machine-learning",
         "llm"
       ],
-      "items": [
+      "items": [],
+      "errors": [
         {
-          "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
-          "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
-          "published": "2026-11-28T14:00:30+00:00",
-          "content_snippet": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no questions answered by Jev. In shadow mode across 37,000 decisions it caught twice as many failed tools",
           "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
-          "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
-          "published": "2026-11-27T20:00:36+00:00",
-          "content_snippet": "Most steps in an AI product are bounded decisions, not generation: classifying a query, routing to an expert, ranking suggestions, checking a citation. Chinmay Goyal, a software engineer on Glean Assistant, shows how Glean moved these steps to Jev, TypeSafe's decision model. The results include expert routing with about 8x lower latency, follow-up suggestions on time in 99.2% of cases with zero invalid outputs, consistent citation checks, and security-classifier recall rising from 31.5% to 90.2%",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "errors": [],
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 16
+  "deduped_count": 0
 }
