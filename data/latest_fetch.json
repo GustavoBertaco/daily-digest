@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T18:16:42Z",
+  "fetched_at": "2026-11-30T22:53:21Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,20 +14,16 @@
       ],
       "items": [
         {
-          "title": "What makes a productive engineer now",
-          "url": "https://www.youtube.com/watch?v=Hyko7HFOTt8",
-          "published": "2026-11-28T16:00:11+00:00",
-          "content_snippet": "with Uday Kiran Medisetty, Distinguished Engineer at Uber See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
+          "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+          "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+          "published": "2026-11-30T17:01:05+00:00",
+          "content_snippet": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finis",
+          "source_name": "Netflix Tech Blog",
+          "source_type": "rss",
           "area_name": "Technology"
         }
       ],
       "errors": [
-        {
-          "source_name": "Netflix Tech Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
         {
           "source_name": "Airbnb Tech",
           "error": "No items returned (feed empty or all outside time window)"
@@ -41,7 +37,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "The Pragmatic Engineer": 1
+      }
     },
     {
       "name": "Product Management",
@@ -67,36 +65,27 @@
       ],
       "items": [
         {
-          "title": "Successful Companies Get Choked by What Jeff Bezos Called the Institutional No",
-          "url": "https://www.youtube.com/watch?v=ZdRP1CFapZw",
-          "published": "2026-11-28T13:53:47+00:00",
-          "content_snippet": "Former Amazon board member Bing Gordon explains, \"When a company gets successful, there’s layers and layers of people who can say no, and there’s only one person who can say yes.” Bezos’s fix? Push the ability to say yes as far down the organization as possible. *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.",
-          "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "3 Easy Ways to Become a Better Reader",
-          "url": "https://www.youtube.com/watch?v=mtAkMZp4oQI",
-          "published": "2026-11-28T21:31:54+00:00",
-          "content_snippet": "Becoming a better reader isn’t about reading more. It’s about reading with intention. Engage with the book, summarize what matters, and quit what doesn’t. Slow, active reading beats passive volume every time.-- To find out more about Daniel Pink, his books, and view his resources, visit https://danpink.com",
+          "title": "Uncommon Sense",
+          "url": "https://www.youtube.com/watch?v=lnxs1dmaavk",
+          "published": "2026-11-30T14:39:41+00:00",
+          "content_snippet": "Paul Lauterbur wrote up the imaging technique that became the MRI and sent it to Nature. Nature rejected it. He appealed and the paper appeared. Thirty years later he shared the Nobel Prize in Medicine with Peter Mansfield for that work. He later said you could write the entire history of science in the last fifty years in terms of papers rejected by Science or Nature. Lauterbur, P. C. (1973). Image formation by induced local interactions: Examples employing nuclear magnetic resonance. Nature, 2",
           "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
         },
         {
-          "title": "You Are Clay, Not Concrete",
-          "url": "https://www.youtube.com/watch?v=5_d07qbxTSI",
-          "published": "2026-11-27T19:20:51+00:00",
-          "content_snippet": "The coach was an app called PEACH, built at the University of Zurich by Mirjam Stieger and Mathias Allemand with Brent Roberts at Illinois. Roughly a quarter of participants apiece wanted to be less anxious, more conscientious or more outgoing. Only 7 percent wanted to be more open to new things. Friends and partners noticed when someone became more outgoing or more organized. They mostly didn't notice when someone became less anxious. Stieger, M., Flückiger, C., Rüegger, D., Kowatsch, T., Rober",
-          "source_name": "Daniel Pink",
+          "title": "The signs of a narcissistic relationship | Ramani Durvasula",
+          "url": "https://www.youtube.com/watch?v=M8H5cMjFO1I",
+          "published": "2026-11-30T17:09:41+00:00",
+          "content_snippet": "The signs of a narcissistic relationship | Ramani Durvasula Ramani Durvasula is a clinical psychologist and the author of It's Not You. In this clip from our full interview, she walks through the patterns that mark a narcissistic relationship, from blame-shifting to future faking. Watch the full interview here: https://bigthink.com/series/full-interview/spotting-narcissism-durvasula/?utm_source=youtube&utm_medium=social&utm_campaign=shorts&utm_content=durvasula-short04",
+          "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
       "deduped_sources": {
-        "Big Think": 2
+        "The Knowledge Project Podcast": 1
       }
     },
     {
@@ -109,7 +98,26 @@
         "data-platform",
         "data-engineering"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "Unity Gateway Traces  #databricks",
+          "url": "https://www.youtube.com/watch?v=wehFjkAkPL8",
+          "published": "2026-11-30T20:12:15+00:00",
+          "content_snippet": "🔗 Let's Connect: • 🌐 Master Databricks at our official hub: https://nextgenlakehouse.com/ • 📩 Subscribe to our Substack for monthly recaps: https://nextgenlakehouse.com • 💼 Connect with Youssef: https://www.linkedin.com/in/youssefmrini",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Automating Data Governance: Tag Propagation & ABAC Policies in Unity Catalog",
+          "url": "https://www.youtube.com/watch?v=-XAqWnhSqAU",
+          "published": "2026-11-30T09:20:21+00:00",
+          "content_snippet": "Learn how to solve governance gaps in Unity Catalog using automatic tag propagation. Data governance often fails when sensitive data is copied, joined, or cloned into new downstream tables, leaving sensitive attributes unprotected. In this video, discover how Unity Catalog’s column-level tag propagation automatically carries tags downstream using data lineage. See a step-by-step demonstration on how to create governed tags, set up Attribute-Based Access Control (ABAC) masking policies, apply tag",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        }
+      ],
       "errors": [
         {
           "source_name": "The Data Engineering Show",
@@ -117,10 +125,6 @@
         },
         {
           "source_name": "Data Mesh Learning",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "NextGenLakehouse",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -152,26 +156,123 @@
         "anthropic",
         "databricks"
       ],
-      "items": [],
-      "errors": [
+      "items": [
         {
+          "title": "AWS Interconnect - last mile is now generally available with AT&T",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+          "published": "2026-11-30T19:30:00+00:00",
+          "content_snippet": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA u",
           "source_name": "AWS What's New",
-          "error": "No items returned (feed empty or all outside time window)"
+          "source_type": "rss",
+          "area_name": "Providers Updates"
         },
+        {
+          "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+          "published": "2026-11-30T06:00:00+00:00",
+          "content_snippet": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at l",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+          "published": "2026-11-30T02:51:00+00:00",
+          "content_snippet": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the changes that matter in meetings you missed or threads you weren't on. With Quick keeping you up to date, knowledge workers and leaders can spend less time tracking changes and more time taking action. Qui",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "New features for AWS Quick include Kiro integration and a shared license",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+          "published": "2026-11-30T00:58:00+00:00",
+          "content_snippet": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again. For example, an operations lead can research a reporting gap in Quick. Quick turns that research",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+          "published": "2026-11-29T23:19:00+00:00",
+          "content_snippet": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content. Customers purchase premium products on the Amazon ECR Public Gallery , in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon ",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+          "published": "2026-11-29T22:49:00+00:00",
+          "content_snippet": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported ver",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Certificate Manager announces Essentials and Pro plans",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+          "published": "2026-11-29T22:30:00+00:00",
+          "content_snippet": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+          "published": "2026-11-29T21:00:00+00:00",
+          "content_snippet": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers with optimized auto-scaling. Compared with Glue 6.0 on its default x86 workers of the same size, existing pipelines finish up to 35% faster at up to 40% lower cost on Glue 6.1, with no changes to job lo",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+          "published": "2026-11-29T21:00:00+00:00",
+          "content_snippet": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced with AWS Glue 6.0. Graviton is available for both general-purpose and memory-optimized workers in every size. You can use them for your full range of workloads, from production ETL pipelines and hour",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
+          "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
+          "published": "2026-11-30T16:30:00+00:00",
+          "content_snippet": "We are excited to welcome Empirical Security to the Databricks Ventures portfolio...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Retention, context, trust: turning observability data into business impact",
+          "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
+          "published": "2026-11-30T13:30:00+00:00",
+          "content_snippet": "It's 2:00 AM and your checkout service is giving errors. Your observability tool...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "4 years of ChatGPT",
+          "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+          "published": "2026-11-30T18:46:13+00:00",
+          "content_snippet": "",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        }
+      ],
+      "errors": [
         {
           "source_name": "AWS Blog",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
-          "source_name": "Databricks Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
           "source_name": "Anthropic News",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "OpenAI",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -194,37 +295,28 @@
       ],
       "items": [
         {
-          "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
-          "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
-          "published": "2026-11-29T14:00:07+00:00",
-          "content_snippet": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL. Speaker info: - https://www.frank-coyle.ai/ - https://dev.to/frank_coyle_969c2658e185c - https://www.codesupreme.ai/ T",
+          "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+          "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
+          "published": "2026-11-30T20:00:08+00:00",
+          "content_snippet": "Connecting more tools can make an enterprise assistant less reliable when those tools disagree. Utkarsh Shrivastava shares lessons from rolling out Netflix’s internal agentic suite to more than 10,000 employees. He explains why MCP connections alone cannot resolve data ownership or ambiguous metrics, then outlines role based access controls, regression evaluations, continuous integration and three judges for resolving conflicts: owners, evidence and intuition. Speaker info: - https://dev.to/dail",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
-          "url": "https://www.youtube.com/watch?v=5hhlNHRVxB4",
-          "published": "2026-11-28T20:00:34+00:00",
-          "content_snippet": "Millions of people use Workday to check their pay, book time off and find their team, and most of those requests are too simple to wait on a full LLM turn. Scott Roberts, principal engineer at Workday, shows how Workday's Sana uses Jev as a System One model from the UI to the database: picking the right action card while you type, and running inside DuckDB as a SQL filter. Speaker info: - https://www.workday.com",
+          "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+          "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
+          "published": "2026-11-30T14:00:11+00:00",
+          "content_snippet": "As agents take on longer goals, the bottleneck shifts to human attention. Sydney Runkle explains how proactive agents respond to events and schedules, and how memory helps them learn from past context, feedback and outcomes. Using LangChain examples, she explores dreaming pipelines, useful silence, review interfaces and gradual autonomy, then answers questions about organizational memory, permissions and keeping memories relevant. Speaker info: - https://github.com/sydney-runkle - https://www.la",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
-          "url": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
-          "published": "2026-11-28T14:00:30+00:00",
-          "content_snippet": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no questions answered by Jev. In shadow mode across 37,000 decisions it caught twice as many failed tools",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean",
-          "url": "https://www.youtube.com/watch?v=K5_ST-kMrvY",
-          "published": "2026-11-27T20:00:36+00:00",
-          "content_snippet": "Most steps in an AI product are bounded decisions, not generation: classifying a query, routing to an expert, ranking suggestions, checking a citation. Chinmay Goyal, a software engineer on Glean Assistant, shows how Glean moved these steps to Jev, TypeSafe's decision model. The results include expert routing with about 8x lower latency, follow-up suggestions on time in 99.2% of cases with zero invalid outputs, consistent citation checks, and security-classifier recall rising from 31.5% to 90.2%",
+          "title": "The True Cost of AI Coding — Scott Tolinski, @syntaxfm",
+          "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
+          "published": "2026-11-29T20:00:27+00:00",
+          "content_snippet": "One more prompt can turn into another hour at the keyboard. Scott Tolinski shares his experience of AI coding stress alongside a developer survey with more than 4,000 responses. He examines the pull of variable rewards, pressure to ship more, decision fatigue from parallel agents, and changing coding skills, then discusses habits that help him protect attention and time away from screens. Speaker info: - https://tolin.ski/ - https://github.com/stolinski - https://syntax.fm/ Timestamps: 0:00 - In",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -234,5 +326,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 6
+  "deduped_count": 9
 }
