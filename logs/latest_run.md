@@ -1,23 +1,23 @@
 ---
-date: 2026-11-29
+date: 2026-11-30
 type: run-log
 ---
 
-# Digest Run Log — November 29, 2026
-Fetched at: 2026-11-29T18:16:42Z | default window: 26h (per-source/per-type overrides may differ)
+# Digest Run Log — November 30, 2026
+Fetched at: 2026-11-30T10:08:26Z | default window: 26h (per-source/per-type overrides may differ)
 
 ## Results by source
 
 | Source | Area | Items | Status |
 |--------|------|-------|--------|
-| The Pragmatic Engineer | Technology | 1 | ✅ |
+| The Pragmatic Engineer | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Netflix Tech Blog | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Airbnb Tech | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Meta Engineering | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Uber Engineering | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
-| The Knowledge Project Podcast | Personal Development | 1 | ✅ |
-| Daniel Pink | Personal Development | 2 | ✅ |
-| Big Think | Personal Development | 0 | ↩️ 2 already digested |
+| The Knowledge Project Podcast | Personal Development | 0 | ❌ No items returned (feed empty or all outside time window) |
+| Daniel Pink | Personal Development | 0 | ❌ No items returned (feed empty or all outside time window) |
+| Big Think | Personal Development | 0 | ❌ No items returned (feed empty or all outside time window) |
 | The Data Engineering Show | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Data Mesh Learning | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | NextGenLakehouse | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
@@ -30,10 +30,10 @@ Fetched at: 2026-11-29T18:16:42Z | default window: 26h (per-source/per-type over
 | Anthropic News | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
 | OpenAI | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Devin AI (Cognition) | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
-| AI Engineer | AI & Machine Learning | 4 | ✅ |
+| AI Engineer | AI & Machine Learning | 0 | ❌ No items returned (feed empty or all outside time window) |
 
 ## Summary
 
-- Total items fetched: 8
-- Sources with errors: 16
-- Areas with 0 items: 3 (Product Management, Data Platform, Providers Updates)
+- Total items fetched: 0
+- Sources with errors: 21
+- Areas with 0 items: 6 (Technology, Product Management, Personal Development, Data Platform, Providers Updates, AI & Machine Learning)
