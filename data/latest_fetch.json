@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T22:53:21Z",
+  "fetched_at": "2026-12-02T07:14:32Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,18 +12,12 @@
         "technology",
         "software"
       ],
-      "items": [
-        {
-          "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-          "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
-          "published": "2026-11-30T17:01:05+00:00",
-          "content_snippet": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finis",
-          "source_name": "Netflix Tech Blog",
-          "source_type": "rss",
-          "area_name": "Technology"
-        }
-      ],
+      "items": [],
       "errors": [
+        {
+          "source_name": "The Pragmatic Engineer",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "Airbnb Tech",
           "error": "No items returned (feed empty or all outside time window)"
@@ -38,7 +32,7 @@
         }
       ],
       "deduped_sources": {
-        "The Pragmatic Engineer": 1
+        "Netflix Tech Blog": 1
       }
     },
     {
@@ -65,27 +59,19 @@
       ],
       "items": [
         {
-          "title": "Uncommon Sense",
-          "url": "https://www.youtube.com/watch?v=lnxs1dmaavk",
-          "published": "2026-11-30T14:39:41+00:00",
-          "content_snippet": "Paul Lauterbur wrote up the imaging technique that became the MRI and sent it to Nature. Nature rejected it. He appealed and the paper appeared. Thirty years later he shared the Nobel Prize in Medicine with Peter Mansfield for that work. He later said you could write the entire history of science in the last fifty years in terms of papers rejected by Science or Nature. Lauterbur, P. C. (1973). Image formation by induced local interactions: Examples employing nuclear magnetic resonance. Nature, 2",
-          "source_name": "Daniel Pink",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "The signs of a narcissistic relationship | Ramani Durvasula",
-          "url": "https://www.youtube.com/watch?v=M8H5cMjFO1I",
-          "published": "2026-11-30T17:09:41+00:00",
-          "content_snippet": "The signs of a narcissistic relationship | Ramani Durvasula Ramani Durvasula is a clinical psychologist and the author of It's Not You. In this clip from our full interview, she walks through the patterns that mark a narcissistic relationship, from blame-shifting to future faking. Watch the full interview here: https://bigthink.com/series/full-interview/spotting-narcissism-durvasula/?utm_source=youtube&utm_medium=social&utm_campaign=shorts&utm_content=durvasula-short04",
-          "source_name": "Big Think",
+          "title": "Is Your Business Idea Stupid?",
+          "url": "https://www.youtube.com/watch?v=LggqC1G-PhQ",
+          "published": "2026-12-01T17:35:58+00:00",
+          "content_snippet": "Some investors thought Airbnb, Spotify and Uber were stupid ideas early on. Former Amazon board member Bing Gordon explains why if investors are laughing at an idea early on, you may need to double down. Because it might be stupid, or it might just be unusual. *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.bl",
+          "source_name": "The Knowledge Project Podcast",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
       "deduped_sources": {
-        "The Knowledge Project Podcast": 1
+        "Daniel Pink": 1,
+        "Big Think": 1
       }
     },
     {
@@ -100,19 +86,10 @@
       ],
       "items": [
         {
-          "title": "Unity Gateway Traces  #databricks",
-          "url": "https://www.youtube.com/watch?v=wehFjkAkPL8",
-          "published": "2026-11-30T20:12:15+00:00",
+          "title": "How to Create Your First Lakeflow Job in Databricks (Serverless, Step by Step)  #databricks",
+          "url": "https://www.youtube.com/watch?v=7B8PddhKyAU",
+          "published": "2026-12-01T15:54:02+00:00",
           "content_snippet": "🔗 Let's Connect: • 🌐 Master Databricks at our official hub: https://nextgenlakehouse.com/ • 📩 Subscribe to our Substack for monthly recaps: https://nextgenlakehouse.com • 💼 Connect with Youssef: https://www.linkedin.com/in/youssefmrini",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Automating Data Governance: Tag Propagation & ABAC Policies in Unity Catalog",
-          "url": "https://www.youtube.com/watch?v=-XAqWnhSqAU",
-          "published": "2026-11-30T09:20:21+00:00",
-          "content_snippet": "Learn how to solve governance gaps in Unity Catalog using automatic tag propagation. Data governance often fails when sensitive data is copied, joined, or cloned into new downstream tables, leaving sensitive attributes unprotected. In this video, discover how Unity Catalog’s column-level tag propagation automatically carries tags downstream using data lineage. See a step-by-step demonstration on how to create governed tags, set up Attribute-Based Access Control (ABAC) masking policies, apply tag",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -158,119 +135,196 @@
       ],
       "items": [
         {
-          "title": "AWS Interconnect - last mile is now generally available with AT&T",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-          "published": "2026-11-30T19:30:00+00:00",
-          "content_snippet": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA u",
+          "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+          "published": "2026-12-01T17:00:00+00:00",
+          "content_snippet": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-session, and the conversation keeps its context with no change to agent logic. The harness calls Ergo through the Amazon Bedrock Converse API, using a cross-Region inference profile. Set the model ID t",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
-          "published": "2026-11-30T06:00:00+00:00",
-          "content_snippet": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at l",
+          "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+          "published": "2026-12-01T16:11:00+00:00",
+          "content_snippet": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can also bring your own custom frameworks. It natively scans ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
-          "published": "2026-11-30T02:51:00+00:00",
-          "content_snippet": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the changes that matter in meetings you missed or threads you weren't on. With Quick keeping you up to date, knowledge workers and leaders can spend less time tracking changes and more time taking action. Qui",
+          "title": "Introducing AWS Continuum for software supply chain (Preview)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "New features for AWS Quick include Kiro integration and a shared license",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
-          "published": "2026-11-30T00:58:00+00:00",
-          "content_snippet": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build the right software, without explaining the context again. For example, an operations lead can research a reporting gap in Quick. Quick turns that research",
+          "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on AgentCore runtime, as well as AgentCore gateway. Fleet view adds agents on Amazon Quick, Amazon EKS and AWS DevOps Agent. To declare an EKS agent, teams add a reserved label to its deployment. Through an integration with AWS ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Find, buy, and pull premium container content on Amazon ECR Public",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
-          "published": "2026-11-29T23:19:00+00:00",
-          "content_snippet": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for free public content. Customers purchase premium products on the Amazon ECR Public Gallery , in addition to AWS Marketplace, and can pull right away. Amazon ECR Public scans premium images with Amazon ",
+          "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
-          "published": "2026-11-29T22:49:00+00:00",
-          "content_snippet": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported ver",
+          "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Certificate Manager announces Essentials and Pro plans",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
-          "published": "2026-11-29T22:30:00+00:00",
-          "content_snippet": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your",
+          "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
-          "published": "2026-11-29T21:00:00+00:00",
-          "content_snippet": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers with optimized auto-scaling. Compared with Glue 6.0 on its default x86 workers of the same size, existing pipelines finish up to 35% faster at up to 40% lower cost on Glue 6.1, with no changes to job lo",
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
-          "published": "2026-11-29T21:00:00+00:00",
-          "content_snippet": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced with AWS Glue 6.0. Graviton is available for both general-purpose and memory-optimized workers in every size. You can use them for your full range of workloads, from production ETL pipelines and hour",
+          "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Blue provides GPT-6 Sol and GPT-6 Luna with safeguards tailored for authorized defensive security work, supporting vulnerability discovery, secure code review, malware analy",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
-          "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
-          "published": "2026-11-30T16:30:00+00:00",
-          "content_snippet": "We are excited to welcome Empirical Security to the Databricks Ventures portfolio...",
+          "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike ",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS builds for more ambitious agents",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+          "published": "2026-12-01T17:52:24+00:00",
+          "content_snippet": "At re:Invent, AWS announced Amazon Ergo, a new frontier open weight model available on Amazon Bedrock, and AWS Greenlight, which helps customers define and enforce what agents can do. New model, infrastructure, and governance capabilities help customers put agents to work at scale. A significant change in how we use AI is the move from asking questions to assigning tasks. Rather than asking AI how to fix a problem in a piece of software, we ask it to fix the problem. Rather than asking why a cus",
+          "source_name": "AWS Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS is making a higher standard of security possible",
+          "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+          "published": "2026-12-01T16:32:44+00:00",
+          "content_snippet": "Ask a security team how often they should penetration test their applications, review their threat detections, or scan for new AI agents, and they’ll likely say more often than they do now. Every day, security teams decide how deeply to investigate each risk, how often to assess their applications and environment, and how widely to apply these practices. AI raises the stakes on these choices. Developers ship software faster. Threat actors use more capable models to find weaknesses, chain vulnera",
+          "source_name": "AWS Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
+          "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+          "published": "2026-12-01T20:05:44+00:00",
+          "content_snippet": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty,...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Retention, context, trust: turning observability data into business impact",
-          "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
-          "published": "2026-11-30T13:30:00+00:00",
-          "content_snippet": "It's 2:00 AM and your checkout service is giving errors. Your observability tool...",
+          "title": "Make your agents experts with Databricks Marketplace skills",
+          "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
+          "published": "2026-12-01T17:06:00+00:00",
+          "content_snippet": "Agents are only as good as what they know. Today's models can write code and query...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "4 years of ChatGPT",
-          "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
-          "published": "2026-11-30T18:46:13+00:00",
-          "content_snippet": "",
+          "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+          "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+          "published": "2026-12-01T16:00:00+00:00",
+          "content_snippet": "Every sales organization wants AI agents that find the right buyers, write the right...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
+          "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+          "published": "2026-12-01T12:30:00+00:00",
+          "content_snippet": "1. Start with the developer's taskA developer asks a coding agent to update a data...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
+          "url": "https://www.youtube.com/watch?v=45YGVZc8Rp4",
+          "published": "2026-12-02T02:22:32+00:00",
+          "content_snippet": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Codex Cloud Updates",
+          "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
+          "published": "2026-12-01T21:29:07+00:00",
+          "content_snippet": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Inside Quadrillion’s “research lab in a box”",
+          "url": "https://www.youtube.com/watch?v=rpBDJkxxut8",
+          "published": "2026-12-01T20:14:44+00:00",
+          "content_snippet": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Hello from AWS re:Invent 👋",
+          "url": "https://www.youtube.com/watch?v=rO0NibB0lS4",
+          "published": "2026-12-01T19:33:32+00:00",
+          "content_snippet": "A little of what we’ve been up to at AWS re:Invent. Come see us at booth #1012. https://openai.com/events/aws-reinvent/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Cooking with Codex: Ep. 2",
+          "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+          "published": "2026-12-01T19:24:18+00:00",
+          "content_snippet": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot arm as it paints a portrait of the grilled cheese. Plus, a showcase of community hardware projects, fro",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         }
       ],
       "errors": [
-        {
-          "source_name": "AWS Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
         {
           "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
@@ -295,28 +349,19 @@
       ],
       "items": [
         {
-          "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
-          "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk",
-          "published": "2026-11-30T20:00:08+00:00",
-          "content_snippet": "Connecting more tools can make an enterprise assistant less reliable when those tools disagree. Utkarsh Shrivastava shares lessons from rolling out Netflix’s internal agentic suite to more than 10,000 employees. He explains why MCP connections alone cannot resolve data ownership or ambiguous metrics, then outlines role based access controls, regression evaluations, continuous integration and three judges for resolving conflicts: owners, evidence and intuition. Speaker info: - https://dev.to/dail",
+          "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco",
+          "url": "https://www.youtube.com/watch?v=TI9MiZJnFSg",
+          "published": "2026-12-01T20:00:13+00:00",
+          "content_snippet": "Building a useful sales agent means capturing the judgment of experienced sellers, not just automating outreach. Mihail Eric explains how Monaco combines company data, agent workspaces, evolving memory and expert guided evaluations in its GTM platform. He walks through reengagement and lookalike prospecting agents, then describes how shared tools, internal product use and embedding sales experts in the product team help turn domain knowledge into working software. Speaker info: - https://www.mih",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
-          "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI",
-          "published": "2026-11-30T14:00:11+00:00",
-          "content_snippet": "As agents take on longer goals, the bottleneck shifts to human attention. Sydney Runkle explains how proactive agents respond to events and schedules, and how memory helps them learn from past context, feedback and outcomes. Using LangChain examples, she explores dreaming pipelines, useful silence, review interfaces and gradual autonomy, then answers questions about organizational memory, permissions and keeping memories relevant. Speaker info: - https://github.com/sydney-runkle - https://www.la",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "The True Cost of AI Coding — Scott Tolinski, @syntaxfm",
-          "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
-          "published": "2026-11-29T20:00:27+00:00",
-          "content_snippet": "One more prompt can turn into another hour at the keyboard. Scott Tolinski shares his experience of AI coding stress alongside a developer survey with more than 4,000 responses. He examines the pull of variable rewards, pressure to ship more, decision fatigue from parallel agents, and changing coding skills, then discusses habits that help him protect attention and time away from screens. Speaker info: - https://tolin.ski/ - https://github.com/stolinski - https://syntax.fm/ Timestamps: 0:00 - In",
+          "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+          "url": "https://www.youtube.com/watch?v=sMkeP2FQWbc",
+          "published": "2026-12-01T14:00:21+00:00",
+          "content_snippet": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts. Speaker info: - https://www.fivetran.com/peopl",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -326,5 +371,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 9
+  "deduped_count": 10
 }
