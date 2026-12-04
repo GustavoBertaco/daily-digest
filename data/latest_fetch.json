@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T12:01:48Z",
+  "fetched_at": "2026-12-04T18:21:06Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,22 +14,36 @@
       ],
       "items": [
         {
-          "title": "How Ramp builds with AI",
-          "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU",
-          "published": "2026-12-02T16:54:43+00:00",
-          "content_snippet": "Why did a fintech company build its own coding agent, managed agent platform, and model router? And what made it decide to start selling some of these tools externally? Today’s guests are Rahul Sengottuvelu, CTO of Ramp, and Veeral Patel, a founding engineer and the Head of Applied AI there. We start with how Rahul merges hundreds of pull requests in his busiest months as CTO, and how Ramp uses AI for everyday office activities like pre-filling forms and cleaning up merchant names on card transa",
+          "title": "The \"Friday off\" thundering herd",
+          "url": "https://www.youtube.com/watch?v=9E-5twUHNTM",
+          "published": "2026-12-04T14:00:22+00:00",
+          "content_snippet": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
+          "area_name": "Technology"
+        },
+        {
+          "title": "Why Microsoft made voluntary exit offers",
+          "url": "https://www.youtube.com/watch?v=xxkW7kxN5JI",
+          "published": "2026-12-03T16:00:07+00:00",
+          "content_snippet": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        },
+        {
+          "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+          "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+          "published": "2026-12-02T18:00:15+00:00",
+          "content_snippet": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly simple: Where you change the input matters, not just how much of it you change. The full-strength cipher remains secure, and there’s no need to stop using it. As is sta",
+          "source_name": "Meta Engineering",
+          "source_type": "rss",
           "area_name": "Technology"
         }
       ],
       "errors": [
         {
           "source_name": "Airbnb Tech",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Meta Engineering",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -65,28 +79,37 @@
       ],
       "items": [
         {
-          "title": "Buffett’s Ultimate Edge",
-          "url": "https://www.youtube.com/watch?v=rVAsVVGE6dc",
-          "published": "2026-12-02T23:08:46+00:00",
-          "content_snippet": "Warren Buffet passed away today at 96. Did you know that most of his fortune came after his 60th birthday? At the age, most business owners would cash out and retire. Buffet kept going for another three decades. His lifelong edge? Pure endurance. RIP to a true legend. *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http",
+          "title": "3 Signs You're Right a Lot",
+          "url": "https://www.youtube.com/watch?v=cP-ehE0Dhlo",
+          "published": "2026-12-04T16:09:52+00:00",
+          "content_snippet": "What makes someone right a lot? According to Jeff Bezos, there were three tell-tale signs: 1. You’re a skeptical optimist 2. You ask really good questions 3. You’re willing to change your mind a lot *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show featuring in-d",
           "source_name": "The Knowledge Project Podcast",
           "source_type": "youtube",
           "area_name": "Personal Development"
         },
         {
-          "title": "Short Evenings",
-          "url": "https://www.youtube.com/watch?v=o5qp7yl6Kcg",
-          "published": "2026-12-02T15:51:08+00:00",
-          "content_snippet": "Fuschia Sirois at Durham University and Tim Pychyl, who founded Carleton University's Procrastination Research Group, describe procrastination as mood repair. You put off the task to escape how it makes you feel, and the bill lands on your future self. Pychyl and his Carleton colleagues also found that students who forgave themselves for procrastinating before one exam procrastinated less before the next. Sirois, F., & Pychyl, T. (2013). Procrastination and the priority of short-term mood regula",
+          "title": "Why Unhappy People All Have the Same 16 Habits",
+          "url": "https://www.youtube.com/watch?v=IJmZpi-P_-k",
+          "published": "2026-12-03T21:22:27+00:00",
+          "content_snippet": "Get the free one-page checklist of all 16 habits: https://www.danpink.com/habits/ Most of us think getting happier means adding something. A new job. A bigger paycheck. A better morning routine. But sometimes the best way to improve your life is subtraction. Figure out what reliably makes people miserable. Then stop doing it. In this video: How to make yourself unhappy Part 1: How to think yourself miserable (habits 1 to 6) Part 2: How to push people away (habits 7 to 9) Part 3: How to waste you",
           "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
         },
         {
-          "title": "What love bombing really is | Ramani Durvasula",
-          "url": "https://www.youtube.com/watch?v=2s-DTdhnX1k",
-          "published": "2026-12-02T17:14:19+00:00",
-          "content_snippet": "What love bombing really is | Ramani Durvasula Ramani Durvasula is a clinical psychologist and the author of It's Not You. In this clip from our full interview, she explains how love bombing works and why it moves so fast. Watch the full interview here: https://bigthink.com/series/full-interview/spotting-narcissism-durvasula/?utm_source=youtube&utm_medium=social&utm_campaign=shorts&utm_content=durvasula-short05",
+          "title": "How gaslighting actually works | Ramani Durvasula",
+          "url": "https://www.youtube.com/watch?v=lYHr5TjpVBE",
+          "published": "2026-12-04T17:10:40+00:00",
+          "content_snippet": "How gaslighting actually works | Ramani Durvasula Ramani Durvasula is a clinical psychologist and the author of It's Not You. In this clip from our full interview, she explains what separates gaslighting from ordinary lying or disagreement. Watch the full interview here: https://bigthink.com/series/full-interview/spotting-narcissism-durvasula/?utm_source=youtube&utm_medium=social&utm_campaign=shorts&utm_content=durvasula-short06",
+          "source_name": "Big Think",
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        },
+        {
+          "title": "We’re on the edge of the greatest discovery in history | Michelle Thaller, Brian Cox, David Kipping",
+          "url": "https://www.youtube.com/watch?v=kb3fTSKF96Q",
+          "published": "2026-12-04T14:00:11+00:00",
+          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=yt_desc Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, Brian Cox: The quantum roots of reality | Full Interview ► https://www.youtube.com/watch?v=kO41iURud9c In the summer of 1950, Enrico Fermi interrupted a lunchtime debate about flying sauc",
           "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
@@ -105,98 +128,7 @@
         "data-platform",
         "data-engineering"
       ],
-      "items": [
-        {
-          "title": "What’s New in Apache Airflow® 3.4",
-          "url": "https://www.astronomer.io/events/webinars/whats-new-in-apache-airflow-3-4-video/?utm_campaign=20261209-webinar-whats-new-in-airflow-3.4&utm_medium=paidmedia&utm_source=data-engineering-weekly",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "Are you writing weird workarounds to get loops in your pipelines or scrolling an endless list of Dags to find the one you need? Not anymore with Airflow 3.4.\nThe new Loops feature lets you repeat a task group until an exit condition is met or you’ve hit a limit. This opens Airflow up to any process that needs to iterate or converge, from processing paginated or nested data to improving AI output based on AI and human feedback. Not to mention long awaited Dag folders!\nIn this webinar, we’ll cover",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "SAP BusinessObjects | Business Intelligence (BI) Platform & Suite",
-          "url": "https://www.sap.com/products/data-cloud/bi-platform.html?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "SAP BusinessObjects Business Intelligence suite\nMake better, more informed decisions with access to real-time insights on a single, scalable platform.\nWhat is SAP BusinessObjects Business Intelligence?\nSAP BusinessObjects Business Intelligence is a centralized suite for data reporting, visualization, and sharing. As the on-premises BI layer for SAPâs Business Technology Platform, it transforms data into useful insights, available anytime, anywhere.\nShare insights and make better decisions with t",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Palantir",
-          "url": "https://www.palantir.com/docs/foundry/ontology/overview?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "The Palantir Ontology is an operational layer for the organization. The Ontology sits on top of the digital assets integrated into the Palantir platform (datasets, virtual tables, and models) and connects them to their real-world counterparts, ranging from physical assets like plants, equipment, and products to concepts like customer orders or financial transactions. In many settings, the Ontology serves as a digital twin of the organization, containing both the semantic elements (objects, prope",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "The Self-Organizing Data Stack",
-          "url": "https://www.dataengineeringweekly.com/p/the-self-organizing-data-stack?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "Today, a data engineer does two jobs: they decide which tables should exist(Data Modeling), and they hand-wire the orchestration engine—schedules, dependencies, retries, and backfills—to keep them current. When a new business requirement arrives a month later with a slightly different question, the engineer faces a choice: spend three days reverse-engineering someone else’s fragile DAG—learning its unwritten assumptions and risking silent downstream breakage—or copy-paste the SQL and build a new",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "How Grab built Scarlet: the AI teammate that turns a Slack message into a production data pipeline",
-          "url": "https://engineering.grab.com/how-grab-built-scarlet-blog?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "How Grab built Scarlet: the AI teammate that turns a Slack message into a production data pipeline\nIntroduction\nIn the blog From firefighting to building, we described the agents our Analytics Data Warehouse (ADW) team built to take routine work off data engineers. Scarlet was the Enhancement Agent in that post. It read a ticket, wrote the change, and opened a merge request (MR) for an engineer to review. A routine enhancement dropped from about a day to one or two hours.\nThen other teams asked ",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension | NVIDIA Technical Blog",
-          "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing query times helps keep analytics responsive and can lower compute costs.\nNVIDIA and DuckLabs collaborated to release Sirius as a DuckDB core extension, bringing GPU acceleration to DuckDB’s analytical query engine. With two SQL commands, you can install and load Sirius to accelerate supported analytical queries on NVIDIA GPUs without rewri",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Beyond the Databricks and ClickHouse Benchmarks: From 12k to 125k QPS on Open Tables with StarTree",
-          "url": "https://startree.ai/resources/beyond-databricks-and-clickhouse-125k-qps-on-open-tables/?utm_id=701VI000019WNrsYAG&utm_source=data-engineering-weekly&utm_medium=paid&utm_campaign=2026-11-Q4-T2-Paid-SYN-Data-Engineering-Weekly-4&utm_content=blog&utm_term=lakehouse",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "The Databricks challenge\nAt Data + AI Summit in June, Databricks introduced Lakehouse//RT (codenamed Reyden) and made an argument from the main stage that we agree with almost entirely.\nIt went like this. Low-latency, high-concurrency analytic serving has been dominated by two engines, Apache Pinot and ClickHouse. This is the workload behind customer-facing dashboards, in-app metrics, and increasingly agents. Both engines sit outside the lakehouse, so teams maintain a second copy of their data t",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Iceberg CDC at Terabyte Scale Without Equality Deletes · Supermetal",
-          "url": "https://supermetal.io/blog/iceberg-index/?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "Apache Iceberg's promise is interoperability. Write a table once and query it from any engine. A CDC writer can record deleted row keys in equality delete files, leaving query engines to match those keys against data files. Snowflake and Databricks do not support them. Copy-on-Write avoids delete files by rewriting affected data files, including their unchanged rows.\nOur previous Iceberg release introduced a positional-deletes-only Merge on Read (MoR) mode to preserve the choice of query engine.",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Diskless Kafka, explained",
-          "url": "https://monedula.dev/kafka/diskless/?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "A diskless Kafka topic is written straight to object storage instead of to replicated broker disks. That removes replication traffic between zones, which in the cloud can cost more than the brokers, and it costs produce latency. Apache Kafka is designing it in KIP-1150, KIP-1163 and KIP-1164, and the Kafka Simulator runs that design in its diskless scenarios. Aiven runs its own version today in Inkless, an open source fork that keeps the batch coordinator in PostgreSQL. KafScale, an open source ",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "BigQuery let us move fast. Here's how we kept it affordable.",
-          "url": "https://sharechat.com/blogs/engineering/bigquery-let-us-move-fast-here-s-how-we-kept-it-affordable?utm_source=substack&utm_medium=email",
-          "published": "2026-11-30T04:31:00+00:00",
-          "content_snippet": "BigQuery let us move fast. Here's how we kept it affordable.\nHow a small platform team ran an 11 PB warehouse for dozens of teams without running clusters, and what we built when the bill grew.\nBigQuery has been ShareChat's data warehouse from the start. It let a small data platform team serve dozens of teams running analytics, dashboards, ML pipelines and product features on a warehouse that grew to about 11 PB, without sizing, patching or upgrading a single cluster. Analysts, data scientists a",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "The Data Engineering Show",
@@ -213,10 +145,14 @@
         {
           "source_name": "The Analytics Engineering Podcast",
           "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Data Engineering Weekly",
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
       "deduped_sources": {
-        "NextGenLakehouse": 3
+        "NextGenLakehouse": 1
       }
     },
     {
@@ -235,160 +171,159 @@
       ],
       "items": [
         {
-          "title": "AWS Ops Agent code change risk analysis is now generally available",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
-          "published": "2026-12-02T16:00:00+00:00",
-          "content_snippet": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories. Code change risk analysis uses production intelligence",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
-          "published": "2026-12-02T16:00:00+00:00",
-          "content_snippet": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
-          "published": "2026-12-02T12:00:00+00:00",
-          "content_snippet": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones. Until now, AWS Ops Agent answered networking questions by gathering resource co",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "AWS helps agents do more with your data",
-          "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
-          "published": "2026-12-02T16:31:02+00:00",
-          "content_snippet": "New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works. Agents are built on data. The ones that deliver results in production rely on the right data and on infrastructure that can keep up with them. But most of the systems where that data lives were designed for people. Agents work with data differently than people do. They move at machine speed, with th",
-          "source_name": "AWS Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Incremental rewind with Spark Declarative Pipelines",
-          "url": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
-          "published": "2026-12-02T21:40:00+00:00",
-          "content_snippet": "In data engineering, as in life, mistakes are inevitable. They can come from a variety...",
+          "title": "How to read Unity Catalog Iceberg tables on GCP",
+          "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+          "published": "2026-12-04T18:10:00+00:00",
+          "content_snippet": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "How we ship terabyte LLM models 50x faster",
-          "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
-          "published": "2026-12-02T21:35:28+00:00",
-          "content_snippet": "Databricks Unity Gateway provides capacity for frontier LLMs such as Kimi, GLM, and...",
+          "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+          "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+          "published": "2026-12-04T18:00:00+00:00",
+          "content_snippet": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Scaling oncology data extraction with Databricks",
-          "url": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
-          "published": "2026-12-02T17:00:00+00:00",
-          "content_snippet": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research...",
+          "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+          "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+          "published": "2026-12-03T23:47:00+00:00",
+          "content_snippet": "Every data collaboration conversation gets to clean rooms sooner or later, in executive...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "One more round of ideas | OpenAI at AWS re:Invent",
-          "url": "https://www.youtube.com/watch?v=4WYkWDsXSRI",
-          "published": "2026-12-03T02:47:25+00:00",
-          "content_snippet": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+          "title": "Beyond the semantic model: composable metrics for AI agents",
+          "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+          "published": "2026-12-03T21:17:56+00:00",
+          "content_snippet": "Traditional semantic models bring together the tables, relationships, and metrics...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Build end-to-end ML workflows with Genie Code",
+          "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+          "published": "2026-12-03T19:20:07+00:00",
+          "content_snippet": "Building a machine learning model is only one part of putting ML into production....",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+          "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+          "published": "2026-12-03T17:00:00+00:00",
+          "content_snippet": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Get started with dots in 5 minutes",
+          "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+          "published": "2026-12-04T18:00:05+00:00",
+          "content_snippet": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention. In this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand off your first task. You can reach your dot in ChatGPT on web, desktop, and mobile. And protip, users in the U.S., Canada, and Mexico can reach their dot through iMessage or RCS on Android. Get started with your dot in Cha",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Building Pico Cam with Codex",
-          "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-          "published": "2026-12-03T01:06:40+00:00",
-          "content_snippet": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/ Soon’s post: https://x.com/soontiago/status/2115511010794823936 Chapters 00:00 Meet Soon, the creator of Pico Cam 00:25 Take ",
+          "title": "How GoDaddy scales security with OpenAI Daybreak",
+          "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+          "published": "2026-12-04T16:00:37+00:00",
+          "content_snippet": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entrepreneurs who rely on it to build and grow their businesses. Read the full story: https://openai.com/b",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Inside Quadrillion’s “research lab in a box”",
-          "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
-          "published": "2026-12-02T23:49:37+00:00",
-          "content_snippet": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
+          "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+          "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+          "published": "2026-12-04T07:00:38+00:00",
+          "content_snippet": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to choose who can use your Site and who can edit it. 00:00 A game and a shared shopping list 00:40 Collecting design requests 00:57 Database and file storage 01:25 Sign in with ChatGPT 01:54 Sharing on a personal plan 02:51 Workspace viewers and editors",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Unleash your creativity with Codex",
-          "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
-          "published": "2026-12-02T20:42:54+00:00",
-          "content_snippet": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
+          "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+          "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
+          "published": "2026-12-04T07:00:26+00:00",
+          "content_snippet": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we show you how to connect your own Slack account and review the message before you post it. 00:00 How plugins work with Sites 00:39 Build a dashboard with connected tools 01:27 Schedule dashboard updates 02:01 A visitor’s Slack connection 02:39 Gmail drafts from",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Meet your dot in ChatGPT | Will",
-          "url": "https://www.youtube.com/watch?v=psqFjxfPap0",
-          "published": "2026-12-02T20:17:07+00:00",
-          "content_snippet": "Will’s dot takes on software builds and code reviews, helping him bring ideas to life without spending his whole day at a screen.",
+          "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+          "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
+          "published": "2026-12-04T07:00:15+00:00",
+          "content_snippet": "So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a comic book portrait of yourself. We’ll show you how to get started with the OpenAI API, how to choose a model and how API billing differs from your ChatGPT subscription. 00:00 What the OpenAI API does 00:33 The OpenAI Developers plugin and API keys 01:05 How API billing works 01:23 A comic book photo booth 01:54 Translating menus and reading",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Meet your dot in ChatGPT | James",
-          "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI",
-          "published": "2026-12-02T20:17:05+00:00",
-          "content_snippet": "James’ dot catches paperwork errors before they delay permits, giving him more time to win construction jobs and get home to his family.",
+          "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+          "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+          "published": "2026-12-04T07:00:12+00:00",
+          "content_snippet": "You can call your dot to make changes to a Site while you’re on the go. We try it with a Site for booking courts and ask to see how it would look in dark mode. If you’d like to see the before and after every time, we’ll show you how to add that to your dot’s custom instructions. 00:00 What your dot can do with Sites 00:33 A call to request dark mode 01:09 Custom instructions for previews",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Meet your dot in ChatGPT | Keith",
-          "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
-          "published": "2026-12-02T20:17:03+00:00",
-          "content_snippet": "Keith’s dot helps turn photos of aging servers into a cloud migration plan, freeing him to solve bigger IT problems for his clients.",
+          "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+          "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
+          "published": "2026-12-04T07:00:10+00:00",
+          "content_snippet": "In this series, we share a few tips for building with ChatGPT Sites. You don’t have to be a developer to get started. In this first episode, we build an app to plan and log our runs. One tip: ask ChatGPT to show you three layouts before it starts building. You can mix and match the bits you like. In the next four episodes, we’ll cover sharing your Site, connecting other tools, adding AI and making changes with your dot. 00:00 What you can build with ChatGPT Sites 00:24 Describe the running app 0",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Meet your dot in ChatGPT | Michael",
-          "url": "https://www.youtube.com/watch?v=Xt6HDJornW0",
-          "published": "2026-12-02T20:17:00+00:00",
-          "content_snippet": "Michael’s dot handles licensing emails and client requests, freeing him to explore new sounds without the admin hanging over him.",
+          "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+          "url": "https://www.youtube.com/watch?v=Rfe_6ItDEiI",
+          "published": "2026-12-04T03:46:51+00:00",
+          "content_snippet": "A little learning, a lot of building. https://openai.com/events/aws-reinvent/",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Meet your dot in ChatGPT | Sarah",
-          "url": "https://www.youtube.com/watch?v=zjEKT_R5UaU",
-          "published": "2026-12-02T20:16:57+00:00",
-          "content_snippet": "Sarah’s dot coordinates school pickups and pulls podcast numbers, giving her more headspace for her business and her kids.",
+          "title": "Built-in delegation with Decisions",
+          "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
+          "published": "2026-12-04T02:50:36+00:00",
+          "content_snippet": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how to configure delegation. We’ll also explore Decisions triggers, which can monitor what the user or GPT-Live says during a call. 00:00 The Decisions API 00:19 Predicate, choice, and score 00:40 Configuring Decisions delegation 01:02 Decisions triggers Explore the full course and try this lesson’s interactive tutorial. https://developers.ope",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Meet the team. Meet your dot. | OpenAI at AWS re:Invent",
-          "url": "https://www.youtube.com/watch?v=_fbg1IIJGCg",
-          "published": "2026-12-02T19:40:11+00:00",
-          "content_snippet": "Another day at the OpenAI booth at AWS re:Invent. Meet the team, explore the demos, and meet your dot. Come by 👋 https://openai.com/events/aws-reinvent/",
+          "title": "Built-in delegation with Responses",
+          "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
+          "published": "2026-12-04T02:50:36+00:00",
+          "content_snippet": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegation, then configure the Responses integration and follow a request through the backend and its tools. 00:00 Introduction to delegation 00:32 Built-in and client delegation 01:15 Application responsibilities 01:33 Configuring Responses delegation 02:13 Delegation and tool calls Explore the full course and try this lesson’s interactive tutor",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         }
       ],
       "errors": [
+        {
+          "source_name": "AWS What's New",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "AWS Blog",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
@@ -413,28 +348,37 @@
       ],
       "items": [
         {
-          "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
-          "url": "https://www.youtube.com/watch?v=EQHbmhPT4oY",
-          "published": "2026-12-03T01:00:26+00:00",
-          "content_snippet": "An AI connector does not turn decades of private equity folders into a usable database. Joe Zein walks through the engineering work between those two states: deduplication, document parsing, typed extraction and entity resolution. He explains why the system of record lives in Postgres, where graph computations help, and how scoped MCP tools, human review and ongoing intake keep institutional knowledge usable for agents. Speaker info: - https://soallabs.com/ Timestamps: 0:00 - Turning private equ",
+          "title": "Fighting Slop — Ankit Jain, Aviator",
+          "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
+          "published": "2026-12-04T14:00:02+00:00",
+          "content_snippet": "Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codifying repeated comments, proving behavior, debating decisions and owning guardrails. Concrete examples show where deterministic checks help and why humans still need to understand the system. Speaker i",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Closing the Agentic Loop — Kent C. Dodds",
-          "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
-          "published": "2026-12-02T20:00:22+00:00",
-          "content_snippet": "Kent C. Dodds shows how he manages a 1.5 million line codebase with coding agents. He walks through the workflow behind Kody, using a map of reusable primitives, architectural decision records and a short AGENTS.md to guide implementation. Pull request contracts and deterministic shipping checks keep intent and verification explicit. Friction logs, feature flags, tested backups and production feedback complete a loop that leaves humans focused on product decisions and outcomes. Speaker info: - h",
+          "title": "Should This Merge? — Itamar Friedman, Qodo",
+          "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+          "published": "2026-12-04T01:00:05+00:00",
+          "content_snippet": "A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can route routine pull requests toward automatic approval while escalating uncertain or consequential changes to people. Speaker info: - https://www.linkedin.com/in/itamarf/ - https://www.qodo.ai/ Timestamp",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
-          "url": "https://www.youtube.com/watch?v=L7hEflQAQeg",
-          "published": "2026-12-02T14:00:24+00:00",
-          "content_snippet": "Not every step in an automation needs a general purpose LLM. Chibi Vikram and Kevin Bernstein show how UiPath combines deterministic workflows, fast Jev decisions and deeper agent reasoning in Maestro Flow. A live fraud investigation leads into experiments with tournament reranking and email classification, illustrating how evaluation driven search can uncover useful architectures and concentrate expensive reasoning where it adds value. Speaker info: Chibi Vikram: - https://www.linkedin.com/in/c",
+          "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+          "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+          "published": "2026-12-03T20:00:08+00:00",
+          "content_snippet": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are reusable and which belong to your application. Speaker info: - https://x.com/TejasKumar_ - https://www.linkedin.com/in/tejasq/ - https://tej.as/b",
+          "source_name": "AI Engineer",
+          "source_type": "youtube",
+          "area_name": "AI & Machine Learning"
+        },
+        {
+          "title": "What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs",
+          "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
+          "published": "2026-12-03T14:00:37+00:00",
+          "content_snippet": "A two minute coding agent turn can break a builder’s flow. Natalie Serrino of Gimlet Labs shows why inference latency changes what developers can build. She explains the tradeoff between token speed and throughput, demonstrates heterogeneous inference across accelerators, and explores tool calls as the next bottleneck. A security demo contrasts detecting an attack afterward with blocking it in the request path. Speaker info: - https://x.com/nserrino - https://www.linkedin.com/in/natalieserrino/ ",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -444,5 +388,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 11
+  "deduped_count": 12
 }
