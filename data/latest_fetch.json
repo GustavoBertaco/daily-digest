@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:21:06Z",
+  "fetched_at": "2026-12-05T18:23:46Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,28 +14,19 @@
       ],
       "items": [
         {
-          "title": "The \"Friday off\" thundering herd",
-          "url": "https://www.youtube.com/watch?v=9E-5twUHNTM",
-          "published": "2026-12-04T14:00:22+00:00",
-          "content_snippet": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Why Microsoft made voluntary exit offers",
-          "url": "https://www.youtube.com/watch?v=xxkW7kxN5JI",
-          "published": "2026-12-03T16:00:07+00:00",
+          "title": "Why adopting AI is not like adopting React",
+          "url": "https://www.youtube.com/watch?v=Bhjbe9i5tCs",
+          "published": "2026-12-05T14:00:31+00:00",
           "content_snippet": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
           "area_name": "Technology"
         },
         {
-          "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-          "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
-          "published": "2026-12-02T18:00:15+00:00",
-          "content_snippet": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly simple: Where you change the input matters, not just how much of it you change. The full-strength cipher remains secure, and there’s no need to stop using it. As is sta",
+          "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "published": "2026-12-04T18:56:54+00:00",
+          "content_snippet": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set of documents, a small subset of relevant context can be selected to ensure ads recommendations take long-",
           "source_name": "Meta Engineering",
           "source_type": "rss",
           "area_name": "Technology"
@@ -79,44 +70,28 @@
       ],
       "items": [
         {
-          "title": "3 Signs You're Right a Lot",
-          "url": "https://www.youtube.com/watch?v=cP-ehE0Dhlo",
-          "published": "2026-12-04T16:09:52+00:00",
-          "content_snippet": "What makes someone right a lot? According to Jeff Bezos, there were three tell-tale signs: 1. You’re a skeptical optimist 2. You ask really good questions 3. You’re willing to change your mind a lot *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show featuring in-d",
+          "title": "Stop Trying to Create a Category",
+          "url": "https://www.youtube.com/watch?v=H4c3f-T4zpk",
+          "published": "2026-12-05T12:40:12+00:00",
+          "content_snippet": "Is your product really a brand new category? Probably not. April Dunford, positioning expert and author of Obviously Awesome, sees companies try it all the time. \"We don't have any competition. This is a brand new thing.\" When there's an obvious spot in a big sub-segment of an existing category, take it. In her words, it's \"way easier to sell, way easier to tell the story, way easier to do deals.\" *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish Li",
           "source_name": "The Knowledge Project Podcast",
           "source_type": "youtube",
           "area_name": "Personal Development"
         },
         {
-          "title": "Why Unhappy People All Have the Same 16 Habits",
-          "url": "https://www.youtube.com/watch?v=IJmZpi-P_-k",
-          "published": "2026-12-03T21:22:27+00:00",
-          "content_snippet": "Get the free one-page checklist of all 16 habits: https://www.danpink.com/habits/ Most of us think getting happier means adding something. A new job. A bigger paycheck. A better morning routine. But sometimes the best way to improve your life is subtraction. Figure out what reliably makes people miserable. Then stop doing it. In this video: How to make yourself unhappy Part 1: How to think yourself miserable (habits 1 to 6) Part 2: How to push people away (habits 7 to 9) Part 3: How to waste you",
+          "title": "How to Have a Good Day",
+          "url": "https://www.youtube.com/watch?v=epBBSeWKYJM",
+          "published": "2026-12-05T14:12:13+00:00",
+          "content_snippet": "The study behind this is unusually practical. Dunigan Folk, Mirka Henninger and Elizabeth Dunn at the University of British Columbia took two waves of the American Time Use Survey, more than 15,000 people accounting for how they spent a single day, and used machine learning to find what separated a better-than-typical day from an ordinary one. The thresholds are the useful part. Socializing helped, and then flattened out after about two hours. Work didn't hurt a day until it passed six. Passive ",
           "source_name": "Daniel Pink",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "How gaslighting actually works | Ramani Durvasula",
-          "url": "https://www.youtube.com/watch?v=lYHr5TjpVBE",
-          "published": "2026-12-04T17:10:40+00:00",
-          "content_snippet": "How gaslighting actually works | Ramani Durvasula Ramani Durvasula is a clinical psychologist and the author of It's Not You. In this clip from our full interview, she explains what separates gaslighting from ordinary lying or disagreement. Watch the full interview here: https://bigthink.com/series/full-interview/spotting-narcissism-durvasula/?utm_source=youtube&utm_medium=social&utm_campaign=shorts&utm_content=durvasula-short06",
-          "source_name": "Big Think",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "We’re on the edge of the greatest discovery in history | Michelle Thaller, Brian Cox, David Kipping",
-          "url": "https://www.youtube.com/watch?v=kb3fTSKF96Q",
-          "published": "2026-12-04T14:00:11+00:00",
-          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=yt_desc Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, Brian Cox: The quantum roots of reality | Full Interview ► https://www.youtube.com/watch?v=kO41iURud9c In the summer of 1950, Enrico Fermi interrupted a lunchtime debate about flying sauc",
-          "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "Big Think": 3
+      }
     },
     {
       "name": "Data Platform",
@@ -139,6 +114,10 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "NextGenLakehouse",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "The Data Stack Show",
           "error": "No items returned (feed empty or all outside time window)"
         },
@@ -151,9 +130,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "NextGenLakehouse": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Providers Updates",
@@ -171,145 +148,37 @@
       ],
       "items": [
         {
-          "title": "How to read Unity Catalog Iceberg tables on GCP",
-          "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
-          "published": "2026-12-04T18:10:00+00:00",
-          "content_snippet": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...",
+          "title": "AWS Interconnect - last mile is now generally available with Megaport",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+          "published": "2026-12-04T22:55:00+00:00",
+          "content_snippet": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations wi",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Fair and adaptive admission control for multi-tenant systems",
+          "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+          "published": "2026-12-04T21:20:00+00:00",
+          "content_snippet": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "How partners use Lakebase Postgres branching on Azure Databricks",
-          "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-          "published": "2026-12-04T18:00:00+00:00",
-          "content_snippet": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
-          "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
-          "published": "2026-12-03T23:47:00+00:00",
-          "content_snippet": "Every data collaboration conversation gets to clean rooms sooner or later, in executive...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Beyond the semantic model: composable metrics for AI agents",
-          "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
-          "published": "2026-12-03T21:17:56+00:00",
-          "content_snippet": "Traditional semantic models bring together the tables, relationships, and metrics...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Build end-to-end ML workflows with Genie Code",
-          "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
-          "published": "2026-12-03T19:20:07+00:00",
-          "content_snippet": "Building a machine learning model is only one part of putting ML into production....",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
-          "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
-          "published": "2026-12-03T17:00:00+00:00",
-          "content_snippet": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Get started with dots in 5 minutes",
-          "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
-          "published": "2026-12-04T18:00:05+00:00",
-          "content_snippet": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention. In this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand off your first task. You can reach your dot in ChatGPT on web, desktop, and mobile. And protip, users in the U.S., Canada, and Mexico can reach their dot through iMessage or RCS on Android. Get started with your dot in Cha",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "published": "2026-12-05T00:00:00+00:00",
+          "content_snippet": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on wh",
+          "source_name": "Anthropic News",
+          "source_type": "website",
           "area_name": "Providers Updates"
         },
         {
           "title": "How GoDaddy scales security with OpenAI Daybreak",
-          "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
-          "published": "2026-12-04T16:00:37+00:00",
+          "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc",
+          "published": "2026-12-04T22:31:42+00:00",
           "content_snippet": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entrepreneurs who rely on it to build and grow their businesses. Read the full story: https://openai.com/b",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
-          "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
-          "published": "2026-12-04T07:00:38+00:00",
-          "content_snippet": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to choose who can use your Site and who can edit it. 00:00 A game and a shared shopping list 00:40 Collecting design requests 00:57 Database and file storage 01:25 Sign in with ChatGPT 01:54 Sharing on a personal plan 02:51 Workspace viewers and editors",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
-          "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
-          "published": "2026-12-04T07:00:26+00:00",
-          "content_snippet": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we show you how to connect your own Slack account and review the message before you post it. 00:00 How plugins work with Sites 00:39 Build a dashboard with connected tools 01:27 Schedule dashboard updates 02:01 A visitor’s Slack connection 02:39 Gmail drafts from",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
-          "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
-          "published": "2026-12-04T07:00:15+00:00",
-          "content_snippet": "So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a comic book portrait of yourself. We’ll show you how to get started with the OpenAI API, how to choose a model and how API billing differs from your ChatGPT subscription. 00:00 What the OpenAI API does 00:33 The OpenAI Developers plugin and API keys 01:05 How API billing works 01:23 A comic book photo booth 01:54 Translating menus and reading",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
-          "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
-          "published": "2026-12-04T07:00:12+00:00",
-          "content_snippet": "You can call your dot to make changes to a Site while you’re on the go. We try it with a Site for booking courts and ask to see how it would look in dark mode. If you’d like to see the before and after every time, we’ll show you how to add that to your dot’s custom instructions. 00:00 What your dot can do with Sites 00:33 A call to request dark mode 01:09 Custom instructions for previews",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
-          "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
-          "published": "2026-12-04T07:00:10+00:00",
-          "content_snippet": "In this series, we share a few tips for building with ChatGPT Sites. You don’t have to be a developer to get started. In this first episode, we build an app to plan and log our runs. One tip: ask ChatGPT to show you three layouts before it starts building. You can mix and match the bits you like. In the next four episodes, we’ll cover sharing your Site, connecting other tools, adding AI and making changes with your dot. 00:00 What you can build with ChatGPT Sites 00:24 Describe the running app 0",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
-          "url": "https://www.youtube.com/watch?v=Rfe_6ItDEiI",
-          "published": "2026-12-04T03:46:51+00:00",
-          "content_snippet": "A little learning, a lot of building. https://openai.com/events/aws-reinvent/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Built-in delegation with Decisions",
-          "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
-          "published": "2026-12-04T02:50:36+00:00",
-          "content_snippet": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how to configure delegation. We’ll also explore Decisions triggers, which can monitor what the user or GPT-Live says during a call. 00:00 The Decisions API 00:19 Predicate, choice, and score 00:40 Configuring Decisions delegation 01:02 Decisions triggers Explore the full course and try this lesson’s interactive tutorial. https://developers.ope",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Built-in delegation with Responses",
-          "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
-          "published": "2026-12-04T02:50:36+00:00",
-          "content_snippet": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegation, then configure the Responses integration and follow a request through the backend and its tools. 00:00 Introduction to delegation 00:32 Built-in and client delegation 01:15 Application responsibilities 01:33 Configuring Responses delegation 02:13 Delegation and tool calls Explore the full course and try this lesson’s interactive tutor",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
@@ -317,15 +186,7 @@
       ],
       "errors": [
         {
-          "source_name": "AWS What's New",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
           "source_name": "AWS Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -348,37 +209,28 @@
       ],
       "items": [
         {
-          "title": "Fighting Slop — Ankit Jain, Aviator",
-          "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
-          "published": "2026-12-04T14:00:02+00:00",
-          "content_snippet": "Four times as many pull requests overwhelmed Aviator’s existing review process, Ankit Jain reports. He explains how his nine engineer team moved from reading diffs to reviewing intent, decisions and evidence. His six step framework covers agents arguing before a pull request, capturing intent, codifying repeated comments, proving behavior, debating decisions and owning guardrails. Concrete examples show where deterministic checks help and why humans still need to understand the system. Speaker i",
+          "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+          "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
+          "published": "2026-12-05T14:00:24+00:00",
+          "content_snippet": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues for fast iteration that protects human judgment. Speaker info: - https://www.ishaand.com/ - https://x",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Should This Merge? — Itamar Friedman, Qodo",
-          "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
-          "published": "2026-12-04T01:00:05+00:00",
-          "content_snippet": "A code review can find no defects and still approve a risky change. Itamar Friedman explains how to assess merge risk through three separate signals: blast radius, behavioral complexity and potential damage. He shows how concise explanations, repeated risk checks and different review policies can route routine pull requests toward automatic approval while escalating uncertain or consequential changes to people. Speaker info: - https://www.linkedin.com/in/itamarf/ - https://www.qodo.ai/ Timestamp",
+          "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+          "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+          "published": "2026-12-05T00:00:29+00:00",
+          "content_snippet": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts. Speaker info: - https://www.fivetran.com/peopl",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
-          "url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
-          "published": "2026-12-03T20:00:08+00:00",
-          "content_snippet": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are reusable and which belong to your application. Speaker info: - https://x.com/TejasKumar_ - https://www.linkedin.com/in/tejasq/ - https://tej.as/b",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs",
-          "url": "https://www.youtube.com/watch?v=5cLSqc4i3WY",
-          "published": "2026-12-03T14:00:37+00:00",
-          "content_snippet": "A two minute coding agent turn can break a builder’s flow. Natalie Serrino of Gimlet Labs shows why inference latency changes what developers can build. She explains the tradeoff between token speed and throughput, demonstrates heterogeneous inference across accelerators, and explores tool calls as the next bottleneck. A security demo contrasts detecting an attack afterward with blocking it in the request path. Speaker info: - https://x.com/nserrino - https://www.linkedin.com/in/natalieserrino/ ",
+          "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+          "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+          "published": "2026-12-04T20:00:27+00:00",
+          "content_snippet": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks. Speaker info: Ross Cefalu: - https://www.linkedin.com/in/rcefalu/ Dex Horthy",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -388,5 +240,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 12
+  "deduped_count": 30
 }
