@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T18:23:46Z",
+  "fetched_at": "2026-12-06T18:14:01Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,26 +12,7 @@
         "technology",
         "software"
       ],
-      "items": [
-        {
-          "title": "Why adopting AI is not like adopting React",
-          "url": "https://www.youtube.com/watch?v=Bhjbe9i5tCs",
-          "published": "2026-12-05T14:00:31+00:00",
-          "content_snippet": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-          "published": "2026-12-04T18:56:54+00:00",
-          "content_snippet": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set of documents, a small subset of relevant context can be selected to ensure ads recommendations take long-",
-          "source_name": "Meta Engineering",
-          "source_type": "rss",
-          "area_name": "Technology"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "Airbnb Tech",
@@ -43,7 +24,9 @@
         }
       ],
       "deduped_sources": {
-        "Netflix Tech Blog": 1
+        "The Pragmatic Engineer": 3,
+        "Netflix Tech Blog": 1,
+        "Meta Engineering": 2
       }
     },
     {
@@ -70,27 +53,19 @@
       ],
       "items": [
         {
-          "title": "Stop Trying to Create a Category",
-          "url": "https://www.youtube.com/watch?v=H4c3f-T4zpk",
-          "published": "2026-12-05T12:40:12+00:00",
-          "content_snippet": "Is your product really a brand new category? Probably not. April Dunford, positioning expert and author of Obviously Awesome, sees companies try it all the time. \"We don't have any competition. This is a brand new thing.\" When there's an obvious spot in a big sub-segment of an existing category, take it. In her words, it's \"way easier to sell, way easier to tell the story, way easier to do deals.\" *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish Li",
+          "title": "This Is What an Excellent Brainstorming Session Looks Like",
+          "url": "https://www.youtube.com/watch?v=nQm3K1QW4NM",
+          "published": "2026-12-06T11:57:13+00:00",
+          "content_snippet": "The key to brainstorming 100 ideas an hour: 1. Don’t say no, ask how 2. Keep negativity out of the room 3. Fidget with something while you think Former Amazon board member Bing Gordon explains how this looks in practice. *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is",
           "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "How to Have a Good Day",
-          "url": "https://www.youtube.com/watch?v=epBBSeWKYJM",
-          "published": "2026-12-05T14:12:13+00:00",
-          "content_snippet": "The study behind this is unusually practical. Dunigan Folk, Mirka Henninger and Elizabeth Dunn at the University of British Columbia took two waves of the American Time Use Survey, more than 15,000 people accounting for how they spent a single day, and used machine learning to find what separated a better-than-typical day from an ordinary one. The thresholds are the useful part. Socializing helped, and then flattened out after about two hours. Work didn't hurt a day until it passed six. Passive ",
-          "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
       "deduped_sources": {
-        "Big Think": 3
+        "Daniel Pink": 2,
+        "Big Think": 2
       }
     },
     {
@@ -146,47 +121,22 @@
         "anthropic",
         "databricks"
       ],
-      "items": [
-        {
-          "title": "AWS Interconnect - last mile is now generally available with Megaport",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-          "published": "2026-12-04T22:55:00+00:00",
-          "content_snippet": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations wi",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Fair and adaptive admission control for multi-tenant systems",
-          "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
-          "published": "2026-12-04T21:20:00+00:00",
-          "content_snippet": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "published": "2026-12-05T00:00:00+00:00",
-          "content_snippet": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on wh",
-          "source_name": "Anthropic News",
-          "source_type": "website",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How GoDaddy scales security with OpenAI Daybreak",
-          "url": "https://www.youtube.com/watch?v=v_8JKG3rwQc",
-          "published": "2026-12-04T22:31:42+00:00",
-          "content_snippet": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entrepreneurs who rely on it to build and grow their businesses. Read the full story: https://openai.com/b",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        }
-      ],
+      "items": [],
       "errors": [
         {
+          "source_name": "AWS What's New",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "AWS Blog",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Databricks Blog",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -194,7 +144,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "OpenAI": 10
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -209,28 +161,19 @@
       ],
       "items": [
         {
-          "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
-          "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
-          "published": "2026-12-05T14:00:24+00:00",
-          "content_snippet": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues for fast iteration that protects human judgment. Speaker info: - https://www.ishaand.com/ - https://x",
+          "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+          "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+          "published": "2026-12-06T14:00:30+00:00",
+          "content_snippet": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead. Speaker info: - https://philipkiely.com/ - htt",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
-          "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
-          "published": "2026-12-05T00:00:29+00:00",
-          "content_snippet": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces the AGENTS schema for database metadata, and demonstrates an F1 analyst combining structured queries with vector search over press conference transcripts. Speaker info: - https://www.fivetran.com/peopl",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
-          "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
-          "published": "2026-12-04T20:00:27+00:00",
-          "content_snippet": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks. Speaker info: Ross Cefalu: - https://www.linkedin.com/in/rcefalu/ Dex Horthy",
+          "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+          "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+          "published": "2026-12-05T20:00:06+00:00",
+          "content_snippet": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matters before pursuing more open ended systems. Speaker info: - https://x.com/yacinelearning - https://w",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -240,5 +183,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 30
+  "deduped_count": 29
 }
