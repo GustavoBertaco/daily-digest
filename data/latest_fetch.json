@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T18:14:01Z",
+  "fetched_at": "2026-12-07T23:16:11Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,7 +12,44 @@
         "technology",
         "software"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "Why Satya Nadella loves decision models",
+          "url": "https://www.youtube.com/watch?v=ZwgpQoF6094",
+          "published": "2026-12-07T15:30:03+00:00",
+          "content_snippet": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        },
+        {
+          "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+          "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+          "published": "2026-12-07T17:01:02+00:00",
+          "content_snippet": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion. Measuring ad e",
+          "source_name": "Netflix Tech Blog",
+          "source_type": "rss",
+          "area_name": "Technology"
+        },
+        {
+          "title": "Meta Is Contributing Velox to the Linux Foundation",
+          "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+          "published": "2026-12-07T17:06:43+00:00",
+          "content_snippet": "Today, we’re announcing that Velox , Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development. We are also announcing the intent to launch the Velox Foundation, a vendor-neutral home to promote the adoption and development of the open-source libraries, APIs, and engines that make up the Velox",
+          "source_name": "Meta Engineering",
+          "source_type": "rss",
+          "area_name": "Technology"
+        },
+        {
+          "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "published": "2026-12-07T17:00:57+00:00",
+          "content_snippet": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one team launch a model with twice the compute per request on roughly the same footprint as its predecessor. Our big",
+          "source_name": "Meta Engineering",
+          "source_type": "rss",
+          "area_name": "Technology"
+        }
+      ],
       "errors": [
         {
           "source_name": "Airbnb Tech",
@@ -23,11 +60,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "The Pragmatic Engineer": 3,
-        "Netflix Tech Blog": 1,
-        "Meta Engineering": 2
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Product Management",
@@ -53,19 +86,19 @@
       ],
       "items": [
         {
-          "title": "This Is What an Excellent Brainstorming Session Looks Like",
-          "url": "https://www.youtube.com/watch?v=nQm3K1QW4NM",
-          "published": "2026-12-06T11:57:13+00:00",
-          "content_snippet": "The key to brainstorming 100 ideas an hour: 1. Don’t say no, ask how 2. Keep negativity out of the room 3. Fidget with something while you think Former Amazon board member Bing Gordon explains how this looks in practice. *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is",
-          "source_name": "The Knowledge Project Podcast",
+          "title": "Corporate Bullsh*t",
+          "url": "https://www.youtube.com/watch?v=2k7spjXb4KU",
+          "published": "2026-12-07T12:08:50+00:00",
+          "content_snippet": "Item one on the actual scale: \"Working at the intersection of cross-collateralization and blue-sky thinking, we will actualize a renewed level of cradle-to-grave credentialing and end-state vision in a world defined by architecting to potentiate on a vertical landscape.\" If that read as strategy, you're who the scale was built to find. Two more findings from the paper. The people who scored high were also the most likely to call their boss inspirational and transformational. And they were more l",
+          "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
       "deduped_sources": {
-        "Daniel Pink": 2,
-        "Big Think": 2
+        "The Knowledge Project Podcast": 3,
+        "Big Think": 1
       }
     },
     {
@@ -121,18 +154,137 @@
         "anthropic",
         "databricks"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+          "published": "2026-12-07T20:00:00+00:00",
+          "content_snippet": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS ",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Quick introduces usage datasets for organization-wide observability",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+          "published": "2026-12-07T19:00:00+00:00",
+          "content_snippet": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rate responses. This gives organizations the visibility they need for usage reporting, resource planning, and internal cost allocation. A guided, open source setup script delivers Quick usage logs to an ",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS HealthOmics now supports up to 60K run parameters",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+          "published": "2026-12-07T17:34:00+00:00",
+          "content_snippet": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs across multiple runs or restructuring your workflow. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully m",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+          "published": "2026-12-07T17:30:00+00:00",
+          "content_snippet": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow workflow to different datasets, cost targets, and operational requirements. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthro",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+          "published": "2026-12-07T17:00:00+00:00",
+          "content_snippet": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows. By default, HealthOmics organizes run outputs under additional prefixes, incl",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Introducing the new Amazon Bedrock console",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+          "published": "2026-12-07T15:43:00+00:00",
+          "content_snippet": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production. Start in the model catalog to discover the latest frontier and open-weight models from leading providers, then compare them in W",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+          "published": "2026-12-07T15:11:00+00:00",
+          "content_snippet": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without switching endpoints, and use it with cross-Region inference to route requests across AWS Regions for higher throughput. Web Search is a built-in, server-side tool that performs web search entirely within",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+          "published": "2026-12-07T14:35:00+00:00",
+          "content_snippet": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud. ElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose fro",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "content_snippet": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language. The set of languages is configured in a single flow block, eliminating the need for conditional logic o",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+          "published": "2026-12-07T08:00:00+00:00",
+          "content_snippet": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs. To learn more about convers",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+          "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+          "published": "2026-12-07T19:00:00+00:00",
+          "content_snippet": "We’re excited to announce the Beta of Vector Optimization, which uses a vector index...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
+          "url": "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
+          "published": "2026-12-07T16:45:00+00:00",
+          "content_snippet": "Verana Health converts raw, unstructured clinical data into high-fidelity, regulatory-grade...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data",
+          "url": "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
+          "published": "2026-12-07T14:26:29+00:00",
+          "content_snippet": "Organizations want to run real-time analytics on live transactional data without sacrificing consistency...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+          "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+          "published": "2026-12-07T20:26:37+00:00",
+          "content_snippet": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They found smart professionals spending their time on human copy-paste. In this Startup Spotlight, hear wh",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        }
+      ],
       "errors": [
         {
-          "source_name": "AWS What's New",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
           "source_name": "AWS Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Databricks Blog",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -144,9 +296,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "OpenAI": 10
-      }
+      "deduped_sources": {}
     },
     {
       "name": "AI & Machine Learning",
@@ -161,19 +311,46 @@
       ],
       "items": [
         {
-          "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
-          "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
-          "published": "2026-12-06T14:00:30+00:00",
-          "content_snippet": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead. Speaker info: - https://philipkiely.com/ - htt",
+          "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
+          "url": "https://www.youtube.com/watch?v=ijF-QqQzsZM",
+          "published": "2026-12-06T03:09:11+00:00",
+          "content_snippet": "Live from the Hilton Sydney, join the Day 2 keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 2: Tuesday, December 8, 2026 Keynote programme: 9:00–11:00 AM Sydney (AEDT / UTC+11) US start: Monday, December 7 at 1:00 PM Pacific / 4:00 PM Central / 5:00 PM Eastern Venue: Hilton Sydney, Australia Day 2 keynote lineup (Sydney time): 9:00 AM — Welcome to day two 9:05 AM — The State of Open Source AI — Raffi Krikorian, Mozilla 9:25 AM — Who Keeps It ",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
-          "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
-          "published": "2026-12-05T20:00:06+00:00",
-          "content_snippet": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matters before pursuing more open ended systems. Speaker info: - https://x.com/yacinelearning - https://w",
+          "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+          "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+          "published": "2026-12-07T20:00:11+00:00",
+          "content_snippet": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it. Speaker info: - https://www.philschmid.de/ - https://github.com/philschmid - https://www.p",
+          "source_name": "AI Engineer",
+          "source_type": "youtube",
+          "area_name": "AI & Machine Learning"
+        },
+        {
+          "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+          "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+          "published": "2026-12-07T14:00:05+00:00",
+          "content_snippet": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how different constraints change agent shortcuts, public interfaces, testing behavior and cost. The goal is a completed migration that preserves the intended business logic. Speaker info: - https://justin.poehnelt",
+          "source_name": "AI Engineer",
+          "source_type": "youtube",
+          "area_name": "AI & Machine Learning"
+        },
+        {
+          "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
+          "url": "https://www.youtube.com/watch?v=foA3Iio0Uzs",
+          "published": "2026-12-07T12:58:47+00:00",
+          "content_snippet": "Live from the Hilton Sydney, join the opening keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 1: Monday, December 7, 2026 Keynote programme: 9:30–11:30 AM Sydney (AEDT / UTC+11) US start: Sunday, December 6 at 1:30 PM Pacific / 4:30 PM Central / 5:30 PM Eastern Venue: Hilton Sydney, Australia Day 1 keynote lineup (Sydney time): 9:30 AM — Welcome to AI Engineer Sydney — John Allsopp, Web Directions 9:35 AM — The AI Theory of Constraints — Shaw",
+          "source_name": "AI Engineer",
+          "source_type": "youtube",
+          "area_name": "AI & Machine Learning"
+        },
+        {
+          "title": "Machine Trust — CJ Avilla, Anthropic",
+          "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+          "published": "2026-12-06T20:00:30+00:00",
+          "content_snippet": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews and human signed policy ceilings can constrain autonomy, then shows how evidence can expand or shrink permissions and limit the damage when something goes wrong. Speaker info: - https://www.cjav.dev/ - ",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -183,5 +360,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 29
+  "deduped_count": 17
 }
