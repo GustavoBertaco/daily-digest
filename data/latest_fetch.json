@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T00:20:49Z",
+  "fetched_at": "2026-12-11T02:52:29Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,28 +14,10 @@
       ],
       "items": [
         {
-          "title": "Building a bare-metal cloud provider with 48 people: Railway",
-          "url": "https://www.youtube.com/watch?v=S6r0rjsbcGg",
-          "published": "2026-12-09T16:17:19+00:00",
-          "content_snippet": "How do you build a cloud provider from scratch, running bare metal servers, in 2026? Today’s guest is Jake Cooper, founder and CEO of Railway, a startup founded in 2020 which has racked up more than 5 million users, and is the 11th fastest-growing startup by revenue on the Ramp 100 list. After leaving Uber, Jake built a simple tool to spin up Postgres instances; fast forward to today and Railway designs its own racks, runs them remotely, and rents cloud capacity when demand outpaces purchasable ",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Microsoft one of the top contributors to open source?",
-          "url": "https://www.youtube.com/watch?v=egSAirqilOc",
-          "published": "2026-12-09T15:30:38+00:00",
-          "content_snippet": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Battery Life Engineering for AI Glasses",
-          "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
-          "published": "2026-12-09T18:45:05+00:00",
-          "content_snippet": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses . On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create reliable power metrics for AI glasses that can bisect regressions, guide engineers towards power-efficient code, and ultimately build a culture that realizes every performance metric is also a power metric? Along the way th",
+          "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+          "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+          "published": "2026-12-10T18:00:32+00:00",
+          "content_snippet": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third parties — can link their identity to their request. We’re sharing insights into our OHTTP implementation, how it works, and efforts we’re taking going forward. Meta is commi",
           "source_name": "Meta Engineering",
           "source_type": "rss",
           "area_name": "Technology"
@@ -52,6 +34,7 @@
         }
       ],
       "deduped_sources": {
+        "The Pragmatic Engineer": 3,
         "Netflix Tech Blog": 1
       }
     },
@@ -79,18 +62,26 @@
       ],
       "items": [
         {
-          "title": "Steve's Apple Store Secret",
-          "url": "https://www.youtube.com/watch?v=BxDJSjQuLJA",
-          "published": "2026-12-09T11:35:23+00:00",
+          "title": "Your Biggest Competitor Is No Decision",
+          "url": "https://www.youtube.com/watch?v=m7AS7cr5QjU",
+          "published": "2026-12-10T14:10:08+00:00",
           "content_snippet": "*Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show featuring in-depth conversations with the top CEOs, investors, and business leaders to uncover the timeless principles that drive success. Learn more at https://fs.blog/podcast",
           "source_name": "The Knowledge Project Podcast",
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        },
+        {
+          "title": "5 Books You Have to Read at Least Once",
+          "url": "https://www.youtube.com/watch?v=AL2b6zPgVrI",
+          "published": "2026-12-10T14:00:32+00:00",
+          "content_snippet": "Here are 5 books I want you to read. These are all worth slowing down for.",
+          "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
       "deduped_sources": {
-        "Daniel Pink": 1,
         "Big Think": 1
       }
     },
@@ -104,26 +95,7 @@
         "data-platform",
         "data-engineering"
       ],
-      "items": [
-        {
-          "title": "Agentic Data Engineering in Practice: Legacy Migrations, Omnigent & Table Formats",
-          "url": "https://www.youtube.com/watch?v=fPJcyAEBT7g",
-          "published": "2026-12-09T16:02:33+00:00",
-          "content_snippet": "In this episode, we go beyond AI hype to discuss what practical agentic data engineering looks like in real-world production environments. Databricks MVPs Vipul Choudhary and Scott Haines join host Youssef Mrini to detail how autonomous AI agents are transforming modern data architecture, legacy system migrations, and data pipeline management. Key topics covered in this video: Agentic Migrations: How to leverage open-source agent frameworks like Omnigent (using Poly and Debbie orchestrators) to ",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Setup Secrets in Unity Catalog with Cloud Secrets Manager #databricks",
-          "url": "https://www.youtube.com/watch?v=-Gj-EzgtLgw",
-          "published": "2026-12-09T10:20:46+00:00",
-          "content_snippet": "Full video: https://www.youtube.com/watch?v=7wfjtDiUzNk 🔗 Let's Connect: • 🌐 Master Databricks at our official hub: https://nextgenlakehouse.com/ • 📩 Subscribe to our Substack for monthly recaps: https://nextgenlakehouse.com • 💼 Connect with Youssef: https://www.linkedin.com/in/youssefmrini",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "The Data Engineering Show",
@@ -146,7 +118,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "NextGenLakehouse": 2
+      }
     },
     {
       "name": "Providers Updates",
@@ -164,172 +138,154 @@
       ],
       "items": [
         {
-          "title": "You can now talk with AWS Quick (Preview)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-          "published": "2026-12-09T18:44:00+00:00",
-          "content_snippet": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk. For example, you can catch up on unread email and ask Quick to draft replies while walking to your next meeting. For multi-step requests, such as research, voice mode hands the work to Quick and tells you when results are ready. ",
+          "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+          "published": "2026-12-10T21:22:00+00:00",
+          "content_snippet": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call. Intelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the trans",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-          "published": "2026-12-09T18:06:00+00:00",
-          "content_snippet": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your dat",
+          "title": "AWS Quick is now available in the South America (São Paulo) Region",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+          "published": "2026-12-10T19:57:00+00:00",
+          "content_snippet": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this qua",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Transform now validates modernized .NET applications (Preview)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-          "published": "2026-12-09T17:00:00+00:00",
-          "content_snippet": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified. Code c",
+          "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+          "published": "2026-12-10T19:52:00+00:00",
+          "content_snippet": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
-          "published": "2026-12-09T08:00:00+00:00",
-          "content_snippet": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption. The provider always tries your primary Region first and fails over only when it encounters errors that m",
+          "title": "AWS Quick is now available in the Europe (Paris) Region",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
+          "published": "2026-12-10T19:46:00+00:00",
+          "content_snippet": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spen",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Direct Connect announces maintenance signaling BGP communities",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
-          "published": "2026-12-09T08:00:00+00:00",
-          "content_snippet": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints und",
+          "title": "AWS Advanced Rust Driver Wrapper is generally available",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+          "published": "2026-12-10T19:00:00+00:00",
+          "content_snippet": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
-          "published": "2026-12-09T08:00:00+00:00",
-          "content_snippet": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM. With BYOM, you can bring your own SQL Server licenses through License Mobility benefits and still get the fully managed experience of Amazon RDS. You can now upgrade your existing BYOM DB instances to a newer SQL Server maj",
+          "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+          "published": "2026-12-10T17:07:00+00:00",
+          "content_snippet": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying t",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
-          "published": "2026-12-09T08:00:00+00:00",
-          "content_snippet": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation. Worker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically upd",
+          "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "content_snippet": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice. To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate ( Registro Único Tributario or RUT ) document in Tax Settings i n the AWS Billing and Cost Mana",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
-          "published": "2026-12-08T23:30:00+00:00",
-          "content_snippet": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October 2026 RU as it includes 14 new security patches for Oracle database products. The SPB includes additional database patches recommended by Oracle for specific use cases, such as Oracle Spatial, Oracle D",
+          "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "content_snippet": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was al",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Account Resolution Center is now available in AWS Support",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
-          "published": "2026-12-08T23:00:00+00:00",
-          "content_snippet": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required actions and status. Account Resolution Center streamlines account verification and recovery in a unified experience with guided steps and clear progress tracking at no additional cost. For account veri",
+          "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "content_snippet": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and other communications into interactive experiences where recipients can ask questions, make requests, and complete tasks without leaving their email inbox. Autonomous Replies also supports customer-in",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
-          "published": "2026-12-08T23:00:00+00:00",
-          "content_snippet": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost. The higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. You",
+          "title": "Amazon Aurora DSQL now supports point-in-time recovery",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+          "published": "2026-12-10T08:00:00+00:00",
+          "content_snippet": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can r",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Running real-time analytics directly on Postgres storage",
-          "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
-          "published": "2026-12-09T23:17:23+00:00",
-          "content_snippet": "We recently announced that Lakehouse//RT can now run analytical queries directly on Lakebase Postgres storage....",
+          "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+          "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+          "published": "2026-12-10T23:00:00+00:00",
+          "content_snippet": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse",
-          "url": "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
-          "published": "2026-12-09T21:06:04+00:00",
-          "content_snippet": "Picture a typical e-commerce company. The product catalog and order system run on...",
+          "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+          "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+          "published": "2026-12-10T22:00:00+00:00",
+          "content_snippet": "Healthcare and life sciences organizations are accelerating and standardizing their...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
-          "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
-          "published": "2026-12-09T14:46:05+00:00",
-          "content_snippet": "Unity Gateway Smart Router sets a new Pareto frontier for coding agent quality and cost...",
+          "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+          "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+          "published": "2026-12-10T16:50:00+00:00",
+          "content_snippet": "We are excited to announce that Genie Code CLI is now generally available. All Databricks...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Spark is now the best engine for batch and real-time processing",
-          "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
-          "published": "2026-12-09T00:00:00+00:00",
-          "content_snippet": "If you run Apache Spark™ and need millisecond latency, the answer had previously...",
+          "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
+          "url": "https://www.databricks.com/blog/genie-for-financial-services",
+          "published": "2026-12-10T15:00:33+00:00",
+          "content_snippet": "Today we're launching Genie for Financial Services, the first offering in Genie for...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Build decision workflows with Decisions API",
-          "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-          "published": "2026-12-09T21:33:10+00:00",
-          "content_snippet": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: https://developers.openai.com/api/docs/guides/decisions",
+          "title": "Surface and govern cloud secrets with Unity Catalog",
+          "url": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+          "published": "2026-12-10T11:44:31+00:00",
+          "content_snippet": "Most teams manage secrets across applications and services in a cloud secret manager. Until now...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "You & Dot",
+          "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+          "published": "2026-12-10T19:07:27+00:00",
+          "content_snippet": "Meet your dot in ChatGPT— it can help you with just about anything. Available now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
-          "url": "https://www.youtube.com/watch?v=Inf8K0wTALQ",
-          "published": "2026-12-09T18:14:05+00:00",
-          "content_snippet": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents like Codex to build an app, then bring it to Netlify to run it and share it with the world. Watch full video here: https://youtu.be/q3b7xJ_6svY",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How coding agents like Codex are expanding Netlify’s audience",
-          "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
-          "published": "2026-12-09T18:10:59+00:00",
-          "content_snippet": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million professional developers to billions of people.",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Now available: ChatGPT for Real Estate",
-          "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
-          "published": "2026-12-08T23:25:27+00:00",
-          "content_snippet": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Docusign and BoldTrail BackOffice - Create marketing materials with Adobe and Canva Take busywork off your plate so you can spend more time with clients: https://chatgpt.com/plugins/plugins_6b0e1de3428c",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How Sierra built role-based access control in 2 days with Codex",
-          "url": "https://www.youtube.com/watch?v=jMTZpXBFiaw",
-          "published": "2026-12-08T18:37:36+00:00",
-          "content_snippet": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex. Read Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+          "title": "Getting started with ChatGPT Space",
+          "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+          "published": "2026-12-10T17:00:02+00:00",
+          "content_snippet": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and presentations with ChatGPT and invite others to work on them with you. In this video, we’ll show you how to create your first page from scratch or from an existing chat, edit it with ChatGPT, and invite others to collaborate. We’ll also cover how to use connected apps to keep your page up to date automatically. Get started with ChatGPT Space: https://chatgpt.com/space?utm_source=yout",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
@@ -364,28 +320,19 @@
       ],
       "items": [
         {
-          "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
-          "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
-          "published": "2026-12-09T20:00:20+00:00",
-          "content_snippet": "Voice can become an interface for delegating work to remote agents. Thor Schaeff demonstrates Gemini audio understanding, smart transcription, custom voices and the Live API, then explains how conversational audio can coordinate work in a managed sandbox. A live music generation demo and audience questions explore the tradeoffs between native audio models and cascaded voice pipelines, including latency, observability and control. Speaker info: - https://thorweb.dev/ - https://github.com/thorwebd",
+          "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
+          "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
+          "published": "2026-12-10T20:00:36+00:00",
+          "content_snippet": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an agent. Speaker info: - https://www.linkedin.com/in/jeff-pinner/ - https://exa.ai/blog/atlas-benchmark Timestamps:",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind",
-          "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
-          "published": "2026-12-09T17:00:05+00:00",
-          "content_snippet": "A remote coding agent needs tools, persistent state and credentials it can use without exposing their values. Philipp Schmid builds a GitHub pull request reviewer with Gemini Managed Agents, reusable skills and remote MCP. The workshop walks through API access, GitHub OAuth and environment setup, then explains how the Credentials API and an egress proxy keep secrets outside the sandbox while allowing the agent to call external services. Speaker info: - https://www.philschmid.de/philipp-schmid - ",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "AFK Engineering (Part 1): From Terminal to Remote Agents — Ivan Leo, Google DeepMind",
-          "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
-          "published": "2026-12-09T14:00:10+00:00",
-          "content_snippet": "Repeatedly pasting context into a coding agent is work you can turn into a system. Ivan Leo demonstrates an Antigravity workflow built around raw context, clear definitions of good work and reusable tools. He shows how skills, command line interfaces, browser access and recurring retrospectives help agents handle everyday tasks, while keeping human judgment focused on goals, verification and improving the process. Speaker info: - https://ivanleo.com/ - https://github.com/ivanleomk - https://anti",
+          "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
+          "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+          "published": "2026-12-10T14:00:23+00:00",
+          "content_snippet": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incidents, architecture and the product intent behind the work. Speaker info: - https://www.linkedin.com/",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -395,5 +342,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 20
+  "deduped_count": 28
 }
