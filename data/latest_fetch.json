@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T02:52:29Z",
+  "fetched_at": "2026-12-12T02:49:47Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,11 +14,20 @@
       ],
       "items": [
         {
-          "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
-          "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
-          "published": "2026-12-10T18:00:32+00:00",
-          "content_snippet": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third parties — can link their identity to their request. We’re sharing insights into our OHTTP implementation, how it works, and efforts we’re taking going forward. Meta is commi",
-          "source_name": "Meta Engineering",
+          "title": "Anthropic got rid of coding interviews",
+          "url": "https://www.youtube.com/watch?v=8dj2yt1O2hg",
+          "published": "2026-12-11T16:31:02+00:00",
+          "content_snippet": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        },
+        {
+          "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+          "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+          "published": "2026-12-11T17:01:03+00:00",
+          "content_snippet": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple. As models became more compute-heavy, we started to hit limits: the runtimes we needed lacked a Java",
+          "source_name": "Netflix Tech Blog",
           "source_type": "rss",
           "area_name": "Technology"
         }
@@ -34,8 +43,7 @@
         }
       ],
       "deduped_sources": {
-        "The Pragmatic Engineer": 3,
-        "Netflix Tech Blog": 1
+        "Meta Engineering": 5
       }
     },
     {
@@ -62,28 +70,35 @@
       ],
       "items": [
         {
-          "title": "Your Biggest Competitor Is No Decision",
-          "url": "https://www.youtube.com/watch?v=m7AS7cr5QjU",
-          "published": "2026-12-10T14:10:08+00:00",
+          "title": "How Steve Jobs built a culture of “A players” at Apple",
+          "url": "https://www.youtube.com/watch?v=74C2JB6JcwM",
+          "published": "2026-12-11T13:51:16+00:00",
           "content_snippet": "*Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show featuring in-depth conversations with the top CEOs, investors, and business leaders to uncover the timeless principles that drive success. Learn more at https://fs.blog/podcast",
           "source_name": "The Knowledge Project Podcast",
           "source_type": "youtube",
           "area_name": "Personal Development"
         },
         {
-          "title": "5 Books You Have to Read at Least Once",
-          "url": "https://www.youtube.com/watch?v=AL2b6zPgVrI",
-          "published": "2026-12-10T14:00:32+00:00",
-          "content_snippet": "Here are 5 books I want you to read. These are all worth slowing down for.",
+          "title": "5 Words the English Language is Missing",
+          "url": "https://www.youtube.com/watch?v=Sap45Ykwz9M",
+          "published": "2026-12-11T18:00:05+00:00",
+          "content_snippet": "Tim Lomas started collecting untranslatable words for wellbeing and ended up with a lexicography project numbering in the thousands, pulled from a hundred-odd languages. His argument is that a language's vocabulary marks out which experiences a culture has decided are worth noticing. Lomas, T. (2016). Towards a positive cross-cultural lexicography: Enriching our emotional landscape through 216 'untranslatable' words pertaining to well-being. *The Journal of Positive Psychology, 11*(5), 546-558.",
           "source_name": "Daniel Pink",
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        },
+        {
+          "title": "The black hole at the heart of biology | Sean Carroll, Sara Walker, Nick Lane, & more",
+          "url": "https://www.youtube.com/watch?v=Ci0ph4--8CQ",
+          "published": "2026-12-11T14:00:18+00:00",
+          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=membership&utm_content=bt-ytdesc-text-wil-02-Ci0ph4--8CQ Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, Sean Carroll explains the biggest ideas in the universe | Full Interview ► https://www.youtube.com/watch?v=_TBNJyztai0 In the early 1950s,",
+          "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
-      "deduped_sources": {
-        "Big Think": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Data Platform",
@@ -95,7 +110,17 @@
         "data-platform",
         "data-engineering"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "Rotate Secrets without Breaking your Databricks Pipelines",
+          "url": "https://www.youtube.com/watch?v=7wfjtDiUzNk",
+          "published": "2026-12-11T09:22:11+00:00",
+          "content_snippet": "Stop copy-pasting API keys and breaking data pipelines during credential rotations! In this episode, we dive into how Unity Catalog now supports cloud secret managers—including AWS Secrets Manager, Azure Key Vault, and Google Cloud Secret Manager. Learn how Unity Catalog enables fine-grained access control, runtime secret resolution, and centralized governance across all your Data & AI assets without duplicating credentials. We discuss secret redaction best practices, governance audit logs, upco",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        }
+      ],
       "errors": [
         {
           "source_name": "The Data Engineering Show",
@@ -118,9 +143,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "NextGenLakehouse": 2
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Providers Updates",
@@ -138,154 +161,154 @@
       ],
       "items": [
         {
-          "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-          "published": "2026-12-10T21:22:00+00:00",
-          "content_snippet": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call. Intelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the trans",
+          "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+          "published": "2026-12-11T18:54:00+00:00",
+          "content_snippet": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. Use GPT-6.3 Astra for demanding projects that require",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Quick is now available in the South America (São Paulo) Region",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
-          "published": "2026-12-10T19:57:00+00:00",
-          "content_snippet": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this qua",
+          "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+          "published": "2026-12-11T16:56:00+00:00",
+          "content_snippet": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
-          "published": "2026-12-10T19:52:00+00:00",
-          "content_snippet": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter",
+          "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+          "published": "2026-12-11T15:58:00+00:00",
+          "content_snippet": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a f",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Quick is now available in the Europe (Paris) Region",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/",
-          "published": "2026-12-10T19:46:00+00:00",
-          "content_snippet": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. Ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spen",
+          "title": "Amazon S3 Vectors now supports server access logging",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+          "published": "2026-12-11T14:00:00+00:00",
+          "content_snippet": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector index",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Advanced Rust Driver Wrapper is generally available",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
-          "published": "2026-12-10T19:00:00+00:00",
-          "content_snippet": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS",
+          "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+          "published": "2026-12-11T08:00:00+00:00",
+          "content_snippet": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure. When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to enc",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
-          "published": "2026-12-10T17:07:00+00:00",
-          "content_snippet": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons behind decisions, and cannot share what they learned. NeptuneMemory keeps that knowledge in a shared context graph on Amazon Neptune Analytics, so every agent starts with what the team already knows, without managing memory files and copying t",
+          "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+          "published": "2026-12-11T08:00:00+00:00",
+          "content_snippet": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endp",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "content_snippet": "AWS Marketplace now collects Colombian value added tax (IVA) on professional services purchases between buyers and sellers in Colombia. When buyers and sellers transact through AWS Marketplace, applicable Colombia VAT is calculated at the time of purchase and included on the commercial invoice. To apply the correct tax treatment, buyers in Colombia upload their tax ID and Taxpayer Registry Certificate ( Registro Único Tributario or RUT ) document in Tax Settings i n the AWS Billing and Cost Mana",
+          "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+          "published": "2026-12-11T08:00:00+00:00",
+          "content_snippet": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward leas",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "content_snippet": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Outpost. You can create inbound and outbound IPv4 Resolver endpoints on multi-rack second-generation Outposts. Inbound endpoints let your on-premises systems resolve names hosted on your Outpost, and outbound endpoints let your Outpost resolve on-premises names. This capability was al",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "content_snippet": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agents. Businesses can turn order confirmations, appointment reminders, newsletters, and other communications into interactive experiences where recipients can ask questions, make requests, and complete tasks without leaving their email inbox. Autonomous Replies also supports customer-in",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon Aurora DSQL now supports point-in-time recovery",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
-          "published": "2026-12-10T08:00:00+00:00",
-          "content_snippet": "Amazon Aurora DSQL is a serverless, distributed SQL database built for the highest levels of availability and virtually unlimited scale. With point-in-time recovery (PITR), you can now restore your Aurora DSQL cluster to any nanosecond within a configurable retention window of up to 35 days. PITR provides continuous backups with sub-second granularity. Previously, periodic snapshots meant data written between backups could not be recovered, leaving gaps in recovery coverage. Now, customers can r",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
-          "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
-          "published": "2026-12-10T23:00:00+00:00",
-          "content_snippet": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data...",
+          "title": "How Traackr built AI-native creator marketing on Databricks",
+          "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+          "published": "2026-12-11T21:00:00+00:00",
+          "content_snippet": "Creator marketing has become one of the most data-intensive channels a brand runs...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
-          "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
-          "published": "2026-12-10T22:00:00+00:00",
-          "content_snippet": "Healthcare and life sciences organizations are accelerating and standardizing their...",
+          "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
+          "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+          "published": "2026-12-11T16:10:00+00:00",
+          "content_snippet": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
-          "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
-          "published": "2026-12-10T16:50:00+00:00",
-          "content_snippet": "We are excited to announce that Genie Code CLI is now generally available. All Databricks...",
+          "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+          "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+          "published": "2026-12-11T16:00:00+00:00",
+          "content_snippet": "Today, we're introducing Instructed-Retriever-2, a single agentic search model built...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
-          "url": "https://www.databricks.com/blog/genie-for-financial-services",
-          "published": "2026-12-10T15:00:33+00:00",
-          "content_snippet": "Today we're launching Genie for Financial Services, the first offering in Genie for...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Surface and govern cloud secrets with Unity Catalog",
-          "url": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
-          "published": "2026-12-10T11:44:31+00:00",
-          "content_snippet": "Most teams manage secrets across applications and services in a cloud secret manager. Until now...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "You & Dot",
-          "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
-          "published": "2026-12-10T19:07:27+00:00",
-          "content_snippet": "Meet your dot in ChatGPT— it can help you with just about anything. Available now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
+          "title": "GPT-6.3 Astra at work",
+          "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+          "published": "2026-12-11T22:21:53+00:00",
+          "content_snippet": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work. On Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per task. Learn more at https://openai.com/index/introducing-gpt-6-3-astra/",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Getting started with ChatGPT Space",
-          "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
-          "published": "2026-12-10T17:00:02+00:00",
-          "content_snippet": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and presentations with ChatGPT and invite others to work on them with you. In this video, we’ll show you how to create your first page from scratch or from an existing chat, edit it with ChatGPT, and invite others to collaborate. We’ll also cover how to use connected apps to keep your page up to date automatically. Get started with ChatGPT Space: https://chatgpt.com/space?utm_source=yout",
+          "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+          "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+          "published": "2026-12-11T21:26:27+00:00",
+          "content_snippet": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough instead. Watch Anton share his “holy moly” moment and his first impressions of GPT-6.3 Astra. Explore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Audio and Video Understanding in GPT-6.3 Astra",
+          "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+          "published": "2026-12-11T21:07:55+00:00",
+          "content_snippet": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "GPT-6.3 Astra made this entire video",
+          "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+          "published": "2026-12-11T19:26:15+00:00",
+          "content_snippet": "GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a site where people will see it. GPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you’re on Plus, Pro, or Business, you get 3× the usage you had with GPT-6.2 Astra on the same plan. We can",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+          "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+          "published": "2026-12-11T19:22:27+00:00",
+          "content_snippet": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Introducing GPT-6.3 Astra",
+          "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+          "published": "2026-12-11T18:59:32+00:00",
+          "content_snippet": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Breaking world records with ChatGPT",
+          "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+          "published": "2026-12-11T15:14:45+00:00",
+          "content_snippet": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing to a beat and gradually picking up the pace. Joshua kept at it. And what once seemed impossible became 453 punches in one minute — and three world records.",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
@@ -320,19 +343,19 @@
       ],
       "items": [
         {
-          "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
-          "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
-          "published": "2026-12-10T20:00:36+00:00",
-          "content_snippet": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an agent. Speaker info: - https://www.linkedin.com/in/jeff-pinner/ - https://exa.ai/blog/atlas-benchmark Timestamps:",
+          "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+          "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
+          "published": "2026-12-11T20:00:09+00:00",
+          "content_snippet": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis on solving the problems already slowing you down. Speaker info: - https://lucasmeijer.com/ - https://github.com/l",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
-          "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
-          "published": "2026-12-10T14:00:23+00:00",
-          "content_snippet": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incidents, architecture and the product intent behind the work. Speaker info: - https://www.linkedin.com/",
+          "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+          "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+          "published": "2026-12-11T14:00:16+00:00",
+          "content_snippet": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping useful software. Speaker info: - https://www.linkedin.com/in/doug-clauson - https://kiro.dev/crew/ T",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -342,5 +365,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 28
+  "deduped_count": 22
 }
