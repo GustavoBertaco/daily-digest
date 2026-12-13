@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T02:49:47Z",
+  "fetched_at": "2026-12-13T01:33:33Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,26 +12,7 @@
         "technology",
         "software"
       ],
-      "items": [
-        {
-          "title": "Anthropic got rid of coding interviews",
-          "url": "https://www.youtube.com/watch?v=8dj2yt1O2hg",
-          "published": "2026-12-11T16:31:02+00:00",
-          "content_snippet": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-          "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-          "published": "2026-12-11T17:01:03+00:00",
-          "content_snippet": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple. As models became more compute-heavy, we started to hit limits: the runtimes we needed lacked a Java",
-          "source_name": "Netflix Tech Blog",
-          "source_type": "rss",
-          "area_name": "Technology"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "Airbnb Tech",
@@ -43,7 +24,9 @@
         }
       ],
       "deduped_sources": {
-        "Meta Engineering": 5
+        "The Pragmatic Engineer": 1,
+        "Netflix Tech Blog": 2,
+        "Meta Engineering": 4
       }
     },
     {
@@ -70,35 +53,28 @@
       ],
       "items": [
         {
-          "title": "How Steve Jobs built a culture of “A players” at Apple",
-          "url": "https://www.youtube.com/watch?v=74C2JB6JcwM",
-          "published": "2026-12-11T13:51:16+00:00",
-          "content_snippet": "*Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show featuring in-depth conversations with the top CEOs, investors, and business leaders to uncover the timeless principles that drive success. Learn more at https://fs.blog/podcast",
+          "title": "What Made Steve Different?",
+          "url": "https://www.youtube.com/watch?v=BGfccwWzrKw",
+          "published": "2026-12-12T14:52:59+00:00",
+          "content_snippet": "Steve Jobs set very high standards, and he expected his team to meet them. Ron Johnson, who built the Apple Store with him, says Steve \"delegated better than anybody I knew.\" \"He would take my ideas and make them better. He never was a skeptic. He was a believer, and he wanted you to do your best work.\" *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Websit",
           "source_name": "The Knowledge Project Podcast",
           "source_type": "youtube",
           "area_name": "Personal Development"
         },
         {
-          "title": "5 Words the English Language is Missing",
-          "url": "https://www.youtube.com/watch?v=Sap45Ykwz9M",
-          "published": "2026-12-11T18:00:05+00:00",
-          "content_snippet": "Tim Lomas started collecting untranslatable words for wellbeing and ended up with a lexicography project numbering in the thousands, pulled from a hundred-odd languages. His argument is that a language's vocabulary marks out which experiences a culture has decided are worth noticing. Lomas, T. (2016). Towards a positive cross-cultural lexicography: Enriching our emotional landscape through 216 'untranslatable' words pertaining to well-being. *The Journal of Positive Psychology, 11*(5), 546-558.",
+          "title": "These 3 TED talks could change your life.",
+          "url": "https://www.youtube.com/watch?v=xRQ3GwOJcJ8",
+          "published": "2026-12-12T15:03:41+00:00",
+          "content_snippet": "",
           "source_name": "Daniel Pink",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "The black hole at the heart of biology | Sean Carroll, Sara Walker, Nick Lane, & more",
-          "url": "https://www.youtube.com/watch?v=Ci0ph4--8CQ",
-          "published": "2026-12-11T14:00:18+00:00",
-          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=membership&utm_content=bt-ytdesc-text-wil-02-Ci0ph4--8CQ Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, Sean Carroll explains the biggest ideas in the universe | Full Interview ► https://www.youtube.com/watch?v=_TBNJyztai0 In the early 1950s,",
-          "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "Big Think": 1
+      }
     },
     {
       "name": "Data Platform",
@@ -112,12 +88,138 @@
       ],
       "items": [
         {
-          "title": "Rotate Secrets without Breaking your Databricks Pipelines",
-          "url": "https://www.youtube.com/watch?v=7wfjtDiUzNk",
-          "published": "2026-12-11T09:22:11+00:00",
-          "content_snippet": "Stop copy-pasting API keys and breaking data pipelines during credential rotations! In this episode, we dive into how Unity Catalog now supports cloud secret managers—including AWS Secrets Manager, Azure Key Vault, and Google Cloud Secret Manager. Learn how Unity Catalog enables fine-grained access control, runtime secret resolution, and centralized governance across all your Data & AI assets without duplicating credentials. We discuss secret redaction best practices, governance audit logs, upco",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
+          "title": "Stanford AI Experts Predict What Will Happen in 2026",
+          "url": "https://hai.stanford.edu/news/stanford-ai-experts-predict-what-will-happen-in-2026?utm_source=substack&utm_medium=email",
+          "published": "2026-12-10T02:04:14+00:00",
+          "content_snippet": "Deflating the AI Bubble\nAngèle Christin, Associate Professor of Communication and Stanford HAI Senior Fellow\nThe billboards in San Francisco say it all: AI everywhere!!! For everything!!! All the time!!! The slightly manic tone of these advertisements gives a sense of the hopes – and immense investments – placed in generative AI and AI agents. \nSo far, financial markets and big tech companies have doubled down on AI, spending massive amounts of money and human capital, and building gargantuan co",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Google Antigravity â Gemini AI Agent Platform for Coding, IDE, CLI & Work",
+          "url": "https://antigravity.google:443/",
+          "published": "2026-12-10T02:04:14+00:00",
+          "content_snippet": "Explore our next generation products\nBuilt for every builder\nEverything you need to stay up-to-date and get help\nExperience liftoff with the next-gen agent platform\nYour command center to manage multiple local agents in parallel. Group conversations into Projects, operate across multiple workspaces, and automate routine tasks with scheduled messages.\nThe lightweight, fast, terminal-first surface to work with Antigravity agents. Run autonomous coding agents, execute shell commands directly, and m",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Data Pipelines with Apache Airflow®, Second Edition, by Manning",
+          "url": "https://www.astronomer.io/ebooks/data-pipelines-airflow/?utm_campaign=2025.q4_ebook_tf_data-pipelines-with-apache-airflow-second-edition&utm_medium=paidmedia&utm_source=data-engineering-weekly",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "EBOOK\nDownload Now\nData Pipelines with Apache Airflow®, Second Edition, by Manning\nBy proceeding you agree to our Privacy Policy, our Website Terms and to receive emails from Astronomer.\nData Pipelines with Apache Airflow, Second Edition is an updated and expanded guide from the 2021 edition, for Airflow 3 covering the basic concepts and practical applications for building, managing, and operating data and AI workflows.\nThis 500+ page edition provides a comprehensive overview of Airflow relevant",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "What “Supporting Our AI Overlords” and “Semantic Spacetime” Tell Us About the Future of Data Infrastructure",
+          "url": "https://www.dataengineeringweekly.com/p/what-supporting-our-ai-overlords?utm_source=publication-search&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "Last week, I came across two papers that altered my perspective on the future of data infrastructure: “Supporting Our AI Overlords: Redesigning Data Systems to be Agent-First and Agent Semantics” and “Semantic Spacetime, and Graphical Reasoning.” Reading them back-to-back felt like stepping out of a familiar city grid and realizing the world is actually a dense, living forest. One paper examined the interaction of AI agents with data, while the other proposed a radically simple grammar for struc",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)\nToday, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing ",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Amazon Athena powered by DuckDB, now available in preview - AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "Amazon Athena powered by DuckDB, now available in preview\nAmazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data.\nAI agents often run many exploratory queries ",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "The Future of Data Analytics After AGI",
+          "url": "https://fsdatalab.github.io/blog/analytics-after-agi/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "What Happens to Data Analytics After AGI?\nWhere We Are\n- AI agents already beat most data engineers at writing SQL and building pipelines, and often even beat humans at reasoning about data.\n    - There is a lot of anxiety right now about whether AI agents make data work obsolete.\n- At the same time, execs and business leaders have never been more excited about data, because they see that AI only works on top of well-organized data.\n- I firmly believe agents are opening the biggest greenfield fr",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Scaling metrics queries for AI workloads with Distributed DataFusion | Datadog",
+          "url": "https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "Jayant Shrivastava\nSenior Software Engineer\nGene Bordegaray\nSoftware Engineer\nNga Tran\nStaff Engineer\nXavier Lee\nSenior Software Engineer\nJustin O'Dwyer\nSoftware Engineer II\nSome of the largest metrics queries at Datadog fan out across millions of timeseries and scan terabytes of data. As data sizes and cardinalities grow, we distribute queries across machines and reduce the cost of grouping by string-valued tags to optimize query latency. At the same time, we account for coordination and networ",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Semantic layer, evals, agents and me fumbling with simple data models",
+          "url": "https://uncledata.substack.com/p/semantic-layer-evals-agents-and-me?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "Semantic layer, evals, agents and me fumbling with simple data models\nWhat four days of evals taught me about making an agent on a warehouse accurate\nAt the start of October, I left my job as Head of Data. I had no other place lined up, was going into the unknown; I did it because I felt it was time to take a well-deserved rest. As time flew by in my various roles I was spending more and more time around people, documents, politics and less around code. Code was, in a way, how I got my small dos",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Full-Text Search on Iceberg: One Engine for Analytics and Search",
+          "url": "https://startree.ai/resources/full-text-search-on-iceberg/?utm_id=701VI000019WAHyYAO&utm_source=data-engineering-weekly&utm_medium=paid&utm_campaign=2026-11-Q4-T2-Paid-SYN-Data-Engineering-Weekly-5&utm_content=blog&utm_term=lakehouse",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "Apache Iceberg has become the default table format for the lakehouse. Analytics, reporting, ML feature pipelines, streaming, and batch all read and write the same Iceberg tables — one copy of the data, in open Parquet, in your bucket, queried by many engines.\nThen someone asks to search.\n“Find every session where error_message contains the phrase connection reset by peer, in the last 90 days, grouped by region.”\nThe clean picture cracks. Iceberg has no inverted index. Parquet’s built-in statisti",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Free Willy: how a side project became Nubank's data developer portal - Building Nubank",
+          "url": "https://building.nu.com/free-willy-how-a-side-project-became-nubanks-data-developer-portal/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "most read\nSoftware Engineering\nWhy We Killed Our End-to-End Test Suite                    Sep 24\nProduct\nProduct Managers: what they do and why we need them                    Feb 15\nSoftware Engineering\nThe value of canonicity                    Oct 30\nCareers\nWe are building diverse teams with the most creative and innovative professionals for each position we open.\nWritten by: Hugo Zanini, Giovanna Medeiros, Isabela Durect, Michel Herszenhaut, Pedro Serigatto,\nAt Nubank, every new credit mode",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "- Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers.\n- This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations.\n- By treating engagement history as an indexed set of documents, a small subset of relevant context can be selected to ensure ads recommendations take",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Round Robin Without the Hash: Faster Parquet Compaction in Apache DataFusion Comet",
+          "url": "https://datafusion.apache.org/blog/2026/11/15/comet-parquet-compaction/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "Round Robin Without the Hash: Faster Parquet Compaction in Apache DataFusion Comet\nPosted on: Sun 15 November 2026 by pmc\nApache DataFusion Comet tracks its performance with standard benchmarks such as TPC-H and TPC-DS. Alongside them, we keep testing Comet on real-world use cases. The first step was nested TPC-H, a TPC-H derived benchmark that brings in the nested data real workloads often have. This post looks at a typical real world heavy IO bound workload: Parquet compaction.\nCompaction rewr",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "What Is DuckDB for Graphs?",
+          "url": "https://ladybugdb.com/duckdb-for-graphs/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "comparisons / duckdb & duckpgq vs ladybugdb\nWhat is DuckDB for graphs?\nSearch for “DuckDB for graphs” and DuckDB’s own documentation answers first: DuckDB supports graph queries. On paper, that sounds like the end of the search. In practice, running real graph workloads on DuckDB and DuckPGQ exposes two hard realities — one about transactional correctness, and one about what happens when graph traversals stop looking like flat SQL joins.\nThe promise — and what DuckDB actually runs\nDuckDB earned ",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Distributed, high-performance blob storage on SQLite - Zerodha Tech Blog",
+          "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage/?utm_source=substack&utm_medium=email",
+          "published": "2026-12-07T04:32:27+00:00",
+          "content_snippet": "TLDR; We built Blobasaur, a sharded, distributed, lightweight blob storage server on top of SQLite to solve our high-throughput blob read/write usecase. JSON blobs varying from a few KBs to MBs are now written and read thousands of times per second on commodity hardware while maintaining single-digit millisecond latency.\nOn Kite, our trading platform with ~20 million customers, users are able to customize their investment and trading screens heavily. They save multi-chart layouts, financial indi",
+          "source_name": "Data Engineering Weekly",
+          "source_type": "website",
           "area_name": "Data Platform"
         }
       ],
@@ -137,13 +239,11 @@
         {
           "source_name": "The Analytics Engineering Podcast",
           "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Data Engineering Weekly",
-          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "NextGenLakehouse": 1
+      }
     },
     {
       "name": "Providers Updates",
@@ -159,164 +259,18 @@
         "anthropic",
         "databricks"
       ],
-      "items": [
-        {
-          "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-          "published": "2026-12-11T18:54:00+00:00",
-          "content_snippet": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. Use GPT-6.3 Astra for demanding projects that require",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
-          "published": "2026-12-11T16:56:00+00:00",
-          "content_snippet": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as code, in the same stack as your cluster and its Kinesis target. A CDC stream delivers committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change. Using a CloudFormation template, you can pass the Aurora DSQL stream ARN and ID to other resources or stack outputs. You can update a stream's",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
-          "published": "2026-12-11T15:58:00+00:00",
-          "content_snippet": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a f",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon S3 Vectors now supports server access logging",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
-          "published": "2026-12-11T14:00:00+00:00",
-          "content_snippet": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector index",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
-          "published": "2026-12-11T08:00:00+00:00",
-          "content_snippet": "AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure. When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to enc",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
-          "published": "2026-12-11T08:00:00+00:00",
-          "content_snippet": "AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sending sign-in traffic over the public internet. You can use VPC endpoint policies to control access through the AWS Sign-In interface VPC endpoints. This helps you meet network isolation and access-control requirements for sign-in and authorization workflows that use AWS Sign-In endp",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
-          "published": "2026-12-11T08:00:00+00:00",
-          "content_snippet": "Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward leas",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How Traackr built AI-native creator marketing on Databricks",
-          "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
-          "published": "2026-12-11T21:00:00+00:00",
-          "content_snippet": "Creator marketing has become one of the most data-intensive channels a brand runs...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
-          "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-          "published": "2026-12-11T16:10:00+00:00",
-          "content_snippet": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
-          "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
-          "published": "2026-12-11T16:00:00+00:00",
-          "content_snippet": "Today, we're introducing Instructed-Retriever-2, a single agentic search model built...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "GPT-6.3 Astra at work",
-          "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
-          "published": "2026-12-11T22:21:53+00:00",
-          "content_snippet": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work. On Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per task. Learn more at https://openai.com/index/introducing-gpt-6-3-astra/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
-          "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
-          "published": "2026-12-11T21:26:27+00:00",
-          "content_snippet": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough instead. Watch Anton share his “holy moly” moment and his first impressions of GPT-6.3 Astra. Explore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Audio and Video Understanding in GPT-6.3 Astra",
-          "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
-          "published": "2026-12-11T21:07:55+00:00",
-          "content_snippet": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "GPT-6.3 Astra made this entire video",
-          "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
-          "published": "2026-12-11T19:26:15+00:00",
-          "content_snippet": "GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a site where people will see it. GPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you’re on Plus, Pro, or Business, you get 3× the usage you had with GPT-6.2 Astra on the same plan. We can",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "GPT-6.3 Astra can perceive motion and sound directly.",
-          "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
-          "published": "2026-12-11T19:22:27+00:00",
-          "content_snippet": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. https://openai.com/index/introducing-gpt-6-3-astra/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Introducing GPT-6.3 Astra",
-          "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-          "published": "2026-12-11T18:59:32+00:00",
-          "content_snippet": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. https://openai.com/index/introducing-gpt-6-3-astra/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Breaking world records with ChatGPT",
-          "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
-          "published": "2026-12-11T15:14:45+00:00",
-          "content_snippet": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing to a beat and gradually picking up the pace. Joshua kept at it. And what once seemed impossible became 453 punches in one minute — and three world records.",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        }
-      ],
+      "items": [],
       "errors": [
         {
+          "source_name": "AWS What's New",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "AWS Blog",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Databricks Blog",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -328,7 +282,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "OpenAI": 10
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -343,19 +299,19 @@
       ],
       "items": [
         {
-          "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
-          "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
-          "published": "2026-12-11T20:00:09+00:00",
-          "content_snippet": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis on solving the problems already slowing you down. Speaker info: - https://lucasmeijer.com/ - https://github.com/l",
+          "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+          "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+          "published": "2026-12-12T20:00:22+00:00",
+          "content_snippet": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, and controlling the costs of growing swarms. Speaker info: - https://kvaidya.com/ - https://x.com/Kar",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
-          "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
-          "published": "2026-12-11T14:00:16+00:00",
-          "content_snippet": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping useful software. Speaker info: - https://www.linkedin.com/in/doug-clauson - https://kiro.dev/crew/ T",
+          "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
+          "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
+          "published": "2026-12-12T14:00:33+00:00",
+          "content_snippet": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis is measurable quality and accountable autonomy. Speaker info: - https://github.com/lukealvoeiro - htt",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -365,5 +321,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 22
+  "deduped_count": 28
 }
