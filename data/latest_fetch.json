@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T01:33:33Z",
+  "fetched_at": "2026-12-14T01:19:47Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,7 +12,17 @@
         "technology",
         "software"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "Why GitHub Copilot had no response to Claude Code",
+          "url": "https://www.youtube.com/watch?v=EUEYiNAKgDU",
+          "published": "2026-12-13T15:30:22+00:00",
+          "content_snippet": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        }
+      ],
       "errors": [
         {
           "source_name": "Airbnb Tech",
@@ -24,7 +34,6 @@
         }
       ],
       "deduped_sources": {
-        "The Pragmatic Engineer": 1,
         "Netflix Tech Blog": 2,
         "Meta Engineering": 4
       }
@@ -51,28 +60,11 @@
         "digest",
         "personal-development"
       ],
-      "items": [
-        {
-          "title": "What Made Steve Different?",
-          "url": "https://www.youtube.com/watch?v=BGfccwWzrKw",
-          "published": "2026-12-12T14:52:59+00:00",
-          "content_snippet": "Steve Jobs set very high standards, and he expected his team to meet them. Ron Johnson, who built the Apple Store with him, says Steve \"delegated better than anybody I knew.\" \"He would take my ideas and make them better. He never was a skeptic. He was a believer, and he wanted you to do your best work.\" *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Websit",
-          "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "These 3 TED talks could change your life.",
-          "url": "https://www.youtube.com/watch?v=xRQ3GwOJcJ8",
-          "published": "2026-12-12T15:03:41+00:00",
-          "content_snippet": "",
-          "source_name": "Daniel Pink",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        }
-      ],
+      "items": [],
       "errors": [],
       "deduped_sources": {
+        "The Knowledge Project Podcast": 2,
+        "Daniel Pink": 2,
         "Big Think": 1
       }
     },
@@ -97,7 +89,7 @@
           "area_name": "Data Platform"
         },
         {
-          "title": "Google Antigravity â Gemini AI Agent Platform for Coding, IDE, CLI & Work",
+          "title": "Google Antigravity",
           "url": "https://antigravity.google:443/",
           "published": "2026-12-10T02:04:14+00:00",
           "content_snippet": "Explore our next generation products\nBuilt for every builder\nEverything you need to stay up-to-date and get help\nExperience liftoff with the next-gen agent platform\nYour command center to manage multiple local agents in parallel. Group conversations into Projects, operate across multiple workspaces, and automate routine tasks with scheduled messages.\nThe lightweight, fast, terminal-first surface to work with Antigravity agents. Run autonomous coding agents, execute shell commands directly, and m",
@@ -259,7 +251,17 @@
         "anthropic",
         "databricks"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "Placer.ai goes real-time with Databricks",
+          "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+          "published": "2026-12-13T05:19:24+00:00",
+          "content_snippet": "Placer.ai helps retailers, commercial real estate firms and local governments understand...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        }
+      ],
       "errors": [
         {
           "source_name": "AWS What's New",
@@ -267,10 +269,6 @@
         },
         {
           "source_name": "AWS Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Databricks Blog",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -283,7 +281,7 @@
         }
       ],
       "deduped_sources": {
-        "OpenAI": 10
+        "OpenAI": 8
       }
     },
     {
@@ -299,19 +297,19 @@
       ],
       "items": [
         {
-          "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
-          "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
-          "published": "2026-12-12T20:00:22+00:00",
-          "content_snippet": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, and controlling the costs of growing swarms. Speaker info: - https://kvaidya.com/ - https://x.com/Kar",
+          "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+          "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+          "published": "2026-12-13T20:00:15+00:00",
+          "content_snippet": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and sandboxing fit into the workflow. Speaker info: Elise Gonzales - https://ai.engineer/speakers/elise-go",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
-          "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
-          "published": "2026-12-12T14:00:33+00:00",
-          "content_snippet": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis is measurable quality and accountable autonomy. Speaker info: - https://github.com/lukealvoeiro - htt",
+          "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+          "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+          "published": "2026-12-13T14:00:29+00:00",
+          "content_snippet": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructure could support larger fleets of agents. Speaker info: - https://franciscojavierarceo.dev/ - https:/",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -321,5 +319,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 28
+  "deduped_count": 26
 }
