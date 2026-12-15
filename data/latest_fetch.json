@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T01:19:47Z",
+  "fetched_at": "2026-12-15T07:01:59Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,12 +14,21 @@
       ],
       "items": [
         {
-          "title": "Why GitHub Copilot had no response to Claude Code",
-          "url": "https://www.youtube.com/watch?v=EUEYiNAKgDU",
-          "published": "2026-12-13T15:30:22+00:00",
-          "content_snippet": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
+          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+          "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+          "published": "2026-12-14T17:00:41+00:00",
+          "content_snippet": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques proven in security vulnerability discovery to privacy, and pairing them with the judgment of engineers and s",
+          "source_name": "Meta Engineering",
+          "source_type": "rss",
+          "area_name": "Technology"
+        },
+        {
+          "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+          "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+          "published": "2026-12-14T16:59:59+00:00",
+          "content_snippet": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we shared how we migrated Meta’s data ingestion system to a new architecture without disrupting the teams that rely on it. The methodology came down to a few ideas: give every job a cl",
+          "source_name": "Meta Engineering",
+          "source_type": "rss",
           "area_name": "Technology"
         }
       ],
@@ -34,8 +43,8 @@
         }
       ],
       "deduped_sources": {
-        "Netflix Tech Blog": 2,
-        "Meta Engineering": 4
+        "The Pragmatic Engineer": 1,
+        "Netflix Tech Blog": 1
       }
     },
     {
@@ -60,12 +69,25 @@
         "digest",
         "personal-development"
       ],
-      "items": [],
-      "errors": [],
+      "items": [
+        {
+          "title": "Steve Hated Yes-Man",
+          "url": "https://www.youtube.com/watch?v=IFC7-FSHC08",
+          "published": "2026-12-14T20:01:06+00:00",
+          "content_snippet": "*Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show featuring in-depth conversations with the top CEOs, investors, and business leaders to uncover the timeless principles that drive success. Learn more at https://fs.blog/podcast",
+          "source_name": "The Knowledge Project Podcast",
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        }
+      ],
+      "errors": [
+        {
+          "source_name": "Big Think",
+          "error": "No items returned (feed empty or all outside time window)"
+        }
+      ],
       "deduped_sources": {
-        "The Knowledge Project Podcast": 2,
-        "Daniel Pink": 2,
-        "Big Think": 1
+        "Daniel Pink": 1
       }
     },
     {
@@ -78,143 +100,7 @@
         "data-platform",
         "data-engineering"
       ],
-      "items": [
-        {
-          "title": "Stanford AI Experts Predict What Will Happen in 2026",
-          "url": "https://hai.stanford.edu/news/stanford-ai-experts-predict-what-will-happen-in-2026?utm_source=substack&utm_medium=email",
-          "published": "2026-12-10T02:04:14+00:00",
-          "content_snippet": "Deflating the AI Bubble\nAngèle Christin, Associate Professor of Communication and Stanford HAI Senior Fellow\nThe billboards in San Francisco say it all: AI everywhere!!! For everything!!! All the time!!! The slightly manic tone of these advertisements gives a sense of the hopes – and immense investments – placed in generative AI and AI agents. \nSo far, financial markets and big tech companies have doubled down on AI, spending massive amounts of money and human capital, and building gargantuan co",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Google Antigravity",
-          "url": "https://antigravity.google:443/",
-          "published": "2026-12-10T02:04:14+00:00",
-          "content_snippet": "Explore our next generation products\nBuilt for every builder\nEverything you need to stay up-to-date and get help\nExperience liftoff with the next-gen agent platform\nYour command center to manage multiple local agents in parallel. Group conversations into Projects, operate across multiple workspaces, and automate routine tasks with scheduled messages.\nThe lightweight, fast, terminal-first surface to work with Antigravity agents. Run autonomous coding agents, execute shell commands directly, and m",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Data Pipelines with Apache Airflow®, Second Edition, by Manning",
-          "url": "https://www.astronomer.io/ebooks/data-pipelines-airflow/?utm_campaign=2025.q4_ebook_tf_data-pipelines-with-apache-airflow-second-edition&utm_medium=paidmedia&utm_source=data-engineering-weekly",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "EBOOK\nDownload Now\nData Pipelines with Apache Airflow®, Second Edition, by Manning\nBy proceeding you agree to our Privacy Policy, our Website Terms and to receive emails from Astronomer.\nData Pipelines with Apache Airflow, Second Edition is an updated and expanded guide from the 2021 edition, for Airflow 3 covering the basic concepts and practical applications for building, managing, and operating data and AI workflows.\nThis 500+ page edition provides a comprehensive overview of Airflow relevant",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "What “Supporting Our AI Overlords” and “Semantic Spacetime” Tell Us About the Future of Data Infrastructure",
-          "url": "https://www.dataengineeringweekly.com/p/what-supporting-our-ai-overlords?utm_source=publication-search&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "Last week, I came across two papers that altered my perspective on the future of data infrastructure: “Supporting Our AI Overlords: Redesigning Data Systems to be Agent-First and Agent Semantics” and “Semantic Spacetime, and Graphical Reasoning.” Reading them back-to-back felt like stepping out of a familiar city grid and realizing the world is actually a dense, living forest. One paper examined the interaction of AI agents with data, while the other proposed a radically simple grammar for struc",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)\nToday, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing ",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Amazon Athena powered by DuckDB, now available in preview - AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "Amazon Athena powered by DuckDB, now available in preview\nAmazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data.\nAI agents often run many exploratory queries ",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "The Future of Data Analytics After AGI",
-          "url": "https://fsdatalab.github.io/blog/analytics-after-agi/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "What Happens to Data Analytics After AGI?\nWhere We Are\n- AI agents already beat most data engineers at writing SQL and building pipelines, and often even beat humans at reasoning about data.\n    - There is a lot of anxiety right now about whether AI agents make data work obsolete.\n- At the same time, execs and business leaders have never been more excited about data, because they see that AI only works on top of well-organized data.\n- I firmly believe agents are opening the biggest greenfield fr",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Scaling metrics queries for AI workloads with Distributed DataFusion | Datadog",
-          "url": "https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "Jayant Shrivastava\nSenior Software Engineer\nGene Bordegaray\nSoftware Engineer\nNga Tran\nStaff Engineer\nXavier Lee\nSenior Software Engineer\nJustin O'Dwyer\nSoftware Engineer II\nSome of the largest metrics queries at Datadog fan out across millions of timeseries and scan terabytes of data. As data sizes and cardinalities grow, we distribute queries across machines and reduce the cost of grouping by string-valued tags to optimize query latency. At the same time, we account for coordination and networ",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Semantic layer, evals, agents and me fumbling with simple data models",
-          "url": "https://uncledata.substack.com/p/semantic-layer-evals-agents-and-me?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "Semantic layer, evals, agents and me fumbling with simple data models\nWhat four days of evals taught me about making an agent on a warehouse accurate\nAt the start of October, I left my job as Head of Data. I had no other place lined up, was going into the unknown; I did it because I felt it was time to take a well-deserved rest. As time flew by in my various roles I was spending more and more time around people, documents, politics and less around code. Code was, in a way, how I got my small dos",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Full-Text Search on Iceberg: One Engine for Analytics and Search",
-          "url": "https://startree.ai/resources/full-text-search-on-iceberg/?utm_id=701VI000019WAHyYAO&utm_source=data-engineering-weekly&utm_medium=paid&utm_campaign=2026-11-Q4-T2-Paid-SYN-Data-Engineering-Weekly-5&utm_content=blog&utm_term=lakehouse",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "Apache Iceberg has become the default table format for the lakehouse. Analytics, reporting, ML feature pipelines, streaming, and batch all read and write the same Iceberg tables — one copy of the data, in open Parquet, in your bucket, queried by many engines.\nThen someone asks to search.\n“Find every session where error_message contains the phrase connection reset by peer, in the last 90 days, grouped by region.”\nThe clean picture cracks. Iceberg has no inverted index. Parquet’s built-in statisti",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Free Willy: how a side project became Nubank's data developer portal - Building Nubank",
-          "url": "https://building.nu.com/free-willy-how-a-side-project-became-nubanks-data-developer-portal/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "most read\nSoftware Engineering\nWhy We Killed Our End-to-End Test Suite                    Sep 24\nProduct\nProduct Managers: what they do and why we need them                    Feb 15\nSoftware Engineering\nThe value of canonicity                    Oct 30\nCareers\nWe are building diverse teams with the most creative and innovative professionals for each position we open.\nWritten by: Hugo Zanini, Giovanna Medeiros, Isabela Durect, Michel Herszenhaut, Pedro Serigatto,\nAt Nubank, every new credit mode",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "- Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers.\n- This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations.\n- By treating engagement history as an indexed set of documents, a small subset of relevant context can be selected to ensure ads recommendations take",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Round Robin Without the Hash: Faster Parquet Compaction in Apache DataFusion Comet",
-          "url": "https://datafusion.apache.org/blog/2026/11/15/comet-parquet-compaction/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "Round Robin Without the Hash: Faster Parquet Compaction in Apache DataFusion Comet\nPosted on: Sun 15 November 2026 by pmc\nApache DataFusion Comet tracks its performance with standard benchmarks such as TPC-H and TPC-DS. Alongside them, we keep testing Comet on real-world use cases. The first step was nested TPC-H, a TPC-H derived benchmark that brings in the nested data real workloads often have. This post looks at a typical real world heavy IO bound workload: Parquet compaction.\nCompaction rewr",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "What Is DuckDB for Graphs?",
-          "url": "https://ladybugdb.com/duckdb-for-graphs/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "comparisons / duckdb & duckpgq vs ladybugdb\nWhat is DuckDB for graphs?\nSearch for “DuckDB for graphs” and DuckDB’s own documentation answers first: DuckDB supports graph queries. On paper, that sounds like the end of the search. In practice, running real graph workloads on DuckDB and DuckPGQ exposes two hard realities — one about transactional correctness, and one about what happens when graph traversals stop looking like flat SQL joins.\nThe promise — and what DuckDB actually runs\nDuckDB earned ",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Distributed, high-performance blob storage on SQLite - Zerodha Tech Blog",
-          "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage/?utm_source=substack&utm_medium=email",
-          "published": "2026-12-07T04:32:27+00:00",
-          "content_snippet": "TLDR; We built Blobasaur, a sharded, distributed, lightweight blob storage server on top of SQLite to solve our high-throughput blob read/write usecase. JSON blobs varying from a few KBs to MBs are now written and read thousands of times per second on commodity hardware while maintaining single-digit millisecond latency.\nOn Kite, our trading platform with ~20 million customers, users are able to customize their investment and trading screens heavily. They save multi-chart layouts, financial indi",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "The Data Engineering Show",
@@ -225,17 +111,23 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "NextGenLakehouse",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "The Data Stack Show",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
           "source_name": "The Analytics Engineering Podcast",
           "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Data Engineering Weekly",
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "NextGenLakehouse": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Providers Updates",
@@ -253,24 +145,196 @@
       ],
       "items": [
         {
-          "title": "Placer.ai goes real-time with Databricks",
-          "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
-          "published": "2026-12-13T05:19:24+00:00",
-          "content_snippet": "Placer.ai helps retailers, commercial real estate firms and local governments understand...",
+          "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+          "published": "2026-12-14T22:31:00+00:00",
+          "content_snippet": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands i",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+          "published": "2026-12-14T19:00:00+00:00",
+          "content_snippet": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API ope",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+          "published": "2026-12-14T18:23:00+00:00",
+          "content_snippet": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, and protocol rather than destination IP address alone. Previously, customers needing traffic steering or workload isolation had to build multi-VPC architectures with additional routing hops, adding co",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+          "published": "2026-12-14T18:00:00+00:00",
+          "content_snippet": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defen",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
+          "published": "2026-12-14T17:00:00+00:00",
+          "content_snippet": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic. After the conversion completes, MRSC provides strongly consistent reads ac",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS CodeBuild now supports Lambda MicroVM compute",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+          "published": "2026-12-14T16:10:00+00:00",
+          "content_snippet": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation. CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB m",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
+          "published": "2026-12-14T16:00:00+00:00",
+          "content_snippet": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon S3 Tables. Express brokers are a broker type for Amazon MSK Provisioned designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by ",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+          "published": "2026-12-14T08:00:00+00:00",
+          "content_snippet": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change. For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+          "published": "2026-12-14T08:00:00+00:00",
+          "content_snippet": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while keeping inference within the United Kingdom. With this launch, UK customers can choose the Claude model that best fits each workload, from Claude Opus 5.5 for complex reasoning to Claude Haiku 5.5 for fast, cost-efficient tasks",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+          "published": "2026-12-14T08:00:00+00:00",
+          "content_snippet": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes dashboard authoring easier. Both editing and generating analyses now happen in the same chat where you describe what you want and AWS Quick updates the analysis for you. To edit an analysis, open the chat inside any analysis built on datasets and describe the change, such as adding a sheet, changin",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+          "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+          "published": "2026-12-14T16:30:02+00:00",
+          "content_snippet": "Today, AWS Ops Agent for FinOps is now available as AWS Ops Agent for FinOps , part of the AWS Ops Agent family. AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions, recommends cost optimizations, and runs recurring cost reports for FinOps and finance teams. Since the preview launch in June, users have created more than 15,000 agent spaces and run hundreds of thousands of automated tasks to help their teams scale. With this update, you can set up one agent for ",
+          "source_name": "AWS Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How to implement data retention policies with Auto-TTL",
+          "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+          "published": "2026-12-14T21:45:00+00:00",
+          "content_snippet": "Every table eventually needs a retention rule. Regulations such as the EU’s General...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "The guide to real-time data processing tools in 2027",
+          "url": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
+          "published": "2026-12-14T20:00:56+00:00",
+          "content_snippet": "Most data teams already run analytics on Apache Spark™. The harder question comes...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+          "url": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+          "published": "2026-12-14T19:56:20+00:00",
+          "content_snippet": "Since launching Lakehouse//RT at Data + AI Summit 2026, over 1,000 organizations...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
+          "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+          "published": "2026-12-14T17:30:00+00:00",
+          "content_snippet": "Glass ceilings in telco AIMost telecommunications companies hit the same walls when...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+          "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
+          "published": "2026-12-15T00:13:44+00:00",
+          "content_snippet": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians, choosing when to cut between camera angles and when to show them together. Jonah Kim — Cello https://www.you",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+          "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+          "published": "2026-12-14T22:52:47+00:00",
+          "content_snippet": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.” - Steve Way to Danny Kurtzman of THEGOODBADTHINGS when he tried Skydive in ChatGPT for the first time. https://openai.com/index/meet-skydive/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Meet Skydive in ChatGPT",
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "published": "2026-12-14T19:52:50+00:00",
+          "content_snippet": "You speak. Skydive does. Introducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed. Skydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. It can start working while you’re still talking, and you can switch between text and voice at any time. You stay in control throughout. See",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "published": "2026-12-14T19:31:56+00:00",
+          "content_snippet": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+          "url": "https://www.youtube.com/watch?v=Z7DGtitGhp4",
+          "published": "2026-12-14T16:04:39+00:00",
+          "content_snippet": "Decades of security engineering meet OpenAI’s GPT‑6 Cyber. Mozilla Distinguished Engineer Brian Grinstead shares how his team is building on its existing security tools to help keep Firefox secure. Read Mozilla’s story: https://openai.com/business/customer-stories/mozilla-firefox-security/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "LVMH and OpenAI | Bringing AI to every Maison",
+          "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
+          "published": "2026-12-14T16:01:46+00:00",
+          "content_snippet": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT & Technology Director at LVMH, and Emmanuel Marill, Managing Director EMEA at OpenAI, announce our partnership and explore what we can achieve together. With direct access to OpenAI’s latest models and engineers, LVMH is exploring how AI can support the distinct expertise of each Maison, from craftsmanship and client service to technology and opera",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
           "area_name": "Providers Updates"
         }
       ],
       "errors": [
-        {
-          "source_name": "AWS What's New",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "AWS Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
         {
           "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
@@ -280,9 +344,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "OpenAI": 8
-      }
+      "deduped_sources": {}
     },
     {
       "name": "AI & Machine Learning",
@@ -297,19 +359,19 @@
       ],
       "items": [
         {
-          "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
-          "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
-          "published": "2026-12-13T20:00:15+00:00",
-          "content_snippet": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and sandboxing fit into the workflow. Speaker info: Elise Gonzales - https://ai.engineer/speakers/elise-go",
+          "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+          "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+          "published": "2026-12-14T20:00:04+00:00",
+          "content_snippet": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then takes audience questions about budgets, product choices and the evolving delivery stack. Speaker info: -",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
-          "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
-          "published": "2026-12-13T14:00:29+00:00",
-          "content_snippet": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructure could support larger fleets of agents. Speaker info: - https://franciscojavierarceo.dev/ - https:/",
+          "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+          "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+          "published": "2026-12-14T14:00:26+00:00",
+          "content_snippet": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects daily agent workflows with the infrastructure and judgment that make them useful. Speaker info: Cha",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -319,5 +381,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 26
+  "deduped_count": 10
 }
