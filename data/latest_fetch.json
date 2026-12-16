@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T07:01:59Z",
+  "fetched_at": "2026-12-16T04:31:36Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,20 +14,20 @@
       ],
       "items": [
         {
-          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
-          "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
-          "published": "2026-12-14T17:00:41+00:00",
-          "content_snippet": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques proven in security vulnerability discovery to privacy, and pairing them with the judgment of engineers and s",
-          "source_name": "Meta Engineering",
+          "title": "Isolating, observing and controlling AI agents",
+          "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+          "published": "2026-12-15T18:05:53+00:00",
+          "content_snippet": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers. When agents act on a developer’s behalf, they inherit that trust without the judgment the developer would bring. To make the problem more interesting, we let developers choose agentic harnesses and models based on their needs,",
+          "source_name": "Netflix Tech Blog",
           "source_type": "rss",
           "area_name": "Technology"
         },
         {
-          "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
-          "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
-          "published": "2026-12-14T16:59:59+00:00",
-          "content_snippet": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we shared how we migrated Meta’s data ingestion system to a new architecture without disrupting the teams that rely on it. The methodology came down to a few ideas: give every job a cl",
-          "source_name": "Meta Engineering",
+          "title": "How Netflix Sees Inside GenAI Requests",
+          "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+          "published": "2026-12-15T18:05:43+00:00",
+          "content_snippet": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to observe those exchanges, but turning them into analytical records introduces work that competes with serving requests. Figure 1. Centralized GenAI gateways connect Netflix applications and AI agents to ",
+          "source_name": "Netflix Tech Blog",
           "source_type": "rss",
           "area_name": "Technology"
         }
@@ -44,7 +44,7 @@
       ],
       "deduped_sources": {
         "The Pragmatic Engineer": 1,
-        "Netflix Tech Blog": 1
+        "Meta Engineering": 4
       }
     },
     {
@@ -69,26 +69,22 @@
         "digest",
         "personal-development"
       ],
-      "items": [
-        {
-          "title": "Steve Hated Yes-Man",
-          "url": "https://www.youtube.com/watch?v=IFC7-FSHC08",
-          "published": "2026-12-14T20:01:06+00:00",
-          "content_snippet": "*Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show featuring in-depth conversations with the top CEOs, investors, and business leaders to uncover the timeless principles that drive success. Learn more at https://fs.blog/podcast",
-          "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        }
-      ],
+      "items": [],
       "errors": [
+        {
+          "source_name": "The Knowledge Project Podcast",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Daniel Pink",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "Big Think",
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "Daniel Pink": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Data Platform",
@@ -145,196 +141,227 @@
       ],
       "items": [
         {
-          "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
-          "published": "2026-12-14T22:31:00+00:00",
-          "content_snippet": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, maintenance, and scaling, compared with open-source Apache Flink. As a result, downstream systems see less processing lag. Each of these operations now runs as a blue/green deployment in Amazon Managed Service for Apache Flink. A new job is prepared on new infrastructure while your current job keeps processing data. Your current job then stops and hands i",
+          "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+          "published": "2026-12-15T22:56:00+00:00",
+          "content_snippet": "AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, whe",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
-          "published": "2026-12-14T19:00:00+00:00",
-          "content_snippet": "Amazon Cognito now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library. Amazon Cognito helps you implement secure sign-in and access control for users, AI agents, and microservices. Previously, you had to choose between an older version of the SDK, which doesn't support recent Amazon Cognito features, the AWS SDK, which requires you to call each API ope",
+          "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+          "published": "2026-12-15T20:00:00+00:00",
+          "content_snippet": "AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get certificates when they need them, including during demand spikes from employee sign-ins, workload scale-outs, and device rollouts. With synchronous issuance, IssueCertificate returns the issued certificate and its certificate chain in the same response, so you request and receive a certificate in one API c",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
-          "published": "2026-12-14T18:23:00+00:00",
-          "content_snippet": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a combination of packet attributes including source and destination IP addresses, ports, and protocol rather than destination IP address alone. Previously, customers needing traffic steering or workload isolation had to build multi-VPC architectures with additional routing hops, adding co",
+          "title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+          "published": "2026-12-15T19:16:00+00:00",
+          "content_snippet": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances, enabling you to build integrations between Connect Customer and your existing human resources (HR) systems. Using these APIs, you can programmatically create, view, approve, reject, and cancel agent time-off requests, and import agent time-off balances. For example, you can automatically import balances into Connect Customer at the start of each month, and route time-off requests submitted in your HR system",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
-          "published": "2026-12-14T18:00:00+00:00",
-          "content_snippet": "AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike, PentAGI, RedAmon, RedCell, ScopeWeaver, Strix, and Xalgorix. Active threat defense managed rule groups provides automated, intelligence-driven protection against dynamic, ongoing threat activities observed across AWS infrastructure. AWS adds these IoCs to the Active threat defen",
+          "title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+          "published": "2026-12-15T19:04:00+00:00",
+          "content_snippet": "Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon EventBridge. You can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. This eliminates duplicate data entry and cross-system lookups, redu",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/",
-          "published": "2026-12-14T17:00:00+00:00",
-          "content_snippet": "Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic. After the conversion completes, MRSC provides strongly consistent reads ac",
+          "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+          "published": "2026-12-15T18:00:00+00:00",
+          "content_snippet": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time. For each evaluation answer AI fills, it provides justification and points to the specific moments in the conversation that support the answer. Managers can use these to coach human",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS CodeBuild now supports Lambda MicroVM compute",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
-          "published": "2026-12-14T16:10:00+00:00",
-          "content_snippet": "AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to build and test their software packages. Builds on Lambda MicroVM offer customers fast startup times, Docker support, and build timeouts of up to 8 hours. Each build gets its own MicroVM, providing high isolation. CodeBuild on Lambda MicroVM compute configurations provide up to 32 GB m",
+          "title": "AWS Direct Connect announces new location near Santiago, Chile",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+          "published": "2026-12-15T17:00:00+00:00",
+          "content_snippet": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network co",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions",
-          "published": "2026-12-14T16:00:00+00:00",
-          "content_snippet": "You can now create provisioned Amazon Managed Streaming for Apache Kafka (Amazon MSK) clusters with Express brokers in the AWS European Sovereign Cloud (Germany) region, on both M7g and AWS Graviton4-based M8g instances. You can also use Express brokers to deliver data to streaming tables for Apache Iceberg on Amazon S3 Tables. Express brokers are a broker type for Amazon MSK Provisioned designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by ",
+          "title": "AWS Deadline Cloud now supports multi-region fleets",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+          "published": "2026-12-15T17:00:00+00:00",
+          "content_snippet": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. When a deadline moves up or a project grows, teams need to scale fast and get the compute they need, including in-demand CPU and GPU instance types. Multi-region fleets let your fleet draw on capacity acros",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
-          "published": "2026-12-14T08:00:00+00:00",
-          "content_snippet": "Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no additional cost, and administrators don't need to take any action. Users who already have full assistant permissions see no change. For users without IAM permissions, the assistant doesn't access account resources or store conversation history on the server. For example, a user can ",
+          "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+          "published": "2026-12-15T14:37:00+00:00",
+          "content_snippet": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature. These are the same attributes available in AWS Cost Explorer, AWS Budgets, and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets, and the AWS Cost and Usage Report (CUR). With this launch, finance teams can allocate spend on each model or ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
-          "published": "2026-12-14T08:00:00+00:00",
-          "content_snippet": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use more of the latest Claude models while keeping inference within the United Kingdom. With this launch, UK customers can choose the Claude model that best fits each workload, from Claude Opus 5.5 for complex reasoning to Claude Haiku 5.5 for fast, cost-efficient tasks",
+          "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+          "published": "2026-12-15T08:00:00+00:00",
+          "content_snippet": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices. Sellers can now manage their tax summary, tax interview, tax registration, tax documents, and invoices in one place. Sellers will be able to manage supplemental tax registrations by country. Sellers choose a country under Global tax management and select Add re",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
-          "published": "2026-12-14T08:00:00+00:00",
-          "content_snippet": "AWS Quick Sight Dashboard authors can now edit analyses with natural language in AWS Quick, eliminating repetitive clicks through menus, sheets, and formulas. This expansion of Generate Analysis makes dashboard authoring easier. Both editing and generating analyses now happen in the same chat where you describe what you want and AWS Quick updates the analysis for you. To edit an analysis, open the chat inside any analysis built on datasets and describe the change, such as adding a sheet, changin",
+          "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+          "published": "2026-12-15T08:00:00+00:00",
+          "content_snippet": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay action, and include details about the resources each rule action used. SES Mail Manager provides a centralized gateway to manage inbound and outbound email traffic with routing, filtering, and archiving capabilities. Organizations commonly use it to replace legacy hosted SMTP relays or to simplify integration with third-party mailbox providers. Prev",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
-          "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
-          "published": "2026-12-14T16:30:02+00:00",
-          "content_snippet": "Today, AWS Ops Agent for FinOps is now available as AWS Ops Agent for FinOps , part of the AWS Ops Agent family. AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions, recommends cost optimizations, and runs recurring cost reports for FinOps and finance teams. Since the preview launch in June, users have created more than 15,000 agent spaces and run hundreds of thousands of automated tasks to help their teams scale. With this update, you can set up one agent for ",
-          "source_name": "AWS Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How to implement data retention policies with Auto-TTL",
-          "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
-          "published": "2026-12-14T21:45:00+00:00",
-          "content_snippet": "Every table eventually needs a retention rule. Regulations such as the EU’s General...",
+          "title": "Building Databricks’ cross-cloud billing and rating engine",
+          "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+          "published": "2026-12-16T04:00:00+00:00",
+          "content_snippet": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "The guide to real-time data processing tools in 2027",
-          "url": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
-          "published": "2026-12-14T20:00:56+00:00",
-          "content_snippet": "Most data teams already run analytics on Apache Spark™. The harder question comes...",
+          "title": "How EOS built an AI agent for field service",
+          "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+          "published": "2026-12-15T20:00:00+00:00",
+          "content_snippet": "When an EOS machine goes down at a customer site, the fix has often been found before,...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
-          "url": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
-          "published": "2026-12-14T19:56:20+00:00",
-          "content_snippet": "Since launching Lakehouse//RT at Data + AI Summit 2026, over 1,000 organizations...",
+          "title": "Building self-improving agents with Issue Detection powered by MLflow",
+          "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+          "published": "2026-12-15T15:00:00+00:00",
+          "content_snippet": "Building self-improving agents starts with automating how you detect and learn from failures...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
-          "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
-          "published": "2026-12-14T17:30:00+00:00",
-          "content_snippet": "Glass ceilings in telco AIMost telecommunications companies hit the same walls when...",
+          "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+          "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+          "published": "2026-12-15T13:20:00+00:00",
+          "content_snippet": "Most organizations that invest in Databricks naturally see the earliest returns through their data teams...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
-          "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
-          "published": "2026-12-15T00:13:44+00:00",
-          "content_snippet": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians, choosing when to cut between camera angles and when to show them together. Jonah Kim — Cello https://www.you",
+          "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+          "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
+          "published": "2026-12-15T19:30:15+00:00",
+          "content_snippet": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you’ve never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT. Music: “Gimme Some Lovin” by The Spencer Davis Group “Can you get to that” by Funkadelic",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
-          "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
-          "published": "2026-12-14T22:52:47+00:00",
-          "content_snippet": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.” - Steve Way to Danny Kurtzman of THEGOODBADTHINGS when he tried Skydive in ChatGPT for the first time. https://openai.com/index/meet-skydive/",
+          "title": "Make ChatGPT sound like you",
+          "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
+          "published": "2026-12-15T18:00:41+00:00",
+          "content_snippet": "Personalize ChatGPT so it can draft emails, messages, and documents in your writing style. Choose which apps to connect, then try it on an email you need to answer. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn. https://learn.chatgpt.com/training/walkthroughs/write-in-your-voice?utm_source=youtube&utm_medium=social&utm_campaign=CNT-chatgpt-101&utm_content=video_03_pers",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Meet Skydive in ChatGPT",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "published": "2026-12-14T19:52:50+00:00",
-          "content_snippet": "You speak. Skydive does. Introducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed. Skydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. It can start working while you’re still talking, and you can switch between text and voice at any time. You stay in control throughout. See",
+          "title": "From notes to polished work with ChatGPT",
+          "url": "https://www.youtube.com/watch?v=K2RBo4Sety4",
+          "published": "2026-12-15T18:00:41+00:00",
+          "content_snippet": "Use ChatGPT to turn meeting notes into a project plan, create slides with your team’s templates, and build an interactive site to share the results. Bring it all together in one Space where your team can collaborate. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn. https://learn.chatgpt.com/training/walkthroughs/create-from-your-notes?utm_source=youtube&utm_medium=social",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "published": "2026-12-14T19:31:56+00:00",
-          "content_snippet": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
+          "title": "Let ChatGPT take on the work you do often",
+          "url": "https://www.youtube.com/watch?v=UyZe41IiQzU",
+          "published": "2026-12-15T18:00:41+00:00",
+          "content_snippet": "Automate the work you do often, from updating your to-do list to preparing a weekly team update. See how to schedule a slide deck refresh and ask for a draft to review before it’s shared. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn. https://learn.chatgpt.com/training/walkthroughs/automate-tasks?utm_source=youtube&utm_medium=social&utm_campaign=CNT-chatgpt-101&utm_con",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
-          "url": "https://www.youtube.com/watch?v=Z7DGtitGhp4",
-          "published": "2026-12-14T16:04:39+00:00",
-          "content_snippet": "Decades of security engineering meet OpenAI’s GPT‑6 Cyber. Mozilla Distinguished Engineer Brian Grinstead shares how his team is building on its existing security tools to help keep Firefox secure. Read Mozilla’s story: https://openai.com/business/customer-stories/mozilla-firefox-security/",
+          "title": "Connect ChatGPT to your work",
+          "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
+          "published": "2026-12-15T18:00:41+00:00",
+          "content_snippet": "Prepare for your next meeting with a brief based on your emails, messages, and calendar. Then turn a Slack thread into an action plan and see how ChatGPT can use your computer to handle everyday tasks across apps and browser tabs. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn. https://learn.chatgpt.com/training/walkthroughs/connect-your-apps?utm_source=youtube&utm_medi",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "LVMH and OpenAI | Bringing AI to every Maison",
-          "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
-          "published": "2026-12-14T16:01:46+00:00",
-          "content_snippet": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT & Technology Director at LVMH, and Emmanuel Marill, Managing Director EMEA at OpenAI, announce our partnership and explore what we can achieve together. With direct access to OpenAI’s latest models and engineers, LVMH is exploring how AI can support the distinct expertise of each Maison, from craftsmanship and client service to technology and opera",
+          "title": "Collaborate with your team and ChatGPT",
+          "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
+          "published": "2026-12-15T18:00:41+00:00",
+          "content_snippet": "Edit documents and slides together in ChatGPT. See how to create a Space where your team can leave comments and ask ChatGPT to make updates. With the same project files for context, anyone can pick up where a teammate left off. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn. https://learn.chatgpt.com/training/walkthroughs/work-with-your-team?utm_source=youtube&utm_mediu",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Get more out of ChatGPT at work",
+          "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA",
+          "published": "2026-12-15T18:00:41+00:00",
+          "content_snippet": "Get a quick glimpse of what ChatGPT can help you do at work, from turning simple prompts into slides and interactive sites to automating weekly updates. See how to invite teammates to a project so you can edit documents together and share feedback in one place. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn. https://learn.chatgpt.com/training/walkthroughs/getting-starte",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Getting started with Tax Checkup in ChatGPT",
+          "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo",
+          "published": "2026-12-15T17:16:18+00:00",
+          "content_snippet": "With Tax Checkup in ChatGPT, you can get an early estimate of what you may owe or get back on your 2026 U.S. taxes and explore personalized ways to save on taxes. Start your Tax Checkup → https://chatgpt.com/finances/taxes?utm_source=youtube&utm_medium=organic_social&utm_campaign=getting_started_tax_checkup&utm_content=description See how ChatGPT can use details you’ve shared, like a job change, to ask about income from your previous job. You’ll also see how it can spot potential tax savings, fr",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
+          "url": "https://www.youtube.com/watch?v=wSk3_fZnWbw",
+          "published": "2026-12-15T17:02:59+00:00",
+          "content_snippet": "That rabbit hopping toward a carrot during a CodeRabbit review is made entirely of text characters. Product designer Isabella Wang estimates it took her about 20 minutes to animate the final design with Codex. She shipped it that night. Watch the full video: https://youtu.be/FL5Gp-2FZyk Read Isabella’s story: https://openai.com/business/customer-stories/coderabbit-design-production-codex/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How a CodeRabbit designer used Codex to ship on day one",
+          "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
+          "published": "2026-12-15T16:55:52+00:00",
+          "content_snippet": "On her first day at CodeRabbit, product designer Isabella Wang asked Codex, “Hi, how do I make a PR?” By the end of the day, her first change was live. Now Isabella uses Codex to turn designs into working previews and ship them herself. Watch how she built CodeRabbit’s loading animation out of parentheses, dots, and underscores, and why the rabbit needed a different set of characters to hop back the other way. Read Isabella’s story: https://openai.com/business/customer-stories/coderabbit-design-",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         }
       ],
       "errors": [
+        {
+          "source_name": "AWS Blog",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
@@ -357,29 +384,15 @@
         "machine-learning",
         "llm"
       ],
-      "items": [
+      "items": [],
+      "errors": [
         {
-          "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
-          "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
-          "published": "2026-12-14T20:00:04+00:00",
-          "content_snippet": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then takes audience questions about budgets, product choices and the evolving delivery stack. Speaker info: -",
           "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
-          "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
-          "published": "2026-12-14T14:00:26+00:00",
-          "content_snippet": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects daily agent workflows with the infrastructure and judgment that make them useful. Speaker info: Cha",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "errors": [],
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 10
+  "deduped_count": 6
 }
