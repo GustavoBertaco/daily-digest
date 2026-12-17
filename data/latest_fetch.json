@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T19:38:26Z",
+  "fetched_at": "2026-12-17T16:02:39Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,12 +14,12 @@
       ],
       "items": [
         {
-          "title": "Building AI agents with Angie Jones",
-          "url": "https://www.youtube.com/watch?v=ASQOSHacnS8",
-          "published": "2026-12-16T16:56:31+00:00",
-          "content_snippet": "Almost all engineers at Block used AI – but it didn’t make shipping to production faster. How come? Today’s guest is Angie Jones, VP of Developer Experience at the Agentic AI Foundation, who’s also a Java Champion, and a maintainer of Goose, an open-source AI agent. At Block, she headed up AI education, teaching engineers and non-engineers how to use agents. She reflects on what high adoption numbers fail to capture, how Block heavily influenced the MCP protocol as an early design partner, and h",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
+          "title": "A Framework for Anonymizing Unstructured Data",
+          "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+          "published": "2026-12-17T00:30:37+00:00",
+          "content_snippet": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post outlines our motivation for building these techniques, how they work, and how we intend to continuously improve them. Meta’s vision is to bui",
+          "source_name": "Meta Engineering",
+          "source_type": "rss",
           "area_name": "Technology"
         }
       ],
@@ -34,8 +34,8 @@
         }
       ],
       "deduped_sources": {
-        "Netflix Tech Blog": 3,
-        "Meta Engineering": 4
+        "The Pragmatic Engineer": 1,
+        "Netflix Tech Blog": 3
       }
     },
     {
@@ -60,22 +60,26 @@
         "digest",
         "personal-development"
       ],
-      "items": [],
-      "errors": [
+      "items": [
         {
-          "source_name": "The Knowledge Project Podcast",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
+          "title": "Why Your Motivation Keeps Running Out",
+          "url": "https://www.youtube.com/watch?v=-CgkIip43Og",
+          "published": "2026-12-16T21:47:39+00:00",
+          "content_snippet": "In 1969, Edward Deci, then a graduate student at Carnegie Mellon, gave students a puzzle called Soma. One group was paid per solve, the other wasn't. Then he left the room and watched what they did with their free time. The unpaid students kept playing. Once the money ended, the paid ones played about a minute less than they had before they were ever paid. Deci, E. L. (1971). Effects of externally mediated rewards on intrinsic motivation. *Journal of Personality and Social Psychology, 18*(1), 10",
           "source_name": "Daniel Pink",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        }
+      ],
+      "errors": [
         {
           "source_name": "Big Think",
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "The Knowledge Project Podcast": 1
+      }
     },
     {
       "name": "Data Platform",
@@ -123,24 +127,6 @@
           "source_name": "Data Engineering Weekly",
           "source_type": "website",
           "area_name": "Data Platform"
-        },
-        {
-          "title": "Stanford AI Experts Predict What Will Happen in 2026",
-          "url": "https://hai.stanford.edu/news/stanford-ai-experts-predict-what-will-happen-in-2026?utm_source=substack&utm_medium=email",
-          "published": "2026-12-10T02:04:14+00:00",
-          "content_snippet": "Deflating the AI Bubble\nAngèle Christin, Associate Professor of Communication and Stanford HAI Senior Fellow\nThe billboards in San Francisco say it all: AI everywhere!!! For everything!!! All the time!!! The slightly manic tone of these advertisements gives a sense of the hopes – and immense investments – placed in generative AI and AI agents. \nSo far, financial markets and big tech companies have doubled down on AI, spending massive amounts of money and human capital, and building gargantuan co",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Data Engineering Weekly | Ananth Packkildurai | Substack",
-          "url": "https://www.dataengineeringweekly.com/",
-          "published": "2026-12-10T02:04:14+00:00",
-          "content_snippet": "Data Engineering Weekly\nThe Weekly Data Engineering Newsletter\nBy Ananth Packkildurai\nSubscribe\nBy subscribing, you agree to Substack's\nTerms of Use\n, and acknowledge its\nInformation Collection Notice\nand\nPrivacy Policy\n.\nNo thanks\n“A good source of good advices about data engineering.”...”\nIvan Begtin,\nIvan’s Begtin Newsletter on digital, open and preserved government\n“Great weekly roundups of news and updates in the data engineering field”...”\nJosh Caulfield,\ndataDataGoose\nThis site requires J",
-          "source_name": "Data Engineering Weekly",
-          "source_type": "website",
-          "area_name": "Data Platform"
         }
       ],
       "errors": [
@@ -181,138 +167,120 @@
       ],
       "items": [
         {
-          "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-          "published": "2026-12-16T17:58:00+00:00",
-          "content_snippet": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver e",
+          "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+          "published": "2026-12-16T23:00:00+00:00",
+          "content_snippet": "AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple customer AWS accounts at scale. Previously, providers had to manually set up IAM roles in each account. With CODA, they request access once, and customers approve what they share and for how long. CODA enables the day-to-day work after setup, like monitoring, security, patching and incide",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-          "published": "2026-12-16T17:13:00+00:00",
-          "content_snippet": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens",
+          "title": "Amazon Aurora DSQL now supports savepoints",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+          "published": "2026-12-16T21:55:00+00:00",
+          "content_snippet": "Amazon Aurora DSQL now supports savepoints with the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands. You can undo part of a transaction, or recover from an error, without restarting the whole transaction. A savepoint marks a point inside a transaction. If a later statement fails, for example with a unique key violation, ROLLBACK TO SAVEPOINT undoes the statements that ran after the savepoint, and the transaction continues from there. You can define multiple savepoints",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Security Hub now includes core capabilities at no additional charge",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-          "published": "2026-12-16T14:00:00+00:00",
-          "content_snippet": "AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essentials plan when you need it. With the core capabilities, Security Hub collects findings from any enabled AWS Security Services such as Amazon GuardDuty, Amazon Inspector, AWS Security Hub CSPM and Amazon Macie in Open Cyb",
+          "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+          "published": "2026-12-16T19:58:00+00:00",
+          "content_snippet": "Amazon FSx for OpenZFS is increasing the maximum number of volumes per file system by up to 16x, and user and group quotas per volume by up to 20x, allowing you to run even more workloads on your file systems to simplify administration and optimize costs. Amazon FSx for OpenZFS provides fully managed, cost-effective, shared file storage powered by the popular OpenZFS file system. Volumes let you isolate data on a file system with their own storage quotas, compression, and NFS export settings. Us",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
-          "published": "2026-12-16T05:01:00+00:00",
-          "content_snippet": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Previously, if you needed faster reads than the single-digit millisecond latency of DynamoDB, you had to provision and scale DAX nodes or run your own cache and keep it in sync with DynamoDB. Now you ca",
+          "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+          "published": "2026-12-16T19:00:00+00:00",
+          "content_snippet": "Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hosted. When WorkSpaces network optimization is enabled, users' streaming traffic enters the AWS global network at a location close to them and travels across it to the fleet's Region, instead of crossing the public internet the whole way. This will help in reducing lag and stuttering ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
-          "published": "2026-12-15T18:52:00+00:00",
-          "content_snippet": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made it. For data governed by AWS Lake Formation, permissions defined in Lake Formation, including table- and column-level access, are enforced for that user rather than relying only on a ",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
-          "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-          "published": "2026-12-16T13:30:12+00:00",
-          "content_snippet": "The gap in enterprise AI isn't model intelligence — it's business context. Models...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Introducing Ontology Manager: The control plane for your enterprise ontology",
-          "url": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
-          "published": "2026-12-16T13:30:07+00:00",
-          "content_snippet": "The quality of an agent's answers depends on how well it understands your business. To answer accurately...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Advancing the Model Hardware Standard with Arm",
-          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-          "published": "2026-12-16T00:00:00+00:00",
-          "content_snippet": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS.\nMaking physical devices accessible to",
-          "source_name": "Anthropic News",
-          "source_type": "website",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
-          "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I",
-          "published": "2026-12-16T16:37:59+00:00",
-          "content_snippet": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak in application security. With fewer false alarms to review, experienced engineers could spend more time on complex investigations. They still decide which findings need a fix. Explore how Brex is testing Daybreak to speed up security reviews: https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
-          "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
-          "published": "2026-12-16T09:30:28+00:00",
-          "content_snippet": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product development, making AI feel like a natural part of a conversation while maintaining the trust of its customers. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
-          "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
-          "published": "2026-12-16T09:30:27+00:00",
-          "content_snippet": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind real-time translation, from understanding different accents and interruptions to balancing speed and accuracy. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
-          "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
-          "published": "2026-12-16T09:30:25+00:00",
-          "content_snippet": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part of Intelligence at Work, a series exploring how businesses are putting AI to work. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
-          "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
-          "published": "2026-12-16T09:30:11+00:00",
-          "content_snippet": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new possibilities for customers and how the two companies are working together to reimagine the future of telecommunications. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
-          "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
-          "published": "2026-12-16T09:30:10+00:00",
-          "content_snippet": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story: https://www.openai.com/business/customer-stories/deutsche-telekom-iaw/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Cognition is acquiring Zellic and V12",
-          "url": "https://cognition.ai/blog/zellic-joining-cognition",
+          "title": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
           "published": "2026-12-16T17:00:00+00:00",
-          "content_snippet": "Cognition is acquiring Zellic and V12\nFor the next 6-12 months, the most urgent threat every company will face is cybersecurity. We’re preparing our customers and ourselves for a world where swarms of malicious agents are constantly attacking every single endpoint and system. And today, we’re making a major step towards that end:\nCognition is acquiring Zellic and V12 to secure every company’s systems. Zellic is the security research firm built by the world’s best competitive hackers. V12 is thei",
-          "source_name": "Devin AI (Cognition)",
-          "source_type": "website",
+          "content_snippet": "Starting today, Amazon Relational Database Service (Amazon RDS) for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4, the latest minor released by community MariaDB. We recommend upgrading to the newer minor versions to accept fixes for Common Vulnerabilities and Exposures (CVEs) in prior versions of MariaDB and to benefit from bug fixes, and performance improvements added by the MariaDB community. Learn more about the enhancements in RDS for MariaDB 10.11.20, 11.4.1",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon ElastiCache now supports Valkey 9.2",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+          "published": "2026-12-16T17:00:00+00:00",
+          "content_snippet": "Amazon ElastiCache now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in front of databases and AI applications, and to run latency-sensitive, read-heavy workloads like gaming leaderboards, ad-tech bidding, and real-time session stores. As these applications scale, teams often build logic around the cache to fill gaps in it, such as client code to match prefixes or merge search results, keyspace scans ",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+          "published": "2026-12-16T16:30:00+00:00",
+          "content_snippet": "Amazon RDS now supports encrypting an unencrypted DB instance, or changing the AWS KMS key of an encrypted one, when you restore from a DB snapshot, restore to a point in time, or create a read replica. Separately, you can now restore a DB instance directly from an encrypted DB snapshot that another AWS account shared with you. Previously, you could turn on storage encryption only when you created a DB instance, so changing it meant taking a snapshot, copying the snapshot with a new key, and res",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+          "published": "2026-12-16T15:00:00+00:00",
+          "content_snippet": "Amazon Elastic Container Service (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) data volume attached to each instance. You can give I/O-intensive workloads, such as those that pull large container images or write heavily to bind mounts, the storage performance they need, and avoid paying for performance your workloads don't use. With configurable data volumes, you can tune storage for each capacity provid",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+          "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+          "published": "2026-12-16T22:28:20+00:00",
+          "content_snippet": "The cost of a stale audienceIn many teams, engagement data reaches the lakehouse...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+          "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+          "published": "2026-12-17T09:09:39+00:00",
+          "content_snippet": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further. Read the full story: https://openai.com/business/customer-stories/perfectted/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How MIXI uses Codex to test games and help employees build software",
+          "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+          "published": "2026-12-17T04:55:00+00:00",
+          "content_snippet": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Messi asks ChatGPT to plan a family vacation",
+          "url": "https://www.youtube.com/watch?v=7XmtxeF4mck",
+          "published": "2026-12-16T23:39:22+00:00",
+          "content_snippet": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned. Try it yourself: “Help us plan a trip with something fun for everyone.”",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How Brex is testing OpenAI Daybreak for security reviews",
+          "url": "https://www.youtube.com/watch?v=qGPcbMvx6ew",
+          "published": "2026-12-16T16:38:28+00:00",
+          "content_snippet": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations. https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
           "area_name": "Providers Updates"
         }
       ],
@@ -320,9 +288,15 @@
         {
           "source_name": "AWS Blog",
           "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Anthropic News",
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "Devin AI (Cognition)": 1
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -337,28 +311,19 @@
       ],
       "items": [
         {
-          "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
-          "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
-          "published": "2026-12-16T14:00:25+00:00",
-          "content_snippet": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend. Speaker info: - https://ai.engineer/speakers/arundeep-nagaraj - https://github.com/nadetastic - https://github.com/kirodotdev-lab",
+          "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+          "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+          "published": "2026-12-17T14:00:23+00:00",
+          "content_snippet": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and voice notes, plus ideas for proactive alerts. Speaker info: - https://www.jakubhojsan.com/ - https://github.c",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
-          "url": "https://www.youtube.com/watch?v=bQp756z71R0",
-          "published": "2026-12-15T20:00:32+00:00",
-          "content_snippet": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human attention focused on what is worth shipping. Speaker info: - https://github.com/sortafreel - https:/",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
-          "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
-          "published": "2026-12-15T14:00:21+00:00",
-          "content_snippet": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project’s PR quality while reducing token costs. Speaker info: Stephen Chin, Neo4j: - https://github.com/steveonjava Cassandra Chin",
+          "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+          "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+          "published": "2026-12-16T20:00:29+00:00",
+          "content_snippet": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across repositories and pull requests. Speaker info: - https://ai.engineer/speakers/taylor-luttrell-williams - https:",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
