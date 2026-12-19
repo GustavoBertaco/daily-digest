@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T15:56:29Z",
+  "fetched_at": "2026-12-19T15:10:03Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,7 +12,26 @@
         "technology",
         "software"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "\"Software factories are going to be expensive\"",
+          "url": "https://www.youtube.com/watch?v=SKDx-VO1UXQ",
+          "published": "2026-12-18T17:00:26+00:00",
+          "content_snippet": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        },
+        {
+          "title": "Generative Recommendation at Netflix with Semantic IDs",
+          "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+          "published": "2026-12-19T11:16:31+00:00",
+          "content_snippet": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history. For a recommender, that makes finding the right audience harder. At Netflix, we are exploring how a large language model (LLM) can reco",
+          "source_name": "Netflix Tech Blog",
+          "source_type": "rss",
+          "area_name": "Technology"
+        }
+      ],
       "errors": [
         {
           "source_name": "Airbnb Tech",
@@ -24,8 +43,6 @@
         }
       ],
       "deduped_sources": {
-        "The Pragmatic Engineer": 1,
-        "Netflix Tech Blog": 3,
         "Meta Engineering": 3
       }
     },
@@ -51,17 +68,7 @@
         "digest",
         "personal-development"
       ],
-      "items": [
-        {
-          "title": "The most important question in physics | Sean Carroll, Jim Al-Khalili, Sara Walker, & more",
-          "url": "https://www.youtube.com/watch?v=4vUNqOeOVos",
-          "published": "2026-12-18T14:00:25+00:00",
-          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=membership&utm_content=bt-ytdesc-text-wil-03-4vUNqOeOVos Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, Sean Carroll explains the biggest ideas in the universe | Full Interview ► https://www.youtube.com/watch?v=_TBNJyztai0 A dead mouse carrie",
-          "source_name": "Big Think",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "The Knowledge Project Podcast",
@@ -69,7 +76,8 @@
         }
       ],
       "deduped_sources": {
-        "Daniel Pink": 1
+        "Daniel Pink": 1,
+        "Big Think": 1
       }
     },
     {
@@ -82,17 +90,7 @@
         "data-platform",
         "data-engineering"
       ],
-      "items": [
-        {
-          "title": "Data Warehouse Modernization on Databricks: Legacy Migration, Unity Catalog & Lakebase",
-          "url": "https://www.youtube.com/watch?v=pEL4sn9Fg3A",
-          "published": "2026-12-18T09:02:21+00:00",
-          "content_snippet": "In this technical discussion on data warehouse modernization, data platform experts discuss migrating legacy systems (Teradata, Oracle, Netezza, Snowflake) to the Databricks Data Lakehouse Platform. Learn how to transition off legacy data warehouses without breaking business-critical production reporting, modernize ETL pipelines, implement unified governance via Unity Catalog, optimize cost vs. performance with Databricks SQL, and integrate Lakebase and AI agents for modern analytics workflows. ",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "The Data Engineering Show",
@@ -112,6 +110,7 @@
         }
       ],
       "deduped_sources": {
+        "NextGenLakehouse": 1,
         "The Data Stack Show": 1
       }
     },
@@ -131,235 +130,145 @@
       ],
       "items": [
         {
-          "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-          "published": "2026-12-17T22:56:00+00:00",
-          "content_snippet": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration cod",
+          "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+          "published": "2026-12-18T22:43:00+00:00",
+          "content_snippet": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-          "published": "2026-12-17T22:00:00+00:00",
-          "content_snippet": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves. A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormat",
+          "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+          "published": "2026-12-18T19:32:00+00:00",
+          "content_snippet": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regions and a witness Region, which stores encrypted transaction logs but has no endpoint and no data access. A three-active cluster provides three Regional endpoints, so every Region in the cluster serve",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-          "published": "2026-12-17T21:10:00+00:00",
-          "content_snippet": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansion addresses two key challenges faced by contact centers: agents having to recognize and handle voicemail manually, and agents missing or only partially hearing customer voicemail greetings when legal",
+          "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+          "published": "2026-12-18T19:23:00+00:00",
+          "content_snippet": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for exampl",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "content_snippet": "Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view traces and flow logs alongside transcripts, evaluations, and conversational insights in the Connect UI, extending the existing voice experience to chat contacts. Each trace shows which AI agents handled a conversation, their reasoning, the tools they invoked, and any errors. For examp",
+          "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+          "published": "2026-12-18T18:00:00+00:00",
+          "content_snippet": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recogniti",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "content_snippet": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and",
+          "title": "Amazon EC2 G7 instances now available in additional Regions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+          "published": "2026-12-18T18:00:00+00:00",
+          "content_snippet": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also acc",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "content_snippet": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe ",
+          "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+          "published": "2026-12-18T17:37:00+00:00",
+          "content_snippet": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon CloudWatch now supports AWS Config configuration items",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
-          "published": "2026-12-17T18:00:00+00:00",
-          "content_snippet": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured. AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni",
+          "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+          "published": "2026-12-18T17:15:00+00:00",
+          "content_snippet": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
-          "published": "2026-12-17T17:00:00+00:00",
-          "content_snippet": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis. Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the Amazo",
+          "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+          "published": "2026-12-18T16:00:00+00:00",
+          "content_snippet": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a callback in US East (N. Virginia). If you switch traffic to the linked US West (Oregon) Region before the callback is dialed, the callback moves to US West (Oregon), and is dialed from there. To adopt thi",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
-          "published": "2026-12-17T17:00:00+00:00",
-          "content_snippet": "Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your card. AWS sets it based on your account history, payment history, and seller of record (the AWS entity that bills you). You can track your usage against it at any time. With Payment Threshold, you can spot unusual spending ",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
-          "published": "2026-12-17T17:00:00+00:00",
-          "content_snippet": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Using Lakebase to make Lakebase more reliable",
-          "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
-          "published": "2026-12-18T14:21:30+00:00",
-          "content_snippet": "Increasingly, code is written by factories of agents that run autonomously. When...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
-          "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
-          "published": "2026-12-18T05:30:30+00:00",
-          "content_snippet": "We're excited to announce the general availability of Search Optimization. It speeds...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
-          "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
-          "published": "2026-12-17T22:04:44+00:00",
-          "content_snippet": "In Lakebase Postgres, high availability starts in storage. Every commit is written...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
-          "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
-          "published": "2026-12-17T20:00:00+00:00",
-          "content_snippet": "Much of an enterprise’s knowledge lives in unstructured documents, from financial...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Context is an enterprise-wide project, not a departmental one",
-          "url": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
-          "published": "2026-12-17T19:00:00+00:00",
-          "content_snippet": "At Data and AI Live, Databricks introduced the next generation of Genie, an always-on...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
-          "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
-          "published": "2026-12-17T18:30:00+00:00",
-          "content_snippet": "Databricks operates thousands of database instances supporting business-critical OLTP services across 70+ regions on AWS...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "AI for investment research, built on your own data",
-          "url": "https://www.databricks.com/blog/ai-investment-research-built-your-own-data",
-          "published": "2026-12-17T18:10:00+00:00",
-          "content_snippet": "Earnings just printed. The head of research wants to know which holdings moved furthest...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "The Most Underestimated Dataset In Your Data Estate",
-          "url": "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate",
-          "published": "2026-12-17T18:00:00+00:00",
-          "content_snippet": "A support agent that handles a million conversations a month leaves behind about 1 TB of trace data, roughly 1...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How Databricks runs 700+ software factories on Omnigent",
-          "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
-          "published": "2026-12-17T17:00:00+00:00",
-          "content_snippet": "A prompt gets a task done once. An automation gets that task done every time an event...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Access your dot on Apple Watch",
-          "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-          "published": "2026-12-18T02:54:31+00:00",
-          "content_snippet": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist. To get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch face. Learn more at https://chatgpt.com/dots Chapters 00:00 Notifications from your dot 00:41 Three ways to reach your dot 01:01 Adding a shortcut to your watch face 01:16 A proactive update from your dot 01:40 Getting start",
+          "title": "What’s new with GPT-6.3 Astra?",
+          "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+          "published": "2026-12-18T23:37:19+00:00",
+          "content_snippet": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on t",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "What’s new for ChatGPT plugin developers",
-          "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-          "published": "2026-12-18T01:18:17+00:00",
-          "content_snippet": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to understand where users drop off, what keeps them coming back, and which tools and skills they use most.",
+          "title": "Lay down your own greatest hits with ChatGPT Voice.",
+          "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ",
+          "published": "2026-12-18T19:52:10+00:00",
+          "content_snippet": "",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Keep the day moving | with ChatGPT",
-          "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-          "published": "2026-12-17T22:32:30+00:00",
-          "content_snippet": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
+          "title": "Plan your next group trip with ChatGPT Sites",
+          "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc",
+          "published": "2026-12-18T19:50:56+00:00",
+          "content_snippet": "Operators are standing by! Included in ChatGPT Plus and Pro.",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Make a thought a thing | with ChatGPT",
-          "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-          "published": "2026-12-17T22:32:30+00:00",
-          "content_snippet": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+          "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+          "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+          "published": "2026-12-18T19:00:27+00:00",
+          "content_snippet": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI — Xiya Tang of Moya Health took first place with a plugin that turns MRI scans into interactive 3D models of the brain to help doctors and medical students plan for surgery. 🏠 SpatialOS — Kyle Bimm built a ",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-          "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
-          "published": "2026-12-17T22:32:30+00:00",
-          "content_snippet": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT. Music: Gimme Some Lovin’ by The Spencer Davis Group, Can You Get to That by Funkadelic",
+          "title": "How GPT-6.3 Astra catches bugs across files",
+          "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg",
+          "published": "2026-12-18T18:00:34+00:00",
+          "content_snippet": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Calling your dot from Apple CarPlay",
-          "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
-          "published": "2026-12-17T20:13:07+00:00",
-          "content_snippet": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear? Before they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update them for GPT Live 1.1, test the demo, and open a draft pull request for review.",
+          "title": "ChatGPT for Marketing | Market beyond your means",
+          "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
+          "published": "2026-12-18T17:11:39+00:00",
+          "content_snippet": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads, draft emails, and measure results. Market beyond your means.",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-          "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
-          "published": "2026-12-17T18:00:11+00:00",
-          "content_snippet": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and his advice for founders building with the latest models. Explore GPT-6.3 Astra: https://openai.com/inde",
+          "title": "Meet Live Video in ChatGPT Voice",
+          "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+          "published": "2026-12-18T16:24:12+00:00",
+          "content_snippet": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon in the top right. Try Live Video in ChatGPT Voice: https://chatgpt.com/voice",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "GPT-Live 1.2 is here",
+          "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+          "published": "2026-12-18T16:24:05+00:00",
+          "content_snippet": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
@@ -379,7 +288,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "Databricks Blog": 1
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -395,9 +306,9 @@
       "items": [],
       "errors": [],
       "deduped_sources": {
-        "AI Engineer": 5
+        "AI Engineer": 3
       }
     }
   ],
-  "deduped_count": 17
+  "deduped_count": 16
 }
