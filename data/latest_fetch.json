@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T15:10:03Z",
+  "fetched_at": "2026-12-20T15:26:17Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -73,10 +73,13 @@
         {
           "source_name": "The Knowledge Project Podcast",
           "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Daniel Pink",
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
       "deduped_sources": {
-        "Daniel Pink": 1,
         "Big Think": 1
       }
     },
@@ -130,75 +133,21 @@
       ],
       "items": [
         {
-          "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
-          "published": "2026-12-18T22:43:00+00:00",
-          "content_snippet": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. ",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
+          "title": "GPT-6.3 Astra for Developers",
+          "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+          "published": "2026-12-19T17:04:35+00:00",
+          "content_snippet": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s native audio and video understanding to the test! Chapters 0:00 Introduction 1:09 Coding with GPT-6.3",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
-          "published": "2026-12-18T19:32:00+00:00",
-          "content_snippet": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regions and a witness Region, which stores encrypted transaction logs but has no endpoint and no data access. A three-active cluster provides three Regional endpoints, so every Region in the cluster serve",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
-          "published": "2026-12-18T19:23:00+00:00",
-          "content_snippet": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for exampl",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-          "published": "2026-12-18T18:00:00+00:00",
-          "content_snippet": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recogniti",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon EC2 G7 instances now available in additional Regions",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-          "published": "2026-12-18T18:00:00+00:00",
-          "content_snippet": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also acc",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "AWS Lambda durable functions now supports stopping executions in bulk",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
-          "published": "2026-12-18T17:37:00+00:00",
-          "content_snippet": "AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
-          "published": "2026-12-18T17:15:00+00:00",
-          "content_snippet": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
-          "published": "2026-12-18T16:00:00+00:00",
-          "content_snippet": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regardless of which region serves your traffic. For example, an end user requests a callback in US East (N. Virginia). If you switch traffic to the linked US West (Oregon) Region before the callback is dialed, the callback moves to US West (Oregon), and is dialed from there. To adopt thi",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
+          "title": "What would you build inside ChatGPT in one day?",
+          "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
+          "published": "2026-12-19T15:00:35+00:00",
+          "content_snippet": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain. Meet the builders behind the Built for ChatGPT Hackathon. #ChatGPT #Codex #Hackathon",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
@@ -276,7 +225,15 @@
       ],
       "errors": [
         {
+          "source_name": "AWS What's New",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "AWS Blog",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Databricks Blog",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -288,9 +245,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "Databricks Blog": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "AI & Machine Learning",
@@ -306,9 +261,9 @@
       "items": [],
       "errors": [],
       "deduped_sources": {
-        "AI Engineer": 3
+        "AI Engineer": 1
       }
     }
   ],
-  "deduped_count": 16
+  "deduped_count": 9
 }
