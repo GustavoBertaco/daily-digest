@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T15:26:17Z",
+  "fetched_at": "2026-12-21T19:25:43Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,25 +14,29 @@
       ],
       "items": [
         {
-          "title": "\"Software factories are going to be expensive\"",
-          "url": "https://www.youtube.com/watch?v=SKDx-VO1UXQ",
-          "published": "2026-12-18T17:00:26+00:00",
-          "content_snippet": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
+          "title": "Building a Real-Time Ads Entity Graph",
+          "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+          "published": "2026-12-21T18:20:37+00:00",
+          "content_snippet": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. Any one of these entities is easy to describe on their own",
+          "source_name": "Netflix Tech Blog",
+          "source_type": "rss",
           "area_name": "Technology"
         },
         {
-          "title": "Generative Recommendation at Netflix with Semantic IDs",
-          "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-          "published": "2026-12-19T11:16:31+00:00",
-          "content_snippet": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history. For a recommender, that makes finding the right audience harder. At Netflix, we are exploring how a large language model (LLM) can reco",
-          "source_name": "Netflix Tech Blog",
+          "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+          "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+          "published": "2026-12-21T17:00:08+00:00",
+          "content_snippet": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan to complete our planned mitigations by the end of 2027, focusing on critical systems and products immediately. Teams had already be",
+          "source_name": "Meta Engineering",
           "source_type": "rss",
           "area_name": "Technology"
         }
       ],
       "errors": [
+        {
+          "source_name": "The Pragmatic Engineer",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "Airbnb Tech",
           "error": "No items returned (feed empty or all outside time window)"
@@ -42,9 +46,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "Meta Engineering": 3
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Product Management",
@@ -104,6 +106,10 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "NextGenLakehouse",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "The Analytics Engineering Podcast",
           "error": "No items returned (feed empty or all outside time window)"
         },
@@ -113,7 +119,6 @@
         }
       ],
       "deduped_sources": {
-        "NextGenLakehouse": 1,
         "The Data Stack Show": 1
       }
     },
@@ -133,91 +138,109 @@
       ],
       "items": [
         {
-          "title": "GPT-6.3 Astra for Developers",
-          "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-          "published": "2026-12-19T17:04:35+00:00",
-          "content_snippet": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s native audio and video understanding to the test! Chapters 0:00 Introduction 1:09 Coding with GPT-6.3",
+          "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+          "published": "2026-12-21T16:06:00+00:00",
+          "content_snippet": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability. Participant feedback helps OpenAI refine safeguards and shape what it develops next. GPT-Ada is the first Voyager program model available on Amazon Bedrock, and eligible organizations can use it with the AWS t",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+          "published": "2026-12-21T16:00:00+00:00",
+          "content_snippet": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases by reference ID, eliminating the need to first look up system-generated IDs. The GetCase API also returns all fields on a case by default, including their names and values. For example, developers building a custom agent w",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "AI for insurance underwriting, built on your own data",
+          "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+          "published": "2026-12-21T18:00:00+00:00",
+          "content_snippet": "It's renewal planning week. The head of underwriting needs a straight answer: which...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+          "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+          "published": "2026-12-21T17:25:00+00:00",
+          "content_snippet": "Multi-AI means using the best model for each job, regardless of which provider builds...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Production ML for the agentic era: 2026 in review",
+          "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+          "published": "2026-12-21T16:45:00+00:00",
+          "content_snippet": "As frontier models become more capable and widely available, one of the most durable...",
+          "source_name": "Databricks Blog",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Updating Claude’s constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "published": "2026-12-21T00:00:00+00:00",
+          "content_snippet": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nClaude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out th",
+          "source_name": "Anthropic News",
+          "source_type": "website",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "How Qodo uses GPT-6 to improve AI code review",
+          "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+          "published": "2026-12-21T19:00:34+00:00",
+          "content_snippet": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to investigate potential bugs, understand dependencies across repositories, and catch issues that might otherwi",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "What would you build inside ChatGPT in one day?",
-          "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
-          "published": "2026-12-19T15:00:35+00:00",
-          "content_snippet": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain. Meet the builders behind the Built for ChatGPT Hackathon. #ChatGPT #Codex #Hackathon",
+          "title": "Last One Out | A Skydive Holiday Short",
+          "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+          "published": "2026-12-21T17:25:22+00:00",
+          "content_snippet": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "What’s new with GPT-6.3 Astra?",
-          "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-          "published": "2026-12-18T23:37:19+00:00",
-          "content_snippet": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on t",
+          "title": "The future of game development",
+          "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+          "published": "2026-12-21T14:12:43+00:00",
+          "content_snippet": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in Unreal Engine, drawing on what we learned from experts at Epic Games. Read the full story: https://openai.com/index/next-generation-game-development/",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Lay down your own greatest hits with ChatGPT Voice.",
-          "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ",
-          "published": "2026-12-18T19:52:10+00:00",
-          "content_snippet": "",
+          "title": "How physicists are using GPT-Ada",
+          "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+          "published": "2026-12-21T14:12:19+00:00",
+          "content_snippet": "GPT-Ada is the first AI model available through OpenAI Voyager. In two new preprints, physicists describe how they used it to make progress on decades-old problems in cosmology and particle physics. Eva Silverstein and her collaborators explain how GPT-Ada helped them develop a simpler model of an accelerating universe. Nathaniel Craig shares how he used it to explore a new way to simulate the Standard Model of particle physics over time. Learn more: https://openai.com/index/gpt-ada-physics/",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Plan your next group trip with ChatGPT Sites",
-          "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc",
-          "published": "2026-12-18T19:50:56+00:00",
-          "content_snippet": "Operators are standing by! Included in ChatGPT Plus and Pro.",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+          "published": "2026-12-21T14:10:11+00:00",
+          "content_snippet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. We’ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery. The first model available through Voyager is GPT-Ada. We used it to create this entire video. Learn more: https://openai.com/index/voyager",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-          "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-          "published": "2026-12-18T19:00:27+00:00",
-          "content_snippet": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI — Xiya Tang of Moya Health took first place with a plugin that turns MRI scans into interactive 3D models of the brain to help doctors and medical students plan for surgery. 🏠 SpatialOS — Kyle Bimm built a ",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How GPT-6.3 Astra catches bugs across files",
-          "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg",
-          "published": "2026-12-18T18:00:34+00:00",
-          "content_snippet": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "ChatGPT for Marketing | Market beyond your means",
-          "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
-          "published": "2026-12-18T17:11:39+00:00",
-          "content_snippet": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads, draft emails, and measure results. Market beyond your means.",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Meet Live Video in ChatGPT Voice",
-          "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-          "published": "2026-12-18T16:24:12+00:00",
-          "content_snippet": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon in the top right. Try Live Video in ChatGPT Voice: https://chatgpt.com/voice",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "GPT-Live 1.2 is here",
-          "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-          "published": "2026-12-18T16:24:05+00:00",
-          "content_snippet": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
+          "title": "Introducing Skydive",
+          "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+          "published": "2026-12-20T19:55:19+00:00",
+          "content_snippet": "Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you’re still talking, and you can change direction at any point. Watch Cova and Jason use Skydive to caption sign language, play games, and edit the video you’re watching. 00:00 Choosing the opening take 00:40 How Skydive works 01:10 Captioning sign language 01:45 Playing games 01:56 Editing this video 02:37 The 10-minute challenge",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
@@ -225,19 +248,7 @@
       ],
       "errors": [
         {
-          "source_name": "AWS What's New",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
           "source_name": "AWS Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Databricks Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -259,11 +270,14 @@
         "llm"
       ],
       "items": [],
-      "errors": [],
-      "deduped_sources": {
-        "AI Engineer": 1
-      }
+      "errors": [
+        {
+          "source_name": "AI Engineer",
+          "error": "No items returned (feed empty or all outside time window)"
+        }
+      ],
+      "deduped_sources": {}
     }
   ],
-  "deduped_count": 9
+  "deduped_count": 12
 }
