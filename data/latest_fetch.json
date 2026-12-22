@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T19:25:43Z",
+  "fetched_at": "2026-12-22T17:13:51Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,29 +14,25 @@
       ],
       "items": [
         {
-          "title": "Building a Real-Time Ads Entity Graph",
-          "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
-          "published": "2026-12-21T18:20:37+00:00",
-          "content_snippet": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. Any one of these entities is easy to describe on their own",
-          "source_name": "Netflix Tech Blog",
-          "source_type": "rss",
+          "title": "“Fine tuning is a bet against AI model scaling”",
+          "url": "https://www.youtube.com/watch?v=lPZQhJBZIHw",
+          "published": "2026-12-22T17:00:19+00:00",
+          "content_snippet": "with Rahul Sengottuvelu, CTO at Ramp See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
           "area_name": "Technology"
         },
         {
-          "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
-          "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
-          "published": "2026-12-21T17:00:08+00:00",
-          "content_snippet": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan to complete our planned mitigations by the end of 2027, focusing on critical systems and products immediately. Teams had already be",
-          "source_name": "Meta Engineering",
-          "source_type": "rss",
+          "title": "Why attackers want to steal AI keys",
+          "url": "https://www.youtube.com/watch?v=5Jw0WFsRhqg",
+          "published": "2026-12-21T17:56:07+00:00",
+          "content_snippet": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
           "area_name": "Technology"
         }
       ],
       "errors": [
-        {
-          "source_name": "The Pragmatic Engineer",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
         {
           "source_name": "Airbnb Tech",
           "error": "No items returned (feed empty or all outside time window)"
@@ -46,7 +42,10 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "Netflix Tech Blog": 4,
+        "Meta Engineering": 2
+      }
     },
     {
       "name": "Product Management",
@@ -70,20 +69,28 @@
         "digest",
         "personal-development"
       ],
-      "items": [],
-      "errors": [
+      "items": [
         {
+          "title": "These 80 Minutes Will Give You a Head Start to 2027",
+          "url": "https://www.youtube.com/watch?v=qYNwSB6BHw4",
+          "published": "2026-12-22T11:00:36+00:00",
+          "content_snippet": "For our last episode of the year, we're revisiting the best advice and lessons from 2026 to guide your thinking in the new year. In this episode you’ll learn how to: - Build a habit that sticks using the “two-minute rule” (James Clear, Author - Atomic Habits) - Create a winning culture of speed like Elon (Tesla’s Ex-President Jon McNeill) - Grow and maintain wealth through straightforward finances (Morgan Housel, Author - The Psychology of Money) - Use a panel of AI agents to strengthen decision",
           "source_name": "The Knowledge Project Podcast",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        }
+      ],
+      "errors": [
         {
           "source_name": "Daniel Pink",
           "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
+          "source_name": "Big Think",
+          "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "Big Think": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Data Platform",
@@ -95,7 +102,26 @@
         "data-platform",
         "data-engineering"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "Databricks Lakehouse RT on Lakebase: 5.2s vs 96.4s SQL on Live Postgres",
+          "url": "https://www.youtube.com/watch?v=dUql6jgOPsQ",
+          "published": "2026-12-22T17:05:37+00:00",
+          "content_snippet": "Lakehouse RT queries live Lakebase Postgres (16, 17, or 18) from separate serverless compute using one consistent MVCC snapshot per query. Zero pipelines, one data copy, and Unity Catalog USE CATALOG, USE SCHEMA, and SELECT governance. Blog: https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data Docs: https://docs.databricks.com/aws/en/oltp/projects/query-lakehouse-rt Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, ",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Databricks: Cut Coding Agent Costs by 50% with Unity Gateway Smart Router",
+          "url": "https://www.youtube.com/watch?v=geHZgfnZhJU",
+          "published": "2026-12-22T11:02:16+00:00",
+          "content_snippet": "Unity Gateway Smart Router routes each coding agent turn by complexity across Opus 5.5, GPT 6.1 Terra, and GLM 5.3 Flash. In a production study with ~800 engineers, the longest sessions cost nearly half as much with under 2% opt-out. Blog: https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router Docs: https://docs.databricks.com/aws/en/ai-gateway/smart-router Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        }
+      ],
       "errors": [
         {
           "source_name": "The Data Engineering Show",
@@ -103,10 +129,6 @@
         },
         {
           "source_name": "Data Mesh Learning",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "NextGenLakehouse",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -138,111 +160,75 @@
       ],
       "items": [
         {
-          "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
-          "published": "2026-12-21T16:06:00+00:00",
-          "content_snippet": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability. Participant feedback helps OpenAI refine safeguards and shape what it develops next. GPT-Ada is the first Voyager program model available on Amazon Bedrock, and eligible organizations can use it with the AWS t",
+          "title": "Amazon VPC now supports custom rule limits for individual security groups",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+          "published": "2026-12-21T23:31:00+00:00",
+          "content_snippet": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+          "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+          "published": "2026-12-21T23:12:00+00:00",
+          "content_snippet": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. Previously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Now, render farm administrators and finance teams can see idle worker costs separate",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+          "published": "2026-12-21T20:25:00+00:00",
+          "content_snippet": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts f",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+          "published": "2026-12-21T20:13:00+00:00",
+          "content_snippet": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect your brand. The expanded voice selection covers English (Ireland, New Zealand, Singapore, South Africa, and the United States), Spanish (Spain), French (Canada), German (Switzerland), Portuguese (Brazil",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+          "published": "2026-12-21T20:00:00+00:00",
+          "content_snippet": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+          "published": "2026-12-21T18:30:00+00:00",
+          "content_snippet": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers across more regions and languages. To learn about Amazon Connect Customer’s agentic self-service capabilities and how to deliver voice AI experiences in more languages, see the Conversational AI page . F",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
           "published": "2026-12-21T16:00:00+00:00",
-          "content_snippet": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases by reference ID, eliminating the need to first look up system-generated IDs. The GetCase API also returns all fields on a case by default, including their names and values. For example, developers building a custom agent w",
+          "content_snippet": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for advanced security tasks. GPT-6.2 Cyber helps defenders determine which vulnerabilities can actually be exploited, so they can prioritize remediation. In OpenAI's November preview, GPT-6.2 Cyber outper",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AI for insurance underwriting, built on your own data",
-          "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-          "published": "2026-12-21T18:00:00+00:00",
-          "content_snippet": "It's renewal planning week. The head of underwriting needs a straight answer: which...",
+          "title": "Insights Powered by Diagnostics",
+          "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+          "published": "2026-12-21T18:59:19+00:00",
+          "content_snippet": "Microhuman.ai is working to make better use of diagnostic information already generated...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Multi-AI on Databricks: the 2026 models and how to choose",
-          "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-          "published": "2026-12-21T17:25:00+00:00",
-          "content_snippet": "Multi-AI means using the best model for each job, regardless of which provider builds...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Production ML for the agentic era: 2026 in review",
-          "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
-          "published": "2026-12-21T16:45:00+00:00",
-          "content_snippet": "As frontier models become more capable and widely available, one of the most durable...",
-          "source_name": "Databricks Blog",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Updating Claude’s constitution",
-          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "published": "2026-12-21T00:00:00+00:00",
-          "content_snippet": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.\nClaude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out th",
-          "source_name": "Anthropic News",
-          "source_type": "website",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How Qodo uses GPT-6 to improve AI code review",
-          "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
-          "published": "2026-12-21T19:00:34+00:00",
-          "content_snippet": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to investigate potential bugs, understand dependencies across repositories, and catch issues that might otherwi",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Last One Out | A Skydive Holiday Short",
-          "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
-          "published": "2026-12-21T17:25:22+00:00",
-          "content_snippet": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "The future of game development",
-          "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
-          "published": "2026-12-21T14:12:43+00:00",
-          "content_snippet": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in Unreal Engine, drawing on what we learned from experts at Epic Games. Read the full story: https://openai.com/index/next-generation-game-development/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "How physicists are using GPT-Ada",
-          "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
-          "published": "2026-12-21T14:12:19+00:00",
-          "content_snippet": "GPT-Ada is the first AI model available through OpenAI Voyager. In two new preprints, physicists describe how they used it to make progress on decades-old problems in cosmology and particle physics. Eva Silverstein and her collaborators explain how GPT-Ada helped them develop a simpler model of an accelerating universe. Nathaniel Craig shares how he used it to explore a new way to simulate the Standard Model of particle physics over time. Learn more: https://openai.com/index/gpt-ada-physics/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Introducing OpenAI Voyager",
-          "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
-          "published": "2026-12-21T14:10:11+00:00",
-          "content_snippet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. We’ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery. The first model available through Voyager is GPT-Ada. We used it to create this entire video. Learn more: https://openai.com/index/voyager",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Introducing Skydive",
-          "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
-          "published": "2026-12-20T19:55:19+00:00",
-          "content_snippet": "Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you’re still talking, and you can change direction at any point. Watch Cova and Jason use Skydive to caption sign language, play games, and edit the video you’re watching. 00:00 Choosing the opening take 00:40 How Skydive works 01:10 Captioning sign language 01:45 Playing games 01:56 Editing this video 02:37 The 10-minute challenge",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
           "area_name": "Providers Updates"
         }
       ],
@@ -252,11 +238,17 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "Anthropic News",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "Devin AI (Cognition)",
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "OpenAI": 8
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -279,5 +271,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 12
+  "deduped_count": 20
 }
