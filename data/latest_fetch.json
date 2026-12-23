@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T17:13:51Z",
+  "fetched_at": "2026-12-23T16:51:54Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,19 +14,10 @@
       ],
       "items": [
         {
-          "title": "“Fine tuning is a bet against AI model scaling”",
-          "url": "https://www.youtube.com/watch?v=lPZQhJBZIHw",
-          "published": "2026-12-22T17:00:19+00:00",
-          "content_snippet": "with Rahul Sengottuvelu, CTO at Ramp See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Why attackers want to steal AI keys",
-          "url": "https://www.youtube.com/watch?v=5Jw0WFsRhqg",
-          "published": "2026-12-21T17:56:07+00:00",
-          "content_snippet": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
+          "title": "Recent trend: a CPU crunch",
+          "url": "https://www.youtube.com/watch?v=WOWr9BhMWe8",
+          "published": "2026-12-23T15:30:19+00:00",
+          "content_snippet": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
           "area_name": "Technology"
@@ -43,7 +34,7 @@
         }
       ],
       "deduped_sources": {
-        "Netflix Tech Blog": 4,
+        "Netflix Tech Blog": 2,
         "Meta Engineering": 2
       }
     },
@@ -69,17 +60,7 @@
         "digest",
         "personal-development"
       ],
-      "items": [
-        {
-          "title": "These 80 Minutes Will Give You a Head Start to 2027",
-          "url": "https://www.youtube.com/watch?v=qYNwSB6BHw4",
-          "published": "2026-12-22T11:00:36+00:00",
-          "content_snippet": "For our last episode of the year, we're revisiting the best advice and lessons from 2026 to guide your thinking in the new year. In this episode you’ll learn how to: - Build a habit that sticks using the “two-minute rule” (James Clear, Author - Atomic Habits) - Create a winning culture of speed like Elon (Tesla’s Ex-President Jon McNeill) - Grow and maintain wealth through straightforward finances (Morgan Housel, Author - The Psychology of Money) - Use a panel of AI agents to strengthen decision",
-          "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "Daniel Pink",
@@ -90,7 +71,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "The Knowledge Project Podcast": 1
+      }
     },
     {
       "name": "Data Platform",
@@ -104,19 +87,19 @@
       ],
       "items": [
         {
-          "title": "Databricks Lakehouse RT on Lakebase: 5.2s vs 96.4s SQL on Live Postgres",
-          "url": "https://www.youtube.com/watch?v=dUql6jgOPsQ",
-          "published": "2026-12-22T17:05:37+00:00",
-          "content_snippet": "Lakehouse RT queries live Lakebase Postgres (16, 17, or 18) from separate serverless compute using one consistent MVCC snapshot per query. Zero pipelines, one data copy, and Unity Catalog USE CATALOG, USE SCHEMA, and SELECT governance. Blog: https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data Docs: https://docs.databricks.com/aws/en/oltp/projects/query-lakehouse-rt Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, ",
+          "title": "Databricks Decisions API GA: 70ms Median Routing & Classification",
+          "url": "https://www.youtube.com/watch?v=xOd2QDVKofA",
+          "published": "2026-12-23T11:03:20+00:00",
+          "content_snippet": "Databricks Decisions API is generally available: 70ms median latency, 28x faster and 10x cheaper than the smallest frontier LLMs. Pass shared typed state across multiple choice or boolean questions via REST or SQL ai_decide. Blog: https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms Docs: https://docs.databricks.com/api/ai-functions/v1/ai-decide Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, L",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks: Cut Coding Agent Costs by 50% with Unity Gateway Smart Router",
-          "url": "https://www.youtube.com/watch?v=geHZgfnZhJU",
-          "published": "2026-12-22T11:02:16+00:00",
-          "content_snippet": "Unity Gateway Smart Router routes each coding agent turn by complexity across Opus 5.5, GPT 6.1 Terra, and GLM 5.3 Flash. In a production study with ~800 engineers, the longest sessions cost nearly half as much with under 2% opt-out. Blog: https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router Docs: https://docs.databricks.com/aws/en/ai-gateway/smart-router Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and",
+          "title": "Databricks Vector Optimization: Native ANN Search on Delta Lake & Apache Iceberg",
+          "url": "https://www.youtube.com/watch?v=Oq952Qfjx5A",
+          "published": "2026-12-22T23:02:25+00:00",
+          "content_snippet": "Build native vector indexes directly on Unity Catalog managed Delta Lake and Apache Iceberg tables with one ALTER TABLE statement on Databricks Runtime 19+. Join with APPROX NEAREST BY SIMILARITY while Predictive Optimization keeps indexes fresh, new rows remain immediately queryable, and DESCRIBE INDEX tracks staleness to 0. Blog: https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization Docs: https://docs.databricks.com/aws/en/optimizations/vector-optimization Su",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -160,75 +143,93 @@
       ],
       "items": [
         {
-          "title": "Amazon VPC now supports custom rule limits for individual security groups",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-          "published": "2026-12-21T23:31:00+00:00",
-          "content_snippet": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this ",
+          "title": "AWS Account Management now supports self-service account reopening",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+          "published": "2026-12-23T00:49:00+00:00",
+          "content_snippet": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to contact AWS Support to reopen a closed account. To reopen an account, sign in as the root user and choose Reopen account on the Account page of the AWS Management Console. If the account has a linked AWS GovCloud (US) account, the AWS GovCloud (US) account also re",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
-          "published": "2026-12-21T23:12:00+00:00",
-          "content_snippet": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. Previously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Now, render farm administrators and finance teams can see idle worker costs separate",
+          "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+          "published": "2026-12-22T20:00:00+00:00",
+          "content_snippet": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-          "published": "2026-12-21T20:25:00+00:00",
-          "content_snippet": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers. Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts f",
+          "title": "Amazon Cognito now supports shared managed login branding",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+          "published": "2026-12-22T19:00:00+00:00",
+          "content_snippet": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-          "published": "2026-12-21T20:13:00+00:00",
-          "content_snippet": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect your brand. The expanded voice selection covers English (Ireland, New Zealand, Singapore, South Africa, and the United States), Spanish (Spain), French (Canada), German (Switzerland), Portuguese (Brazil",
+          "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+          "published": "2026-12-22T18:24:00+00:00",
+          "content_snippet": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3. For a ",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
-          "published": "2026-12-21T20:00:00+00:00",
-          "content_snippet": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative",
+          "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+          "published": "2026-12-22T17:00:00+00:00",
+          "content_snippet": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. You can upgrade your database using Amazon RDS Blue/Green Deployments , in-p",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
-          "published": "2026-12-21T18:30:00+00:00",
-          "content_snippet": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers across more regions and languages. To learn about Amazon Connect Customer’s agentic self-service capabilities and how to deliver voice AI experiences in more languages, see the Conversational AI page . F",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
-          "published": "2026-12-21T16:00:00+00:00",
-          "content_snippet": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for advanced security tasks. GPT-6.2 Cyber helps defenders determine which vulnerabilities can actually be exploited, so they can prioritize remediation. In OpenAI's November preview, GPT-6.2 Cyber outper",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Insights Powered by Diagnostics",
-          "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
-          "published": "2026-12-21T18:59:19+00:00",
-          "content_snippet": "Microhuman.ai is working to make better use of diagnostic information already generated...",
+          "title": "Mind the gap between rocket ships and reality",
+          "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+          "published": "2026-12-23T16:00:00+00:00",
+          "content_snippet": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...",
           "source_name": "Databricks Blog",
           "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Create live music videos with Skydive",
+          "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+          "published": "2026-12-22T21:00:18+00:00",
+          "content_snippet": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+          "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+          "published": "2026-12-22T19:48:07+00:00",
+          "content_snippet": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms. On the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models. Read the full story: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "What's new in ChatGPT for Financial Services",
+          "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+          "published": "2026-12-22T19:47:14+00:00",
+          "content_snippet": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and PowerPoint. Learn more at https://openai.com/index/chatgpt-financial-services-updates/",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "What happens when writing code gets easy?",
+          "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
+          "published": "2026-12-22T19:00:30+00:00",
+          "content_snippet": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+          "source_name": "OpenAI",
+          "source_type": "youtube",
           "area_name": "Providers Updates"
         }
       ],
@@ -246,9 +247,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "OpenAI": 8
-      }
+      "deduped_sources": {}
     },
     {
       "name": "AI & Machine Learning",
@@ -271,5 +270,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 20
+  "deduped_count": 16
 }
