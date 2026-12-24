@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T16:51:54Z",
+  "fetched_at": "2026-12-24T16:50:37Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,10 +14,10 @@
       ],
       "items": [
         {
-          "title": "Recent trend: a CPU crunch",
-          "url": "https://www.youtube.com/watch?v=WOWr9BhMWe8",
-          "published": "2026-12-23T15:30:19+00:00",
-          "content_snippet": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+          "title": "\"Your engineering buddy is called Inspect\"",
+          "url": "https://www.youtube.com/watch?v=IUTb0W5h9uo",
+          "published": "2026-12-24T16:00:11+00:00",
+          "content_snippet": "with Veeral Patel (Head of Applied AI) at Ramp See the full episode on The Pragmatic Engineer Podcast",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
           "area_name": "Technology"
@@ -35,7 +35,7 @@
       ],
       "deduped_sources": {
         "Netflix Tech Blog": 2,
-        "Meta Engineering": 2
+        "Meta Engineering": 1
       }
     },
     {
@@ -60,12 +60,18 @@
         "digest",
         "personal-development"
       ],
-      "items": [],
-      "errors": [
+      "items": [
         {
+          "title": "If you want 2027 to be the best year of your life, please watch this video.",
+          "url": "https://www.youtube.com/watch?v=nwk4S2SDdMc",
+          "published": "2026-12-23T17:41:37+00:00",
+          "content_snippet": "Get my free one-page plan for 2027: https://www.danpink.com/2027-plan/ It's free and you can fill it out without having to watch the video again. If you're smart and ambitious and you're still not hitting your goals, I think I know the reason. You don't have a plan. These are the nine questions I use to build mine. Your biggest regret from 2026 and what it's trying to teach you. Your one word for the year. Three ways your next five years could go. What an ordinary Tuesday looks like. And what to",
           "source_name": "Daniel Pink",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        }
+      ],
+      "errors": [
         {
           "source_name": "Big Think",
           "error": "No items returned (feed empty or all outside time window)"
@@ -87,19 +93,28 @@
       ],
       "items": [
         {
-          "title": "Databricks Decisions API GA: 70ms Median Routing & Classification",
-          "url": "https://www.youtube.com/watch?v=xOd2QDVKofA",
-          "published": "2026-12-23T11:03:20+00:00",
-          "content_snippet": "Databricks Decisions API is generally available: 70ms median latency, 28x faster and 10x cheaper than the smallest frontier LLMs. Pass shared typed state across multiple choice or boolean questions via REST or SQL ai_decide. Blog: https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms Docs: https://docs.databricks.com/api/ai-functions/v1/ai-decide Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, L",
+          "title": "Databricks Genie ZeroOps Beta: Autonomous Data Pipeline Triage & Sandbox Fixes",
+          "url": "https://www.youtube.com/watch?v=CoYPQl5csPQ",
+          "published": "2026-12-24T14:31:48+00:00",
+          "content_snippet": "Genie ZeroOps monitors jobs, pipelines, and tables, traces failures via Unity Catalog lineage, and validates fixes in a sandbox before you approve production changes. Runs strictly within its run-as identity permissions. Blog: https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer Docs: https://docs.databricks.com/aws/en/zeroops/ Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demo",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks Vector Optimization: Native ANN Search on Delta Lake & Apache Iceberg",
-          "url": "https://www.youtube.com/watch?v=Oq952Qfjx5A",
-          "published": "2026-12-22T23:02:25+00:00",
-          "content_snippet": "Build native vector indexes directly on Unity Catalog managed Delta Lake and Apache Iceberg tables with one ALTER TABLE statement on Databricks Runtime 19+. Join with APPROX NEAREST BY SIMILARITY while Predictive Optimization keeps indexes fresh, new rows remain immediately queryable, and DESCRIBE INDEX tracks staleness to 0. Blog: https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization Docs: https://docs.databricks.com/aws/en/optimizations/vector-optimization Su",
+          "title": "Databricks: Run GPT, Gemini, Kimi & DeepSeek in Claude Code via Unity Gateway",
+          "url": "https://www.youtube.com/watch?v=psYq4tTjt9A",
+          "published": "2026-12-23T23:02:49+00:00",
+          "content_snippet": "Unity Gateway translates Anthropic Messages API requests so Claude Code can call GPT, Gemini, GLM, Kimi, and DeepSeek models. Configure ordered source lists centrally, enforce spend budgets, authenticate with ug, and audit calls in Unity Catalog. Protocol Docs: https://docs.databricks.com/aws/en/machine-learning/model-serving/query-anthropic-messages Setup Docs: https://docs.databricks.com/aws/en/ai-gateway/coding-agent-configure-govern Subscribe to @NextGenLakehouse for daily 60-second Databric",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Databricks Unity Catalog Cloud Secrets GA: Zero-Copy Secret Governance",
+          "url": "https://www.youtube.com/watch?v=s9oFldDjEHE",
+          "published": "2026-12-23T17:06:40+00:00",
+          "content_snippet": "Surface and govern AWS Secrets Manager, Azure Key Vault, and Google Cloud Secret Manager directly in Unity Catalog at no extra cost. Grant READ SECRET per schema or secret, audit every access, and rotate keys without redeploying workloads. Blog: https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog Docs: https://docs.databricks.com/aws/en/security/secrets/unity-catalog-secrets Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakd",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -115,6 +130,10 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "The Data Stack Show",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "The Analytics Engineering Podcast",
           "error": "No items returned (feed empty or all outside time window)"
         },
@@ -123,9 +142,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "The Data Stack Show": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Providers Updates",
@@ -143,91 +160,82 @@
       ],
       "items": [
         {
-          "title": "AWS Account Management now supports self-service account reopening",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
-          "published": "2026-12-23T00:49:00+00:00",
-          "content_snippet": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to contact AWS Support to reopen a closed account. To reopen an account, sign in as the root user and choose Reopen account on the Account page of the AWS Management Console. If the account has a linked AWS GovCloud (US) account, the AWS GovCloud (US) account also re",
+          "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+          "published": "2026-12-23T22:23:00+00:00",
+          "content_snippet": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites. FIPS is a U.S. and Canadian government standard that",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
-          "published": "2026-12-22T20:00:00+00:00",
-          "content_snippet": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower ",
+          "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+          "published": "2026-12-23T20:37:00+00:00",
+          "content_snippet": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the WorkSpaces they already run. Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence. Users keep their apps and data during the upgrade, and user profiles and D: drive data ar",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon Cognito now supports shared managed login branding",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-          "published": "2026-12-22T19:00:00+00:00",
-          "content_snippet": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed login gives you ready-to-use authentication pages that Cognito hosts and secures, and you can customize them to match your application without building your own UI. Previously, each style and each set",
+          "title": "New AWS experience now places builders in four additional AWS Regions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+          "published": "2026-12-23T18:11:00+00:00",
+          "content_snippet": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users. When you sign up, AWS assigns your first project a home Region based on the country in your contact address. Until now, your projects were placed in one of three Regions: US East (Ohio) us-east-2, Europe (Stockholm)",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
-          "published": "2026-12-22T18:24:00+00:00",
-          "content_snippet": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3. For a ",
+          "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+          "published": "2026-12-23T17:00:00+00:00",
+          "content_snippet": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and address Common Vulnerabilities and Exposures (CVEs), as detailed in the release notes . You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplif",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
-          "published": "2026-12-22T17:00:00+00:00",
-          "content_snippet": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. You can upgrade your database using Amazon RDS Blue/Green Deployments , in-p",
+          "title": "Amazon EC2 M9g instances are now available in additional regions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+          "published": "2026-12-23T16:36:00+00:00",
+          "content_snippet": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best price performance for memory-intensive workloads running on Amazon EC2. M9g instances deliver up to 25% better performance compared to AWS Graviton4-based M8g instances. They are up to 30% faster for databases. These instances are built on the sixth-gen",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Mind the gap between rocket ships and reality",
-          "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+          "title": "Amazon EC2 C9g instances are now available in additional regions",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+          "published": "2026-12-23T16:26:00+00:00",
+          "content_snippet": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g instances deliver up to 25% better compute performance than AWS Graviton4-based C8g instances. They are up to 30% faster for databases, up to 35",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        },
+        {
+          "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
           "published": "2026-12-23T16:00:00+00:00",
-          "content_snippet": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...",
-          "source_name": "Databricks Blog",
+          "content_snippet": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can now use these models at scale while keeping inference within Europe. Claude Fable 5.2 brings stronger coding, reasoning, and vision capabilities for demanding technical work. Claude Mythos 5.2 is the",
+          "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Create live music videos with Skydive",
-          "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
-          "published": "2026-12-22T21:00:18+00:00",
-          "content_snippet": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+          "title": "Holiday Fireplace with dots",
+          "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+          "published": "2026-12-23T20:25:21+00:00",
+          "content_snippet": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
-          "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
-          "published": "2026-12-22T19:48:07+00:00",
-          "content_snippet": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms. On the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models. Read the full story: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "What's new in ChatGPT for Financial Services",
-          "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-          "published": "2026-12-22T19:47:14+00:00",
-          "content_snippet": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and PowerPoint. Learn more at https://openai.com/index/chatgpt-financial-services-updates/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "What happens when writing code gets easy?",
-          "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
-          "published": "2026-12-22T19:00:30+00:00",
-          "content_snippet": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+          "title": "What did you ship in 2026 that you’re most proud of?",
+          "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU",
+          "published": "2026-12-23T19:01:17+00:00",
+          "content_snippet": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn. What did you ship?",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
@@ -247,7 +255,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "Databricks Blog": 1
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -270,5 +280,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 16
+  "deduped_count": 20
 }
