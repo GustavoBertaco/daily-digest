@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T16:50:37Z",
+  "fetched_at": "2026-12-25T16:50:36Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,17 +12,7 @@
         "technology",
         "software"
       ],
-      "items": [
-        {
-          "title": "\"Your engineering buddy is called Inspect\"",
-          "url": "https://www.youtube.com/watch?v=IUTb0W5h9uo",
-          "published": "2026-12-24T16:00:11+00:00",
-          "content_snippet": "with Veeral Patel (Head of Applied AI) at Ramp See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        }
-      ],
+      "items": [],
       "errors": [
         {
           "source_name": "Airbnb Tech",
@@ -34,6 +24,7 @@
         }
       ],
       "deduped_sources": {
+        "The Pragmatic Engineer": 3,
         "Netflix Tech Blog": 2,
         "Meta Engineering": 1
       }
@@ -62,23 +53,19 @@
       ],
       "items": [
         {
-          "title": "If you want 2027 to be the best year of your life, please watch this video.",
-          "url": "https://www.youtube.com/watch?v=nwk4S2SDdMc",
-          "published": "2026-12-23T17:41:37+00:00",
-          "content_snippet": "Get my free one-page plan for 2027: https://www.danpink.com/2027-plan/ It's free and you can fill it out without having to watch the video again. If you're smart and ambitious and you're still not hitting your goals, I think I know the reason. You don't have a plan. These are the nine questions I use to build mine. Your biggest regret from 2026 and what it's trying to teach you. Your one word for the year. Three ways your next five years could go. What an ordinary Tuesday looks like. And what to",
-          "source_name": "Daniel Pink",
+          "title": "We asked Big Think experts an un-answerable question… | Michelle Thaller, Alex O'Connor, Mark Manson",
+          "url": "https://www.youtube.com/watch?v=QW6a3Ovty44",
+          "published": "2026-12-24T20:30:34+00:00",
+          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=yt_desc Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, [Sentence case video title] ► [YouTube’s share link of video] One scientist goes to Yosemite to sit on the granite and visit what they call their \"older sisters.\" The rocks are made of th",
+          "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
-      "errors": [
-        {
-          "source_name": "Big Think",
-          "error": "No items returned (feed empty or all outside time window)"
-        }
-      ],
+      "errors": [],
       "deduped_sources": {
-        "The Knowledge Project Podcast": 1
+        "The Knowledge Project Podcast": 1,
+        "Daniel Pink": 1
       }
     },
     {
@@ -93,28 +80,28 @@
       ],
       "items": [
         {
-          "title": "Databricks Genie ZeroOps Beta: Autonomous Data Pipeline Triage & Sandbox Fixes",
-          "url": "https://www.youtube.com/watch?v=CoYPQl5csPQ",
-          "published": "2026-12-24T14:31:48+00:00",
-          "content_snippet": "Genie ZeroOps monitors jobs, pipelines, and tables, traces failures via Unity Catalog lineage, and validates fixes in a sandbox before you approve production changes. Runs strictly within its run-as identity permissions. Blog: https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer Docs: https://docs.databricks.com/aws/en/zeroops/ Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demo",
+          "title": "Databricks Unity Ontology: Open, Governed Context Layer for Any MCP Agent",
+          "url": "https://www.youtube.com/watch?v=JMCkPy8X84s",
+          "published": "2026-12-25T14:31:37+00:00",
+          "content_snippet": "Unity Ontology unifies certified Domains, Pages, Metric Views, and permission-inheriting learned Snippets for any MCP-compatible agent. Governed end-to-end by Unity Catalog and Unity Gateway runtime policies. Blog: https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai Docs: https://docs.databricks.com/aws/en/agents/mcp-tools/unity-ontology Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. #Databri",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks: Run GPT, Gemini, Kimi & DeepSeek in Claude Code via Unity Gateway",
-          "url": "https://www.youtube.com/watch?v=psYq4tTjt9A",
-          "published": "2026-12-23T23:02:49+00:00",
-          "content_snippet": "Unity Gateway translates Anthropic Messages API requests so Claude Code can call GPT, Gemini, GLM, Kimi, and DeepSeek models. Configure ordered source lists centrally, enforce spend budgets, authenticate with ug, and audit calls in Unity Catalog. Protocol Docs: https://docs.databricks.com/aws/en/machine-learning/model-serving/query-anthropic-messages Setup Docs: https://docs.databricks.com/aws/en/ai-gateway/coding-agent-configure-govern Subscribe to @NextGenLakehouse for daily 60-second Databric",
+          "title": "Databricks Unity Catalog ABAC on Views GA: Tag-Driven Masking in SQL",
+          "url": "https://www.youtube.com/watch?v=Oz1TXmJ-bv0",
+          "published": "2026-12-25T08:04:00+00:00",
+          "content_snippet": "Attribute-Based Access Control (ABAC) on views is generally available in Unity Catalog on Databricks Runtime 19+. Define schema policies with WHEN and MATCH COLUMNS or target individual views via ON TABLE, then inspect with SHOW and DESCRIBE POLICY. Blog: https://www.databricks.com/blog/abac-row-filtering-and-column-masking-policies-governed-tags-and-data-classification-are-now Docs: https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/policies Subscribe to @NextGenLakehouse for",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks Unity Catalog Cloud Secrets GA: Zero-Copy Secret Governance",
-          "url": "https://www.youtube.com/watch?v=s9oFldDjEHE",
-          "published": "2026-12-23T17:06:40+00:00",
-          "content_snippet": "Surface and govern AWS Secrets Manager, Azure Key Vault, and Google Cloud Secret Manager directly in Unity Catalog at no extra cost. Grant READ SECRET per schema or secret, audit every access, and rotate keys without redeploying workloads. Blog: https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog Docs: https://docs.databricks.com/aws/en/security/secrets/unity-catalog-secrets Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakd",
+          "title": "Databricks Search Optimization GA: 20x Faster Full-Text Search on 1TB+ Tables",
+          "url": "https://www.youtube.com/watch?v=YeGABfLuLAQ",
+          "published": "2026-12-24T21:04:06+00:00",
+          "content_snippet": "Search Optimization is generally available on Databricks Runtime 19+, accelerating LIKE, ILIKE, contains, and startswith queries by up to 95% on 1TB+ tables. Supports substring and word modes on nested fields with Predictive Optimization maintenance and DESCRIBE INDEX visibility. Blog: https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. #Databricks #Shorts V",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -160,82 +147,19 @@
       ],
       "items": [
         {
-          "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-          "published": "2026-12-23T22:23:00+00:00",
-          "content_snippet": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites. FIPS is a U.S. and Canadian government standard that",
+          "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+          "published": "2026-12-24T18:09:00+00:00",
+          "content_snippet": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even",
           "source_name": "AWS What's New",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
-          "published": "2026-12-23T20:37:00+00:00",
-          "content_snippet": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the WorkSpaces they already run. Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence. Users keep their apps and data during the upgrade, and user profiles and D: drive data ar",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "New AWS experience now places builders in four additional AWS Regions",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
-          "published": "2026-12-23T18:11:00+00:00",
-          "content_snippet": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users. When you sign up, AWS assigns your first project a home Region based on the country in your contact address. Until now, your projects were placed in one of three Regions: US East (Ohio) us-east-2, Europe (Stockholm)",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
-          "published": "2026-12-23T17:00:00+00:00",
-          "content_snippet": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and address Common Vulnerabilities and Exposures (CVEs), as detailed in the release notes . You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplif",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon EC2 M9g instances are now available in additional regions",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
-          "published": "2026-12-23T16:36:00+00:00",
-          "content_snippet": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best price performance for memory-intensive workloads running on Amazon EC2. M9g instances deliver up to 25% better performance compared to AWS Graviton4-based M8g instances. They are up to 30% faster for databases. These instances are built on the sixth-gen",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Amazon EC2 C9g instances are now available in additional regions",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
-          "published": "2026-12-23T16:26:00+00:00",
-          "content_snippet": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g instances deliver up to 25% better compute performance than AWS Graviton4-based C8g instances. They are up to 30% faster for databases, up to 35",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
-          "published": "2026-12-23T16:00:00+00:00",
-          "content_snippet": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can now use these models at scale while keeping inference within Europe. Claude Fable 5.2 brings stronger coding, reasoning, and vision capabilities for demanding technical work. Claude Mythos 5.2 is the",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Holiday Fireplace with dots",
-          "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
-          "published": "2026-12-23T20:25:21+00:00",
-          "content_snippet": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "What did you ship in 2026 that you’re most proud of?",
-          "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU",
-          "published": "2026-12-23T19:01:17+00:00",
-          "content_snippet": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn. What did you ship?",
+          "title": "Get the most out of GPT-6.3 Astra",
+          "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+          "published": "2026-12-24T17:00:02+00:00",
+          "content_snippet": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan. Learn more about GPT‑6.3 Astra: htt",
           "source_name": "OpenAI",
           "source_type": "youtube",
           "area_name": "Providers Updates"
@@ -247,6 +171,10 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "Databricks Blog",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "Anthropic News",
           "error": "No items returned (feed empty or all outside time window)"
         },
@@ -255,9 +183,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "Databricks Blog": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "AI & Machine Learning",
@@ -280,5 +206,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 20
+  "deduped_count": 21
 }
