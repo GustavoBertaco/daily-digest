@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T16:50:36Z",
+  "fetched_at": "2026-12-26T15:53:18Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -12,7 +12,17 @@
         "technology",
         "software"
       ],
-      "items": [],
+      "items": [
+        {
+          "title": "“The best competition is with yourself”",
+          "url": "https://www.youtube.com/watch?v=Gzwiwv1SBNw",
+          "published": "2026-12-25T19:00:30+00:00",
+          "content_snippet": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        }
+      ],
       "errors": [
         {
           "source_name": "Airbnb Tech",
@@ -24,7 +34,6 @@
         }
       ],
       "deduped_sources": {
-        "The Pragmatic Engineer": 3,
         "Netflix Tech Blog": 2,
         "Meta Engineering": 1
       }
@@ -53,19 +62,27 @@
       ],
       "items": [
         {
-          "title": "We asked Big Think experts an un-answerable question… | Michelle Thaller, Alex O'Connor, Mark Manson",
-          "url": "https://www.youtube.com/watch?v=QW6a3Ovty44",
-          "published": "2026-12-24T20:30:34+00:00",
-          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=yt_desc Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, [Sentence case video title] ► [YouTube’s share link of video] One scientist goes to Yosemite to sit on the granite and visit what they call their \"older sisters.\" The rocks are made of th",
-          "source_name": "Big Think",
+          "title": "Signs Your Gut Isn't Healthy",
+          "url": "https://www.youtube.com/watch?v=XpH4NqKJIos",
+          "published": "2026-12-26T12:42:44+00:00",
+          "content_snippet": "What are the most common signs of an unhealthy gut? Dr. Giulia Enders: Start with the basics. 1. Do you have a bellyache? 2. How is your digestion? 3. What does your body tell you in the bathroom each morning? *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show fea",
+          "source_name": "The Knowledge Project Podcast",
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        },
+        {
+          "title": "This is Why Corporate Fraud is Slowly Disappearing",
+          "url": "https://www.youtube.com/watch?v=NwF0fqVdZQc",
+          "published": "2026-12-26T14:00:27+00:00",
+          "content_snippet": "Remote work cut fraud. Turns out it’s harder to cook the books when you can’t grab lunch with your co-conspirator! The finding comes from economists John Barrios, Jessie Guo and Yanping Zhu, who sorted firms by how easily their work could move remote. At the firms best suited to it, financial misconduct fell by roughly half after 2020. The effect was strongest where the work was most collaborative, which is the tell. Fraud of this kind is a team sport, and distance raised the cost of keeping a t",
+          "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
       "deduped_sources": {
-        "The Knowledge Project Podcast": 1,
-        "Daniel Pink": 1
+        "Big Think": 1
       }
     },
     {
@@ -80,28 +97,28 @@
       ],
       "items": [
         {
-          "title": "Databricks Unity Ontology: Open, Governed Context Layer for Any MCP Agent",
-          "url": "https://www.youtube.com/watch?v=JMCkPy8X84s",
-          "published": "2026-12-25T14:31:37+00:00",
-          "content_snippet": "Unity Ontology unifies certified Domains, Pages, Metric Views, and permission-inheriting learned Snippets for any MCP-compatible agent. Governed end-to-end by Unity Catalog and Unity Gateway runtime policies. Blog: https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai Docs: https://docs.databricks.com/aws/en/agents/mcp-tools/unity-ontology Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. #Databri",
+          "title": "Databricks Lakewatch Beta: Streaming SQL SIEM on Open Tables",
+          "url": "https://www.youtube.com/watch?v=RP01PY1mYO0",
+          "published": "2026-12-26T14:31:58+00:00",
+          "content_snippet": "Databricks Lakewatch (Beta) runs streaming SQL detection rules on Lakeflow pipelines directly over Unity Catalog Delta Lake and Iceberg tables. Deploy rules as code through CI and triage incoming signals with Genie. Blog: https://www.databricks.com/blog/databricks-announces-lakewatch-new-agentic-siem Docs: https://docs.databricks.com/aws/en/lakewatch/detections/streaming-detection-rules Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. #Databr",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks Unity Catalog ABAC on Views GA: Tag-Driven Masking in SQL",
-          "url": "https://www.youtube.com/watch?v=Oz1TXmJ-bv0",
-          "published": "2026-12-25T08:04:00+00:00",
-          "content_snippet": "Attribute-Based Access Control (ABAC) on views is generally available in Unity Catalog on Databricks Runtime 19+. Define schema policies with WHEN and MATCH COLUMNS or target individual views via ON TABLE, then inspect with SHOW and DESCRIBE POLICY. Blog: https://www.databricks.com/blog/abac-row-filtering-and-column-masking-policies-governed-tags-and-data-classification-are-now Docs: https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/policies Subscribe to @NextGenLakehouse for",
+          "title": "Databricks Unity Catalog Views over Iceberg REST Catalog GA (Spark 4.0)",
+          "url": "https://www.youtube.com/watch?v=uRzS3JMsMzc",
+          "published": "2026-12-26T08:02:55+00:00",
+          "content_snippet": "Unity Catalog views are now generally available over the Iceberg REST Catalog API with vended credentials. Query one governed view definition from Spark 4.0 + Iceberg 1.10 and other open engines on their own compute. Docs: https://docs.databricks.com/aws/en/external-access/views Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. #Databricks #Shorts Visit nextgenlakehouse.com",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks Search Optimization GA: 20x Faster Full-Text Search on 1TB+ Tables",
-          "url": "https://www.youtube.com/watch?v=YeGABfLuLAQ",
-          "published": "2026-12-24T21:04:06+00:00",
-          "content_snippet": "Search Optimization is generally available on Databricks Runtime 19+, accelerating LIKE, ILIKE, contains, and startswith queries by up to 95% on 1TB+ tables. Supports substring and word modes on nested fields with Predictive Optimization maintenance and DESCRIBE INDEX visibility. Blog: https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. #Databricks #Shorts V",
+          "title": "Databricks: Govern Copilot, Claude Code & Codex Through Unity Gateway",
+          "url": "https://www.youtube.com/watch?v=jXIBm3WIUOk",
+          "published": "2026-12-25T21:03:22+00:00",
+          "content_snippet": "Route Claude Code, Codex, and GitHub Copilot through Unity Gateway using your own Copilot subscription with ug configure and ug copilot. Enforce per-user blocking budgets, suspend services on demand, and audit usage in system tables. Blog: https://www.databricks.com/blog/deploy-and-manage-coding-agents-scale-unity-gateway-cli Docs: https://docs.databricks.com/aws/en/ai-gateway/github-copilot-subscription-support Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks rel",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -145,27 +162,12 @@
         "anthropic",
         "databricks"
       ],
-      "items": [
-        {
-          "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-          "published": "2026-12-24T18:09:00+00:00",
-          "content_snippet": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        },
-        {
-          "title": "Get the most out of GPT-6.3 Astra",
-          "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-          "published": "2026-12-24T17:00:02+00:00",
-          "content_snippet": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan. Learn more about GPT‑6.3 Astra: htt",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
-          "area_name": "Providers Updates"
-        }
-      ],
+      "items": [],
       "errors": [
+        {
+          "source_name": "AWS What's New",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "AWS Blog",
           "error": "No items returned (feed empty or all outside time window)"
@@ -183,7 +185,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "OpenAI": 3
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -196,15 +200,20 @@
         "machine-learning",
         "llm"
       ],
-      "items": [],
-      "errors": [
+      "items": [
         {
+          "title": "Eight Claude Code Sessions, One Conversation",
+          "url": "https://www.youtube.com/watch?v=CFDid-L4ZOE",
+          "published": "2026-12-26T15:00:23+00:00",
+          "content_snippet": "Lydia Hallie (@theavocoder) shows how one Claude Code session can split up the work, launch the others and check their results. From @anthropic-ai. Full talk from AI Engineer Code Summit https://youtu.be/vlfCjWuv4es",
           "source_name": "AI Engineer",
-          "error": "No items returned (feed empty or all outside time window)"
+          "source_type": "youtube",
+          "area_name": "AI & Machine Learning"
         }
       ],
+      "errors": [],
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 21
+  "deduped_count": 17
 }
