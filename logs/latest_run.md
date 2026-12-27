@@ -1,24 +1,24 @@
 ---
-date: 2026-12-26
+date: 2026-12-27
 type: run-log
 ---
 
-# Digest Run Log — December 26, 2026
-Fetched at: 2026-12-26T15:53:18Z | default window: 26h (per-source/per-type overrides may differ)
+# Digest Run Log — December 27, 2026
+Fetched at: 2026-12-27T16:37:12Z | default window: 26h (per-source/per-type overrides may differ)
 
 ## Results by source
 
 | Source | Area | Items | Status |
 |--------|------|-------|--------|
-| The Pragmatic Engineer | Technology | 1 | ✅ |
+| The Pragmatic Engineer | Technology | 3 | ✅ |
 | Airbnb Tech | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Uber Engineering | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
-| Netflix Tech Blog | Technology | 0 | ↩️ 2 already digested |
+| Netflix Tech Blog | Technology | 0 | ↩️ 1 already digested |
 | Meta Engineering | Technology | 0 | ↩️ 1 already digested |
 | The Knowledge Project Podcast | Personal Development | 1 | ✅ |
 | Daniel Pink | Personal Development | 1 | ✅ |
 | Big Think | Personal Development | 0 | ↩️ 1 already digested |
-| NextGenLakehouse | Data Platform | 3 | ✅ |
+| NextGenLakehouse | Data Platform | 6 | ✅ |
 | The Data Engineering Show | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Data Mesh Learning | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | The Data Stack Show | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
@@ -29,11 +29,11 @@ Fetched at: 2026-12-26T15:53:18Z | default window: 26h (per-source/per-type over
 | Databricks Blog | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Anthropic News | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Devin AI (Cognition) | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
-| OpenAI | Providers Updates | 0 | ↩️ 3 already digested |
-| AI Engineer | AI & Machine Learning | 1 | ✅ |
+| OpenAI | Providers Updates | 0 | ↩️ 1 already digested |
+| AI Engineer | AI & Machine Learning | 3 | ✅ |
 
 ## Summary
 
-- Total items fetched: 7
+- Total items fetched: 14
 - Sources with errors: 12
 - Areas with 0 items: 2 (Product Management, Providers Updates)

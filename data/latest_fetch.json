@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T15:53:18Z",
+  "fetched_at": "2026-12-27T16:37:12Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -13,6 +13,24 @@
         "software"
       ],
       "items": [
+        {
+          "title": "Are code reviews dead?",
+          "url": "https://www.youtube.com/watch?v=erZS_cWqVoM",
+          "published": "2026-12-27T16:00:16+00:00",
+          "content_snippet": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        },
+        {
+          "title": "CPU crunch - Anthropic is even feeling it",
+          "url": "https://www.youtube.com/watch?v=T4v1HNh3sy8",
+          "published": "2026-12-26T18:00:17+00:00",
+          "content_snippet": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
+          "source_name": "The Pragmatic Engineer",
+          "source_type": "youtube",
+          "area_name": "Technology"
+        },
         {
           "title": "“The best competition is with yourself”",
           "url": "https://www.youtube.com/watch?v=Gzwiwv1SBNw",
@@ -34,7 +52,7 @@
         }
       ],
       "deduped_sources": {
-        "Netflix Tech Blog": 2,
+        "Netflix Tech Blog": 1,
         "Meta Engineering": 1
       }
     },
@@ -96,6 +114,33 @@
         "data-engineering"
       ],
       "items": [
+        {
+          "title": "ai_forecast v2 GA: Holidays & Covariates in Plain Databricks SQL",
+          "url": "https://www.youtube.com/watch?v=kIMb8PYL0c0",
+          "published": "2026-12-27T14:31:48+00:00",
+          "content_snippet": "ai_forecast v2 is generally available on Pro and Serverless SQL warehouses in Databricks SQL. Pass holiday_region, covariate columns, and group columns to generate multi-series forecasts with 95% upper and lower bounds. Blog: https://www.databricks.com/blog/unlock-powerful-insights-and-forecasts-predictive-ai-functions Docs: https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_forecast Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI ",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "Databricks streaming_batch_id() & REPLACE USING GA in Lakeflow Pipelines",
+          "url": "https://www.youtube.com/watch?v=aAXmj_EPSGE",
+          "published": "2026-12-27T08:03:35+00:00",
+          "content_snippet": "Deduplicate inside each micro-batch with streaming_batch_id() and swap matching keys ordered by sequence with REPLACE USING in Lakeflow Spark Declarative Pipelines. Observe every run directly in the pipeline_events system table. Docs: https://docs.databricks.com/aws/en/ldp/flows-replace-using Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. #Databricks #Shorts Visit nextgenlakehouse.com",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        },
+        {
+          "title": "NVIDIA RTX PRO 6000 (96 GB) GA on Databricks AI Runtime",
+          "url": "https://www.youtube.com/watch?v=QeIQsW9EO-A",
+          "published": "2026-12-26T21:03:29+00:00",
+          "content_snippet": "NVIDIA RTX PRO 6000 (96 GB) is generally available on Databricks AI Runtime as 1xRTX6000 on environment version 5+. Launch workloads in seconds with databricks air run, log to MLflow, and govern data and checkpoints via Unity Catalog. Docs: https://docs.databricks.com/aws/en/machine-learning/ai-runtime/overview Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. #Databricks #Shorts Visit nextgenlakehouse.com",
+          "source_name": "NextGenLakehouse",
+          "source_type": "youtube",
+          "area_name": "Data Platform"
+        },
         {
           "title": "Databricks Lakewatch Beta: Streaming SQL SIEM on Open Tables",
           "url": "https://www.youtube.com/watch?v=RP01PY1mYO0",
@@ -186,7 +231,7 @@
         }
       ],
       "deduped_sources": {
-        "OpenAI": 3
+        "OpenAI": 1
       }
     },
     {
@@ -202,6 +247,24 @@
       ],
       "items": [
         {
+          "title": "One Bash Tool Can Replace a Stack of Agent Tools",
+          "url": "https://www.youtube.com/watch?v=jz0tnXM9a0I",
+          "published": "2026-12-27T15:00:11+00:00",
+          "content_snippet": "Philipp Schmid (@googledeepmind) shows how a CLI agent can call itself and use files to track work. Full talk from AI Engineer Code Summit https://youtu.be/AnUH-wLTizU",
+          "source_name": "AI Engineer",
+          "source_type": "youtube",
+          "area_name": "AI & Machine Learning"
+        },
+        {
+          "title": "When Coding Agents Became an Everyday Tool",
+          "url": "https://www.youtube.com/watch?v=DMhL3UD7x5I",
+          "published": "2026-12-27T03:00:30+00:00",
+          "content_snippet": "Simon Willison (@swillison) puts the turning point in November 2025. What changed with Claude Opus 4.5 from @anthropic-ai and GPT-5.1 from @OpenAI? Full talk from AI Engineer Code Summit https://youtu.be/9RKrSF9d2SE",
+          "source_name": "AI Engineer",
+          "source_type": "youtube",
+          "area_name": "AI & Machine Learning"
+        },
+        {
           "title": "Eight Claude Code Sessions, One Conversation",
           "url": "https://www.youtube.com/watch?v=CFDid-L4ZOE",
           "published": "2026-12-26T15:00:23+00:00",
@@ -215,5 +278,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 17
+  "deduped_count": 9
 }
