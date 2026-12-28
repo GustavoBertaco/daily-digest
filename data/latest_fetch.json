@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T16:37:12Z",
+  "fetched_at": "2026-12-28T20:18:38Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,30 +14,30 @@
       ],
       "items": [
         {
-          "title": "Are code reviews dead?",
-          "url": "https://www.youtube.com/watch?v=erZS_cWqVoM",
-          "published": "2026-12-27T16:00:16+00:00",
-          "content_snippet": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "CPU crunch - Anthropic is even feeling it",
-          "url": "https://www.youtube.com/watch?v=T4v1HNh3sy8",
-          "published": "2026-12-26T18:00:17+00:00",
+          "title": "Oncall at Anthropic: alerts go to an AI agent first",
+          "url": "https://www.youtube.com/watch?v=btWcH2HHlUQ",
+          "published": "2026-12-28T16:00:08+00:00",
           "content_snippet": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
           "area_name": "Technology"
         },
         {
-          "title": "“The best competition is with yourself”",
-          "url": "https://www.youtube.com/watch?v=Gzwiwv1SBNw",
-          "published": "2026-12-25T19:00:30+00:00",
-          "content_snippet": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
+          "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+          "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+          "published": "2026-12-28T16:47:45+00:00",
+          "content_snippet": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting. Dewang Sultania , Harry Singh , Victor Chiapaikeo , Obi-Ike Nwoke , Benjamin Klein Every title on Netflix needs promotional and descriptive material around launch: artwork, clips, synopses, tags, maturity ratings. Our team runs the machine learning pipe",
+          "source_name": "Netflix Tech Blog",
+          "source_type": "rss",
+          "area_name": "Technology"
+        },
+        {
+          "title": "Astryx: Building a Design System With the Community",
+          "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+          "published": "2026-12-28T17:00:17+00:00",
+          "content_snippet": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community experiments, and diverse questions about how interfaces should be built. Community feedback has changed what we built. As 2026 comes to a close, we’re g",
+          "source_name": "Meta Engineering",
+          "source_type": "rss",
           "area_name": "Technology"
         }
       ],
@@ -51,10 +51,7 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "Netflix Tech Blog": 1,
-        "Meta Engineering": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "Product Management",
@@ -80,28 +77,31 @@
       ],
       "items": [
         {
-          "title": "Signs Your Gut Isn't Healthy",
-          "url": "https://www.youtube.com/watch?v=XpH4NqKJIos",
-          "published": "2026-12-26T12:42:44+00:00",
-          "content_snippet": "What are the most common signs of an unhealthy gut? Dr. Giulia Enders: Start with the basics. 1. Do you have a bellyache? 2. How is your digestion? 3. What does your body tell you in the bathroom each morning? *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Project* is a show fea",
+          "title": "Former Tesla President: \"Battlefield Promotions\" Explained",
+          "url": "https://www.youtube.com/watch?v=XnH_vClt6-0",
+          "published": "2026-12-27T18:43:22+00:00",
+          "content_snippet": "Former Tesla President Jon McNeill on building a team that can keep up with Elon. \"We really wanted to create a meritocracy where people that were contributing got big new assignments, and we called them battlefield promotions.\" *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Pro",
           "source_name": "The Knowledge Project Podcast",
           "source_type": "youtube",
           "area_name": "Personal Development"
         },
         {
-          "title": "This is Why Corporate Fraud is Slowly Disappearing",
-          "url": "https://www.youtube.com/watch?v=NwF0fqVdZQc",
-          "published": "2026-12-26T14:00:27+00:00",
-          "content_snippet": "Remote work cut fraud. Turns out it’s harder to cook the books when you can’t grab lunch with your co-conspirator! The finding comes from economists John Barrios, Jessie Guo and Yanping Zhu, who sorted firms by how easily their work could move remote. At the firms best suited to it, financial misconduct fell by roughly half after 2020. The effect was strongest where the work was most collaborative, which is the tell. Fraud of this kind is a team sport, and distance raised the cost of keeping a t",
+          "title": "Overrated/Underrated: New Year's Resolution Edition!",
+          "url": "https://www.youtube.com/watch?v=U_-wD6mC2x0",
+          "published": "2026-12-27T21:00:14+00:00",
+          "content_snippet": "Overrated/Underrated: New Year's Resolution Edition!",
           "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
-      "errors": [],
-      "deduped_sources": {
-        "Big Think": 1
-      }
+      "errors": [
+        {
+          "source_name": "Big Think",
+          "error": "No items returned (feed empty or all outside time window)"
+        }
+      ],
+      "deduped_sources": {}
     },
     {
       "name": "Data Platform",
@@ -115,55 +115,28 @@
       ],
       "items": [
         {
-          "title": "ai_forecast v2 GA: Holidays & Covariates in Plain Databricks SQL",
-          "url": "https://www.youtube.com/watch?v=kIMb8PYL0c0",
-          "published": "2026-12-27T14:31:48+00:00",
-          "content_snippet": "ai_forecast v2 is generally available on Pro and Serverless SQL warehouses in Databricks SQL. Pass holiday_region, covariate columns, and group columns to generate multi-series forecasts with 95% upper and lower bounds. Blog: https://www.databricks.com/blog/unlock-powerful-insights-and-forecasts-predictive-ai-functions Docs: https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_forecast Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI ",
+          "title": "Databricks Unity Gateway Insights & Budgets: Real-Time AI Spend Controls",
+          "url": "https://www.youtube.com/watch?v=hYJ0jYR8vyY",
+          "published": "2026-12-28T14:32:14+00:00",
+          "content_snippet": "Query system.ai_gateway.cost for per-user and per-model dollar spend within minutes, and enforce shared or per-user budgets that alert or block usage. Grant SELECT on the unified trace table and CAN USE on a SQL warehouse to run Insights reports. Blog: https://www.databricks.com/blog/introducing-unity-gateway-insights Docs: https://docs.databricks.com/aws/en/ai-gateway/budgets Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. #Databricks #Shor",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks streaming_batch_id() & REPLACE USING GA in Lakeflow Pipelines",
-          "url": "https://www.youtube.com/watch?v=aAXmj_EPSGE",
-          "published": "2026-12-27T08:03:35+00:00",
-          "content_snippet": "Deduplicate inside each micro-batch with streaming_batch_id() and swap matching keys ordered by sequence with REPLACE USING in Lakeflow Spark Declarative Pipelines. Observe every run directly in the pipeline_events system table. Docs: https://docs.databricks.com/aws/en/ldp/flows-replace-using Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. #Databricks #Shorts Visit nextgenlakehouse.com",
+          "title": "Databricks Efficient Column Updates Beta: 10x Faster Wide-Table Backfills",
+          "url": "https://www.youtube.com/watch?v=E-Ypta7k13A",
+          "published": "2026-12-28T08:03:32+00:00",
+          "content_snippet": "Efficient Column Updates (Beta) writes added and updated column values to separate column files without rewriting unchanged columns. Requires Databricks Runtime 19+, Unity Catalog managed Delta tables, row tracking, and deletion vectors. Blog: https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster Docs: https://docs.databricks.com/aws/en/tables/features/efficient-column-updates Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dive",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "NVIDIA RTX PRO 6000 (96 GB) GA on Databricks AI Runtime",
-          "url": "https://www.youtube.com/watch?v=QeIQsW9EO-A",
-          "published": "2026-12-26T21:03:29+00:00",
-          "content_snippet": "NVIDIA RTX PRO 6000 (96 GB) is generally available on Databricks AI Runtime as 1xRTX6000 on environment version 5+. Launch workloads in seconds with databricks air run, log to MLflow, and govern data and checkpoints via Unity Catalog. Docs: https://docs.databricks.com/aws/en/machine-learning/ai-runtime/overview Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. #Databricks #Shorts Visit nextgenlakehouse.com",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Databricks Lakewatch Beta: Streaming SQL SIEM on Open Tables",
-          "url": "https://www.youtube.com/watch?v=RP01PY1mYO0",
-          "published": "2026-12-26T14:31:58+00:00",
-          "content_snippet": "Databricks Lakewatch (Beta) runs streaming SQL detection rules on Lakeflow pipelines directly over Unity Catalog Delta Lake and Iceberg tables. Deploy rules as code through CI and triage incoming signals with Genie. Blog: https://www.databricks.com/blog/databricks-announces-lakewatch-new-agentic-siem Docs: https://docs.databricks.com/aws/en/lakewatch/detections/streaming-detection-rules Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. #Databr",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Databricks Unity Catalog Views over Iceberg REST Catalog GA (Spark 4.0)",
-          "url": "https://www.youtube.com/watch?v=uRzS3JMsMzc",
-          "published": "2026-12-26T08:02:55+00:00",
-          "content_snippet": "Unity Catalog views are now generally available over the Iceberg REST Catalog API with vended credentials. Query one governed view definition from Spark 4.0 + Iceberg 1.10 and other open engines on their own compute. Docs: https://docs.databricks.com/aws/en/external-access/views Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. #Databricks #Shorts Visit nextgenlakehouse.com",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Databricks: Govern Copilot, Claude Code & Codex Through Unity Gateway",
-          "url": "https://www.youtube.com/watch?v=jXIBm3WIUOk",
-          "published": "2026-12-25T21:03:22+00:00",
-          "content_snippet": "Route Claude Code, Codex, and GitHub Copilot through Unity Gateway using your own Copilot subscription with ug configure and ug copilot. Enforce per-user blocking budgets, suspend services on demand, and audit usage in system tables. Blog: https://www.databricks.com/blog/deploy-and-manage-coding-agents-scale-unity-gateway-cli Docs: https://docs.databricks.com/aws/en/ai-gateway/github-copilot-subscription-support Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks rel",
+          "title": "Databricks Native Lakebase Postgres Sink GA for Spark Structured Streaming",
+          "url": "https://www.youtube.com/watch?v=h1Xun_dj7P0",
+          "published": "2026-12-27T21:03:17+00:00",
+          "content_snippet": "Stream directly into Lakebase Postgres with one writeStream call on Databricks Runtime 18 LTS and later. Includes built-in batching, retries, latestBy upsert merge strategies, mergeSchema, and Unity Catalog governance. Blog: https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming Docs: https://docs.databricks.com/aws/en/structured-streaming/lakebase Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks re",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -207,12 +180,27 @@
         "anthropic",
         "databricks"
       ],
-      "items": [],
-      "errors": [
+      "items": [
         {
+          "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+          "published": "2026-12-28T18:31:00+00:00",
+          "content_snippet": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384. When your devices or other clients connect t",
           "source_name": "AWS What's New",
-          "error": "No items returned (feed empty or all outside time window)"
+          "source_type": "rss",
+          "area_name": "Providers Updates"
         },
+        {
+          "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+          "published": "2026-12-28T15:00:00+00:00",
+          "content_snippet": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use. With Flows, you describe a process in chat and Quick builds an automation you can run on demand or on a schedule. Research turns a single question into an in-depth report with citations drawn from many sources. Chat agents can now work together on complex tasks, apply",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
+          "area_name": "Providers Updates"
+        }
+      ],
+      "errors": [
         {
           "source_name": "AWS Blog",
           "error": "No items returned (feed empty or all outside time window)"
@@ -226,13 +214,15 @@
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
+          "source_name": "OpenAI",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
+        {
           "source_name": "Devin AI (Cognition)",
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {
-        "OpenAI": 1
-      }
+      "deduped_sources": {}
     },
     {
       "name": "AI & Machine Learning",
@@ -247,28 +237,19 @@
       ],
       "items": [
         {
-          "title": "One Bash Tool Can Replace a Stack of Agent Tools",
-          "url": "https://www.youtube.com/watch?v=jz0tnXM9a0I",
-          "published": "2026-12-27T15:00:11+00:00",
-          "content_snippet": "Philipp Schmid (@googledeepmind) shows how a CLI agent can call itself and use files to track work. Full talk from AI Engineer Code Summit https://youtu.be/AnUH-wLTizU",
+          "title": "Turn Your Last 1,000 Review Comments Into 20 Checks",
+          "url": "https://www.youtube.com/watch?v=sarJmP5fFbw",
+          "published": "2026-12-28T15:00:18+00:00",
+          "content_snippet": "Ankit Jain of Aviator explains how to mine recurring feedback and put it to work in CI. Full talk from AI Engineer Code Summit https://youtu.be/Hs6nyeN5-bw",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "When Coding Agents Became an Everyday Tool",
-          "url": "https://www.youtube.com/watch?v=DMhL3UD7x5I",
-          "published": "2026-12-27T03:00:30+00:00",
-          "content_snippet": "Simon Willison (@swillison) puts the turning point in November 2025. What changed with Claude Opus 4.5 from @anthropic-ai and GPT-5.1 from @OpenAI? Full talk from AI Engineer Code Summit https://youtu.be/9RKrSF9d2SE",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Eight Claude Code Sessions, One Conversation",
-          "url": "https://www.youtube.com/watch?v=CFDid-L4ZOE",
-          "published": "2026-12-26T15:00:23+00:00",
-          "content_snippet": "Lydia Hallie (@theavocoder) shows how one Claude Code session can split up the work, launch the others and check their results. From @anthropic-ai. Full talk from AI Engineer Code Summit https://youtu.be/vlfCjWuv4es",
+          "title": "Who Reviews Hundreds of Pull Requests a Day?",
+          "url": "https://www.youtube.com/watch?v=EBOcP1_LBjQ",
+          "published": "2026-12-28T03:00:38+00:00",
+          "content_snippet": "Ross Cefalu of Factory walks through semantic diffs and the decisions a reviewer still has to make. Full talk from AI Engineer Code Summit https://youtu.be/OU0iA4Xo3Xw",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -278,5 +259,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 9
+  "deduped_count": 17
 }
