@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T20:18:38Z",
+  "fetched_at": "2026-12-29T17:31:15Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,30 +14,12 @@
       ],
       "items": [
         {
-          "title": "Oncall at Anthropic: alerts go to an AI agent first",
-          "url": "https://www.youtube.com/watch?v=btWcH2HHlUQ",
-          "published": "2026-12-28T16:00:08+00:00",
-          "content_snippet": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
+          "title": "A data center where you can pull any cable out of the wall",
+          "url": "https://www.youtube.com/watch?v=aIMYxBI6EYA",
+          "published": "2026-12-29T16:00:15+00:00",
+          "content_snippet": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
-          "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
-          "published": "2026-12-28T16:47:45+00:00",
-          "content_snippet": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting. Dewang Sultania , Harry Singh , Victor Chiapaikeo , Obi-Ike Nwoke , Benjamin Klein Every title on Netflix needs promotional and descriptive material around launch: artwork, clips, synopses, tags, maturity ratings. Our team runs the machine learning pipe",
-          "source_name": "Netflix Tech Blog",
-          "source_type": "rss",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Astryx: Building a Design System With the Community",
-          "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
-          "published": "2026-12-28T17:00:17+00:00",
-          "content_snippet": "In June 2026, we open-sourced Astryx , a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community experiments, and diverse questions about how interfaces should be built. Community feedback has changed what we built. As 2026 comes to a close, we’re g",
-          "source_name": "Meta Engineering",
-          "source_type": "rss",
           "area_name": "Technology"
         }
       ],
@@ -51,7 +33,10 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "Netflix Tech Blog": 1,
+        "Meta Engineering": 1
+      }
     },
     {
       "name": "Product Management",
@@ -77,19 +62,10 @@
       ],
       "items": [
         {
-          "title": "Former Tesla President: \"Battlefield Promotions\" Explained",
-          "url": "https://www.youtube.com/watch?v=XnH_vClt6-0",
-          "published": "2026-12-27T18:43:22+00:00",
-          "content_snippet": "Former Tesla President Jon McNeill on building a team that can keep up with Elon. \"We really wanted to create a meritocracy where people that were contributing got big new assignments, and we called them battlefield promotions.\" *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The Knowledge Pro",
-          "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "Overrated/Underrated: New Year's Resolution Edition!",
-          "url": "https://www.youtube.com/watch?v=U_-wD6mC2x0",
-          "published": "2026-12-27T21:00:14+00:00",
-          "content_snippet": "Overrated/Underrated: New Year's Resolution Edition!",
+          "title": "The ending of any year usually brings up a lot of feelings…",
+          "url": "https://www.youtube.com/watch?v=fWGiUsb8sh8",
+          "published": "2026-12-29T14:00:36+00:00",
+          "content_snippet": "The ending of any year usually brings up a lot of feelings…",
           "source_name": "Daniel Pink",
           "source_type": "youtube",
           "area_name": "Personal Development"
@@ -101,7 +77,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "The Knowledge Project Podcast": 2
+      }
     },
     {
       "name": "Data Platform",
@@ -115,28 +93,28 @@
       ],
       "items": [
         {
-          "title": "Databricks Unity Gateway Insights & Budgets: Real-Time AI Spend Controls",
-          "url": "https://www.youtube.com/watch?v=hYJ0jYR8vyY",
-          "published": "2026-12-28T14:32:14+00:00",
-          "content_snippet": "Query system.ai_gateway.cost for per-user and per-model dollar spend within minutes, and enforce shared or per-user budgets that alert or block usage. Grant SELECT on the unified trace table and CAN USE on a SQL warehouse to run Insights reports. Blog: https://www.databricks.com/blog/introducing-unity-gateway-insights Docs: https://docs.databricks.com/aws/en/ai-gateway/budgets Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. #Databricks #Shor",
+          "title": "Databricks UCDataset: Stream Unity Catalog Tables into PyTorch (10x Faster)",
+          "url": "https://www.youtube.com/watch?v=WwQw_V7k8GI",
+          "published": "2026-12-29T14:32:59+00:00",
+          "content_snippet": "UCDataset streams governed Unity Catalog tables directly into PyTorch DataLoaders on Databricks AI Runtime without exporting stale copies. Balances rows across ranks and workers, applies filters and deletion vectors during reads, and launches via databricks air run. Blog: https://www.databricks.com/blog/accelerate-gpu-training-unity-catalog-tables-ucdataset Docs: https://docs.databricks.com/aws/en/machine-learning/ai-runtime/develop-workloads/load-uc-tables Like & subscribe to @NextGenLakehouse ",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks Efficient Column Updates Beta: 10x Faster Wide-Table Backfills",
-          "url": "https://www.youtube.com/watch?v=E-Ypta7k13A",
-          "published": "2026-12-28T08:03:32+00:00",
-          "content_snippet": "Efficient Column Updates (Beta) writes added and updated column values to separate column files without rewriting unchanged columns. Requires Databricks Runtime 19+, Unity Catalog managed Delta tables, row tracking, and deletion vectors. Blog: https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster Docs: https://docs.databricks.com/aws/en/tables/features/efficient-column-updates Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dive",
+          "title": "Databricks: Publish Unity Catalog Metric Views Direct to Power BI (DirectQuery)",
+          "url": "https://www.youtube.com/watch?v=WuSeD7U14EU",
+          "published": "2026-12-29T08:03:28+00:00",
+          "content_snippet": "Publish Unity Catalog metric views straight to Power BI as a DirectQuery semantic model from Catalog Explorer. Eligible measures map to DAX automatically while Power BI enforces Unity Catalog access on every visual. Blog: https://www.databricks.com/blog/unity-catalog-metric-views-now-power-bi-one-unified-governed-semantic-layer-all-your-reporting Docs: https://docs.databricks.com/aws/en/partners/bi/power-bi/publish-metric-views Subscribe to @NextGenLakehouse for daily 60-second Databricks engine",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks Native Lakebase Postgres Sink GA for Spark Structured Streaming",
-          "url": "https://www.youtube.com/watch?v=h1Xun_dj7P0",
-          "published": "2026-12-27T21:03:17+00:00",
-          "content_snippet": "Stream directly into Lakebase Postgres with one writeStream call on Databricks Runtime 18 LTS and later. Includes built-in batching, retries, latestBy upsert merge strategies, mergeSchema, and Unity Catalog governance. Blog: https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming Docs: https://docs.databricks.com/aws/en/structured-streaming/lakebase Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks re",
+          "title": "Databricks Multiple Triggers on One Lakeflow Job Now GA (Cron + Table + File)",
+          "url": "https://www.youtube.com/watch?v=NUM0c8m2lUA",
+          "published": "2026-12-28T21:05:29+00:00",
+          "content_snippet": "Attach multiple schedules, table update triggers, and file arrival triggers to a single Lakeflow Job. Pause triggers independently, declare them in Databricks Asset Bundles, and filter run history by trigger type. Docs: https://docs.databricks.com/aws/en/jobs/triggers Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. #Databricks #Shorts Visit nextgenlakehouse.com",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -182,20 +160,20 @@
       ],
       "items": [
         {
-          "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
-          "published": "2026-12-28T18:31:00+00:00",
-          "content_snippet": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384. When your devices or other clients connect t",
-          "source_name": "AWS What's New",
+          "title": "How a global trading firm runs real-time dashboards on 100x more data",
+          "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+          "published": "2026-12-29T14:33:44+00:00",
+          "content_snippet": "For a proprietary trading firm, dashboards are the main way to see, minute by minute,...",
+          "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         },
         {
-          "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
-          "published": "2026-12-28T15:00:00+00:00",
-          "content_snippet": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use. With Flows, you describe a process in chat and Quick builds an automation you can run on demand or on a schedule. Research turns a single question into an in-depth report with citations drawn from many sources. Chat agents can now work together on complex tasks, apply",
-          "source_name": "AWS What's New",
+          "title": "Deconstructing Lakebase",
+          "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+          "published": "2026-12-28T23:23:59+00:00",
+          "content_snippet": "This post is adapted from this talk at PGConf.EU 2026. Databricks Lakebase is a fully...",
+          "source_name": "Databricks Blog",
           "source_type": "rss",
           "area_name": "Providers Updates"
         }
@@ -203,10 +181,6 @@
       "errors": [
         {
           "source_name": "AWS Blog",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
-        {
-          "source_name": "Databricks Blog",
           "error": "No items returned (feed empty or all outside time window)"
         },
         {
@@ -222,7 +196,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "AWS What's New": 1
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -237,19 +213,19 @@
       ],
       "items": [
         {
-          "title": "Turn Your Last 1,000 Review Comments Into 20 Checks",
-          "url": "https://www.youtube.com/watch?v=sarJmP5fFbw",
-          "published": "2026-12-28T15:00:18+00:00",
-          "content_snippet": "Ankit Jain of Aviator explains how to mine recurring feedback and put it to work in CI. Full talk from AI Engineer Code Summit https://youtu.be/Hs6nyeN5-bw",
+          "title": "How to Stop an Agent From Taking Migration Shortcuts",
+          "url": "https://www.youtube.com/watch?v=2xO9EckDzKE",
+          "published": "2026-12-29T15:00:08+00:00",
+          "content_snippet": "Justin Poehnelt shows how to protect a public API with ast-grep rules and code owners. Full talk from AI Engineer Code Summit https://youtu.be/BLXKd0IUqM8",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Who Reviews Hundreds of Pull Requests a Day?",
-          "url": "https://www.youtube.com/watch?v=EBOcP1_LBjQ",
-          "published": "2026-12-28T03:00:38+00:00",
-          "content_snippet": "Ross Cefalu of Factory walks through semantic diffs and the decisions a reviewer still has to make. Full talk from AI Engineer Code Summit https://youtu.be/OU0iA4Xo3Xw",
+          "title": "The Agent Made Up an Email. The Judge Approved It.",
+          "url": "https://www.youtube.com/watch?v=CT_DhVgO4Y4",
+          "published": "2026-12-29T03:00:02+00:00",
+          "content_snippet": "Brian Kennedy of ZoomInfo checks the tool logs. The agent had no way to send the email it claimed to schedule. The @Salesforce record creation failed too. Full talk from AI Engineer Code Summit https://youtu.be/DQwcuXgAIA0",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -259,5 +235,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 17
+  "deduped_count": 22
 }
