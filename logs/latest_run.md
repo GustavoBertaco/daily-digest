@@ -1,39 +1,39 @@
 ---
-date: 2026-12-30
+date: 2026-12-31
 type: run-log
 ---
 
-# Digest Run Log — December 30, 2026
-Fetched at: 2026-12-30T17:16:52Z | default window: 26h (per-source/per-type overrides may differ)
+# Digest Run Log — December 31, 2026
+Fetched at: 2026-12-31T17:30:05Z | default window: 26h (per-source/per-type overrides may differ)
 
 ## Results by source
 
 | Source | Area | Items | Status |
 |--------|------|-------|--------|
-| The Pragmatic Engineer | Technology | 2 | ✅ |
+| The Pragmatic Engineer | Technology | 3 | ✅ |
 | Airbnb Tech | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Uber Engineering | Technology | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Netflix Tech Blog | Technology | 0 | ↩️ 1 already digested |
 | Meta Engineering | Technology | 0 | ↩️ 1 already digested |
+| The Knowledge Project Podcast | Personal Development | 1 | ✅ |
 | Big Think | Personal Development | 0 | ❌ No items returned (feed empty or all outside time window) |
-| The Knowledge Project Podcast | Personal Development | 0 | ↩️ 1 already digested |
-| Daniel Pink | Personal Development | 0 | ↩️ 2 already digested |
-| NextGenLakehouse | Data Platform | 3 | ✅ |
+| Daniel Pink | Personal Development | 0 | ↩️ 1 already digested |
+| NextGenLakehouse | Data Platform | 7 | ✅ |
 | The Data Engineering Show | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Data Mesh Learning | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | The Data Stack Show | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | The Analytics Engineering Podcast | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Data Engineering Weekly | Data Platform | 0 | ❌ No items returned (feed empty or all outside time window) |
-| AWS What's New | Providers Updates | 3 | ✅ |
-| Databricks Blog | Providers Updates | 1 | ✅ |
+| OpenAI | Providers Updates | 1 | ✅ |
+| AWS What's New | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
 | AWS Blog | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
+| Databricks Blog | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Anthropic News | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
-| OpenAI | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
 | Devin AI (Cognition) | Providers Updates | 0 | ❌ No items returned (feed empty or all outside time window) |
-| AI Engineer | AI & Machine Learning | 2 | ✅ |
+| AI Engineer | AI & Machine Learning | 5 | ✅ |
 
 ## Summary
 
-- Total items fetched: 11
-- Sources with errors: 12
-- Areas with 0 items: 2 (Product Management, Personal Development)
+- Total items fetched: 17
+- Sources with errors: 13
+- Areas with 0 items: 1 (Product Management)
