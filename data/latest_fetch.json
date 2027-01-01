@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T17:30:05Z",
+  "fetched_at": "2027-01-01T17:42:35Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,28 +14,10 @@
       ],
       "items": [
         {
-          "title": "At Anthropic, Product Managers push code to production",
-          "url": "https://www.youtube.com/watch?v=YApiUrerPtA",
-          "published": "2026-12-31T13:00:34+00:00",
-          "content_snippet": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Creating your own luck in the tech industry with swyx",
-          "url": "https://www.youtube.com/watch?v=iz4N7v1awbY",
-          "published": "2026-12-30T16:02:14+00:00",
-          "content_snippet": "How can you engineer “career luck” in tech for yourself? Shawn “swyx” Wang is an engineer who co-founded the AI Engineer conference series and hosts the Latent Space podcast. However, few people know that he is a career changer: he worked for a decade in the finance industry, and at the age of 30, he took off a year to learn to code and break into the tech industry. And it worked: in his first year as a software engineer, he was already moderating the React subreddit and presented at React Rally",
-          "source_name": "The Pragmatic Engineer",
-          "source_type": "youtube",
-          "area_name": "Technology"
-        },
-        {
-          "title": "Taking away your “driver's license” to ship code",
-          "url": "https://www.youtube.com/watch?v=gDvUIHGmiP8",
-          "published": "2026-12-30T16:00:37+00:00",
-          "content_snippet": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+          "title": "\"Software development is dead, software engineering is not\"",
+          "url": "https://www.youtube.com/watch?v=H-O7aL7zS8g",
+          "published": "2027-01-01T16:00:31+00:00",
+          "content_snippet": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
           "area_name": "Technology"
@@ -80,24 +62,35 @@
       ],
       "items": [
         {
-          "title": "How To Stop Over-Indexing On Failure",
-          "url": "https://www.youtube.com/watch?v=90g-TNWjewo",
-          "published": "2026-12-30T23:34:20+00:00",
-          "content_snippet": "Figure skater Michelle Kwan lost the Olympic gold medal to Tara Lipinski. The media told her: \"You must feel terrible.\" Her answer: \"I didn't lose the gold. I won the silver.\" Dr. Gio Valiante on why that mindset helped her win the world championships later that year. *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http",
+          "title": "Master The Art Of Showing Up",
+          "url": "https://www.youtube.com/watch?v=eI3fw6D471c",
+          "published": "2027-01-01T13:25:15+00:00",
+          "content_snippet": "Want a habit to stick? Here’s what to do, according to Atomic Habits author James Clear: 1. Choose your habit 2. Scale it down to two minutes or less 3. Show up, even when it feels too small to matter 4. Improve it only after it's established *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The",
           "source_name": "The Knowledge Project Podcast",
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        },
+        {
+          "title": "The Most Ignored Tip for a Better 2027",
+          "url": "https://www.youtube.com/watch?v=oupgAvyOovM",
+          "published": "2027-01-01T14:00:06+00:00",
+          "content_snippet": "Want a clearer, better 2027? Pick one word and let it guide everything. Choose a word that captures who you want to become. When decisions get noisy, return to it. It acts as a compass that snaps your focus back to what matters. One word. One direction. A better year.",
+          "source_name": "Daniel Pink",
+          "source_type": "youtube",
+          "area_name": "Personal Development"
+        },
+        {
+          "title": "Dating apps are making us worse people | Christine Emba: Full Interview",
+          "url": "https://www.youtube.com/watch?v=aJzbYdFsq5A",
+          "published": "2027-01-01T14:00:18+00:00",
+          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=membership&utm_content=bt-ytdesc-text-fi-emba-aJzbYdFsq5A Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, Love is a skill, not a feeling | Alain de Botton: Full Interview ► https://www.youtube.com/watch?v=kRMcimuuk0Q&vl=en Christine Emba trace",
+          "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
-      "errors": [
-        {
-          "source_name": "Big Think",
-          "error": "No items returned (feed empty or all outside time window)"
-        }
-      ],
-      "deduped_sources": {
-        "Daniel Pink": 1
-      }
+      "errors": [],
+      "deduped_sources": {}
     },
     {
       "name": "Data Platform",
@@ -111,64 +104,19 @@
       ],
       "items": [
         {
-          "title": "Databricks My Skills in Unity Catalog Beta: Governed SKILL.md via MCP",
-          "url": "https://www.youtube.com/watch?v=1YgM1TaqMOU",
-          "published": "2026-12-31T14:32:30+00:00",
-          "content_snippet": "Store personal agent skills in Unity Catalog My Skills (Beta) with zero schema setup and SKILL.md frontmatter. Agents load full skill instructions on demand via the Skills MCP server, and teams share skills via READ VOLUME grants. Docs: https://docs.databricks.com/aws/en/agents/uc-skills/my-skills Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. Code & DAB: https://github.com/youssefmrini/Databricks-Assets/tree/main/lakebase-postgres-ltap Qui",
+          "title": "Databricks Liquid Clustering DRY RUN & OPTIMIZE EXTENDED Beta (DBR 19)",
+          "url": "https://www.youtube.com/watch?v=C2MlMlprbMs",
+          "published": "2027-01-01T08:04:07+00:00",
+          "content_snippet": "Preview partitioned-to-liquid-clustering rewrite counts via Parquet footers with DRY RUN and pick optimal keys from query history with OPTIMIZE EXTENDED (Beta) on DBR 19. Requires Predictive Optimization enabled on the table and logs every write to DESCRIBE HISTORY. Docs: https://docs.databricks.com/aws/en/tables/operations/optimize-extended Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. Quick FAQ: Q: How does Databricks L",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks Managed Warehouse for MLflow: Instant Unity Catalog...",
-          "url": "https://www.youtube.com/watch?v=Rc4hZQSGUs4",
-          "published": "2026-12-31T08:04:34+00:00",
-          "content_snippet": "View OpenTelemetry traces stored in Unity Catalog Delta tables directly in the MLflow UI without manually picking a SQL warehouse. Spans land via Zerobus Ingest and compute spend is tagged MLflow in system.billing.usage. Blog: https://www.databricks.com/blog/observability-any-agent-anywhere-production-ready-tracing-opentelemetry-unity-catalog Docs: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/managed-warehouse Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering ",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Databricks Zerobus Ingest GA: Kafka & MQTT Straight into Delta Lake",
-          "url": "https://www.youtube.com/watch?v=6yefNxY5NNE",
-          "published": "2026-12-31T05:02:28+00:00",
-          "content_snippet": "Write directly from Kafka producers and MQTT v5 devices into Unity Catalog Delta tables. Grant USE CATALOG, USE SCHEMA, SELECT, and MODIFY to your service principal and monitor commits in Zerobus system tables. Blog: https://www.databricks.com/blog/announcing-general-availability-zerobus-ingest-part-lakeflow-connect Docs: https://docs.databricks.com/aws/en/ingestion/zerobus-kafka Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroug",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Account Inbound PrivateLink & Ingress Policies GA in Databricks",
-          "url": "https://www.youtube.com/watch?v=RDE0ZCHbUeE",
-          "published": "2026-12-30T21:05:59+00:00",
-          "content_snippet": "Configure private account console and API access with Inbound PrivateLink and context-based ingress policies (both GA). Test rules in dry-run mode before enforcing and monitor denials in system.access.inbound_network. Docs: https://docs.databricks.com/aws/en/security/network/front-end/front-end-private-connect-account Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. Code & DAB: https://github.com/youssefmrini/Databricks-Assets/tree/main/cross-wo",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "ai_top_drivers GA & Upgraded ai_parse_document in Databricks SQL",
-          "url": "https://www.youtube.com/watch?v=T462mGOAbo4",
-          "published": "2026-12-30T14:33:10+00:00",
-          "content_snippet": "Use ai_top_drivers (GA) in Databricks SQL to rank segments driving metric shifts between control and test cohorts. Plus upgraded ai_parse_document handling for rotated scans, complex tables, and typed or electronic signatures. Docs: https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_top_drivers Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. #Databricks #Shorts Visit nextgenlakehouse.com",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Databricks Managed Iceberg Tables in Lakeflow Pipelines (Iceberg v3 + REST)",
-          "url": "https://www.youtube.com/watch?v=jHkq7cIssiU",
-          "published": "2026-12-30T08:04:37+00:00",
-          "content_snippet": "Write Managed Apache Iceberg tables directly from Lakeflow pipelines using USING ICEBERG and liquid clustering. Defaults to Iceberg v3 with full Unity Catalog governance and zero-copy reads over the Iceberg REST Catalog API. Blog: https://www.databricks.com/blog/announcing-full-apache-iceberg-support-databricks Docs: https://docs.databricks.com/aws/en/ldp/managed-iceberg Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. #Data",
-          "source_name": "NextGenLakehouse",
-          "source_type": "youtube",
-          "area_name": "Data Platform"
-        },
-        {
-          "title": "Databricks Ontology Manager GA: Governed Context Control Plane in Unity Catalog",
-          "url": "https://www.youtube.com/watch?v=CqhX9yEqX38",
-          "published": "2026-12-29T21:05:35+00:00",
-          "content_snippet": "Ontology Manager is generally available in Unity Catalog to manage Domains, Pages, Metric Views, and permission-inheriting Snippets. Track retrievals vs citations, route coverage gaps via the review queue, and index Drive, Jira, Confluence, and Workday. Blog: https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology Docs: https://docs.databricks.com/aws/en/unity-ontology Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks rel",
+          "title": "Databricks SQL Server CDC Repair Without Full Refresh in Lakeflow...",
+          "url": "https://www.youtube.com/watch?v=l-VCko8AKTA",
+          "published": "2026-12-31T21:05:20+00:00",
+          "content_snippet": "Repair lagging SQL Server CDC target tables in Lakeflow Connect (Beta) without wiping history or running a full refresh. POST REPOSITION_CURSOR or snapshot reconcile to the pipeline updates endpoint and monitor progress in the event log. Docs: https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/repair Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. Quick FAQ: Q: How does Databricks SQL Server CDC Repair Without Full Refresh in Lakeflo",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -214,20 +162,16 @@
       ],
       "items": [
         {
-          "title": "Preview iOS apps in Codex Cloud",
-          "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
-          "published": "2026-12-30T22:48:47+00:00",
-          "content_snippet": "You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required. Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building.",
-          "source_name": "OpenAI",
-          "source_type": "youtube",
+          "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+          "published": "2026-12-31T19:46:00+00:00",
+          "content_snippet": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a required skill, helping to reduce transfers and handle times. The expanded levels give managers finer-grained control to differentiate between new hires and experts in the same skill. For example, an insurer can route complex claims to agents at level 8 or higher, and send routin",
+          "source_name": "AWS What's New",
+          "source_type": "rss",
           "area_name": "Providers Updates"
         }
       ],
       "errors": [
-        {
-          "source_name": "AWS What's New",
-          "error": "No items returned (feed empty or all outside time window)"
-        },
         {
           "source_name": "AWS Blog",
           "error": "No items returned (feed empty or all outside time window)"
@@ -245,7 +189,9 @@
           "error": "No items returned (feed empty or all outside time window)"
         }
       ],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "OpenAI": 1
+      }
     },
     {
       "name": "AI & Machine Learning",
@@ -260,46 +206,19 @@
       ],
       "items": [
         {
-          "title": "Why Search Breaks When an Agent Writes the Query",
-          "url": "https://www.youtube.com/watch?v=IVWK9njNV7o",
-          "published": "2026-12-31T15:00:23+00:00",
-          "content_snippet": "Jeffrey Pinner of Exa compares short @Google queries with the constraints agents pack into a single search. Full talk from AI Engineer Code Summit https://youtu.be/4P4T9fvAsmA",
+          "title": "What Would You Build If Inference Were 10x Faster?",
+          "url": "https://www.youtube.com/watch?v=gVnMNEBkpj8",
+          "published": "2027-01-01T15:00:13+00:00",
+          "content_snippet": "Natalie Serrino (@gimletlabs) on the products that become possible when latency drops. Full talk from AI Engineer Code Summit https://youtu.be/5cLSqc4i3WY",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "AI Engineer Rewind 2026 — 24 Hours of the Best AI Engineering Talks of the Year",
-          "url": "https://www.youtube.com/watch?v=86bbfbOkC_Y",
-          "published": "2026-12-28T15:03:21+00:00",
-          "content_snippet": "Which AI engineering talk did you send to a teammate this year? Join us on December 31 for a 24-hour countdown of AI Engineer talks from 2026. We’ll start with hidden gems and team favorites, then count down the year’s most-watched talks. Come guess which one takes the top spot before we ring in 2027. The talks are prerecorded. The watch party is live. Tell us in chat where you’re watching from and what you shipped after watching a talk this year. Starts December 31, 2026 at 12:00 AM Pacific (08",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "An Agent Is a While Loop. What Goes Inside It?",
-          "url": "https://www.youtube.com/watch?v=ziDmifk9XRc",
-          "published": "2026-12-31T03:00:35+00:00",
-          "content_snippet": "Owen Kephart of Vercel walks through the loop that turns a model response into a tool call. Full talk from AI Engineer Code Summit https://youtu.be/8ySD9XA19_Y",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Never Let a Pull Request Rewrite Its Own Review Rules",
-          "url": "https://www.youtube.com/watch?v=v8-AMSrHFc4",
-          "published": "2026-12-30T15:00:14+00:00",
-          "content_snippet": "Luke Alvoeiro of Factory explains why the judge tests the branch but reads its policy from main. Full talk from AI Engineer Code Summit https://youtu.be/PEkRWqhBbl4",
-          "source_name": "AI Engineer",
-          "source_type": "youtube",
-          "area_name": "AI & Machine Learning"
-        },
-        {
-          "title": "Does That Citation Actually Support the Claim?",
-          "url": "https://www.youtube.com/watch?v=-_28WKcY1Gk",
-          "published": "2026-12-30T03:00:19+00:00",
-          "content_snippet": "Chinmay Goyal (@GleanWork) compares the cost, speed and consistency of answering one yes-or-no question. Full talk from AI Engineer Code Summit https://youtu.be/K5_ST-kMrvY",
+          "title": "Five Coding Agents, Twenty Questions Each",
+          "url": "https://www.youtube.com/watch?v=kjpMxTT3ec0",
+          "published": "2027-01-01T03:00:27+00:00",
+          "content_snippet": "@ScottTolinski of @syntaxfm explains why getting more done can leave you exhausted. Full talk from AI Engineer Code Summit https://youtu.be/6zJIyE-Wy_8",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -309,5 +228,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 11
+  "deduped_count": 22
 }
