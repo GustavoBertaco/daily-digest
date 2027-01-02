@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T17:42:35Z",
+  "fetched_at": "2027-01-02T16:34:35Z",
   "max_age_hours": 26,
   "areas": [
     {
@@ -14,10 +14,10 @@
       ],
       "items": [
         {
-          "title": "\"Software development is dead, software engineering is not\"",
-          "url": "https://www.youtube.com/watch?v=H-O7aL7zS8g",
-          "published": "2027-01-01T16:00:31+00:00",
-          "content_snippet": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
+          "title": "Platform and product engineers should rotate",
+          "url": "https://www.youtube.com/watch?v=YHxMCw1ma0E",
+          "published": "2027-01-02T16:00:10+00:00",
+          "content_snippet": "What is involved in scaling up large, popular products at places like Slack and GitHub? We get an insider’s view on this from Maude Lemaire, a principal engineer and author of ‘Refactoring at Scale: Regaining Control of Your Codebase.’ She spent nearly eight years at Slack, where she led the backend performance infrastructure team, before joining GitHub to tackle database scaling challenges. Most recently, she worked on improving performance at Cursor – including time to first token. In this epi",
           "source_name": "The Pragmatic Engineer",
           "source_type": "youtube",
           "area_name": "Technology"
@@ -62,35 +62,20 @@
       ],
       "items": [
         {
-          "title": "Master The Art Of Showing Up",
-          "url": "https://www.youtube.com/watch?v=eI3fw6D471c",
-          "published": "2027-01-01T13:25:15+00:00",
-          "content_snippet": "Want a habit to stick? Here’s what to do, according to Atomic Habits author James Clear: 1. Choose your habit 2. Scale it down to two minutes or less 3. Show up, even when it feels too small to matter 4. Improve it only after it's established *Shane Parrish* Instagram: https://www.instagram.com/farnamstreet/ X: https://x.com/ShaneParrish LinkedIn: https://www.linkedin.com/in/shane-parrish-050a2183/ Books: https://fs.blog/books/ Website: https://fs.blog/ Newsletter: http://fs.blog/newsletter *The",
-          "source_name": "The Knowledge Project Podcast",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "The Most Ignored Tip for a Better 2027",
-          "url": "https://www.youtube.com/watch?v=oupgAvyOovM",
-          "published": "2027-01-01T14:00:06+00:00",
-          "content_snippet": "Want a clearer, better 2027? Pick one word and let it guide everything. Choose a word that captures who you want to become. When decisions get noisy, return to it. It acts as a compass that snaps your focus back to what matters. One word. One direction. A better year.",
+          "title": "This is the Reason Why New Year's Goals Fail",
+          "url": "https://www.youtube.com/watch?v=CrR07BzzPbo",
+          "published": "2027-01-01T18:00:02+00:00",
+          "content_snippet": "This will help you keep momentum in 2027.",
           "source_name": "Daniel Pink",
-          "source_type": "youtube",
-          "area_name": "Personal Development"
-        },
-        {
-          "title": "Dating apps are making us worse people | Christine Emba: Full Interview",
-          "url": "https://www.youtube.com/watch?v=aJzbYdFsq5A",
-          "published": "2027-01-01T14:00:18+00:00",
-          "content_snippet": "Become a Big Think member to unlock expert classes, premium print issues, exclusive events and more: https://bigthink.com/membership/?utm_source=youtube&utm_medium=social&utm_campaign=membership&utm_content=bt-ytdesc-text-fi-emba-aJzbYdFsq5A Subscribe to Big Think on YouTube ► https://www.youtube.com/channel/UCvQECJukTDE2i6aCoMnS-Vg?sub_confirmation=1 Up next, Love is a skill, not a feeling | Alain de Botton: Full Interview ► https://www.youtube.com/watch?v=kRMcimuuk0Q&vl=en Christine Emba trace",
-          "source_name": "Big Think",
           "source_type": "youtube",
           "area_name": "Personal Development"
         }
       ],
       "errors": [],
-      "deduped_sources": {}
+      "deduped_sources": {
+        "The Knowledge Project Podcast": 2,
+        "Big Think": 1
+      }
     },
     {
       "name": "Data Platform",
@@ -104,19 +89,19 @@
       ],
       "items": [
         {
-          "title": "Databricks Liquid Clustering DRY RUN & OPTIMIZE EXTENDED Beta (DBR 19)",
-          "url": "https://www.youtube.com/watch?v=C2MlMlprbMs",
-          "published": "2027-01-01T08:04:07+00:00",
-          "content_snippet": "Preview partitioned-to-liquid-clustering rewrite counts via Parquet footers with DRY RUN and pick optimal keys from query history with OPTIMIZE EXTENDED (Beta) on DBR 19. Requires Predictive Optimization enabled on the table and logs every write to DESCRIBE HISTORY. Docs: https://docs.databricks.com/aws/en/tables/operations/optimize-extended Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. Quick FAQ: Q: How does Databricks L",
+          "title": "Databricks Per-Query SQL Cost Chargeback & Pipeline Events System...",
+          "url": "https://www.youtube.com/watch?v=VUGBWI0G_cE",
+          "published": "2027-01-02T16:08:41+00:00",
+          "content_snippet": "Use the attributed_cost system table (Beta) to allocate shared SQL warehouse DBUs and list cost per query by user, service principal, or team query tag. Plus append-only pipeline_events is now generally available in Unity Catalog. Docs: https://docs.databricks.com/aws/en/admin/system-tables/attributed-cost Like & subscribe to @NextGenLakehouse for hands-on Databricks SQL, Unity Catalog, Lakebase & AI demos. Code & DAB: https://github.com/youssefmrini/Databricks-Assets/tree/main/lakebase-postgres",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
         },
         {
-          "title": "Databricks SQL Server CDC Repair Without Full Refresh in Lakeflow...",
-          "url": "https://www.youtube.com/watch?v=l-VCko8AKTA",
-          "published": "2026-12-31T21:05:20+00:00",
-          "content_snippet": "Repair lagging SQL Server CDC target tables in Lakeflow Connect (Beta) without wiping history or running a full refresh. POST REPOSITION_CURSOR or snapshot reconcile to the pipeline updates endpoint and monitor progress in the event log. Docs: https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/repair Subscribe to @NextGenLakehouse so you never miss a real builder-first Databricks release breakdown. Quick FAQ: Q: How does Databricks SQL Server CDC Repair Without Full Refresh in Lakeflo",
+          "title": "Databricks Track AI Functions Usage & Effective Dollar Cost in SQL",
+          "url": "https://www.youtube.com/watch?v=SXJh6tlTLeU",
+          "published": "2027-01-02T08:03:48+00:00",
+          "content_snippet": "Query requester identity, latency, failures, and ai_parse_document page counts in the gateway usage table and join to the cost system table for precomputed effective dollars. Charge back AI Function spend per team using custom tags in plain SQL. Docs: https://docs.databricks.com/aws/en/ai-gateway/usage-tracking Subscribe to @NextGenLakehouse for daily 60-second Databricks engineering deep dives and full architecture walkthroughs. Code & DAB: https://github.com/youssefmrini/Databricks-Assets/tree",
           "source_name": "NextGenLakehouse",
           "source_type": "youtube",
           "area_name": "Data Platform"
@@ -160,18 +145,12 @@
         "anthropic",
         "databricks"
       ],
-      "items": [
-        {
-          "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
-          "published": "2026-12-31T19:46:00+00:00",
-          "content_snippet": "Amazon Connect Customer now supports agent proficiency levels from 0 to 10, up from 1 to 5. With agent proficiency-based routing, contact centers can match each contact to an agent with the right level of expertise in a required skill, helping to reduce transfers and handle times. The expanded levels give managers finer-grained control to differentiate between new hires and experts in the same skill. For example, an insurer can route complex claims to agents at level 8 or higher, and send routin",
-          "source_name": "AWS What's New",
-          "source_type": "rss",
-          "area_name": "Providers Updates"
-        }
-      ],
+      "items": [],
       "errors": [
+        {
+          "source_name": "AWS What's New",
+          "error": "No items returned (feed empty or all outside time window)"
+        },
         {
           "source_name": "AWS Blog",
           "error": "No items returned (feed empty or all outside time window)"
@@ -206,19 +185,19 @@
       ],
       "items": [
         {
-          "title": "What Would You Build If Inference Were 10x Faster?",
-          "url": "https://www.youtube.com/watch?v=gVnMNEBkpj8",
-          "published": "2027-01-01T15:00:13+00:00",
-          "content_snippet": "Natalie Serrino (@gimletlabs) on the products that become possible when latency drops. Full talk from AI Engineer Code Summit https://youtu.be/5cLSqc4i3WY",
+          "title": "Agent Memory Has a Staleness Problem",
+          "url": "https://www.youtube.com/watch?v=QMmdX1EG9o8",
+          "published": "2027-01-02T15:00:35+00:00",
+          "content_snippet": "Ankit Mathur (@Databricks) explains what happens when agents keep conflicting notes and nobody reconciles them. Full talk from AI Engineer Code Summit https://youtu.be/1KedACPCONk",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
         },
         {
-          "title": "Five Coding Agents, Twenty Questions Each",
-          "url": "https://www.youtube.com/watch?v=kjpMxTT3ec0",
-          "published": "2027-01-01T03:00:27+00:00",
-          "content_snippet": "@ScottTolinski of @syntaxfm explains why getting more done can leave you exhausted. Full talk from AI Engineer Code Summit https://youtu.be/6zJIyE-Wy_8",
+          "title": "Where to Put Guardrails in an Agent Loop",
+          "url": "https://www.youtube.com/watch?v=Ke8eJ1CjAiI",
+          "published": "2027-01-02T03:00:37+00:00",
+          "content_snippet": "Frank Coyle (@BerkeleyNews) shows how hooks let you intervene when a prompt arrives or a permission request fires. Full talk from AI Engineer Code Summit https://youtu.be/438fSpJ-FjE",
           "source_name": "AI Engineer",
           "source_type": "youtube",
           "area_name": "AI & Machine Learning"
@@ -228,5 +207,5 @@
       "deduped_sources": {}
     }
   ],
-  "deduped_count": 22
+  "deduped_count": 23
 }
